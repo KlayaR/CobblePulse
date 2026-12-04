@@ -1,6 +1,6 @@
 window.localDB = {
   "_meta": {
-    "buildTimestamp": "2026-12-03T01:13:30.218Z"
+    "buildTimestamp": "2026-12-04T03:41:16.056Z"
   },
   "pokemon": {
     "bulbasaur": {
@@ -134,14 +134,14 @@ window.localDB = {
           "usage": "1.40"
         },
         {
+          "tier": "vgc2025",
+          "rank": 120,
+          "usage": "0.20"
+        },
+        {
           "tier": "ru",
           "rank": 38,
           "usage": "5.38"
-        },
-        {
-          "tier": "pu",
-          "rank": 33,
-          "usage": "5.99"
         },
         {
           "tier": "zu",
@@ -149,19 +149,9 @@ window.localDB = {
           "usage": "17.66"
         },
         {
-          "tier": "vgc2025",
-          "rank": 120,
-          "usage": "0.20"
-        },
-        {
           "tier": "uu",
           "rank": 50,
           "usage": "2.30"
-        },
-        {
-          "tier": "ubers",
-          "rank": 157,
-          "usage": "0.15"
         },
         {
           "tier": "ou",
@@ -174,9 +164,19 @@ window.localDB = {
           "usage": "0.05"
         },
         {
+          "tier": "ubers",
+          "rank": 157,
+          "usage": "0.15"
+        },
+        {
           "tier": "doublesou",
           "rank": 102,
           "usage": "0.75"
+        },
+        {
+          "tier": "pu",
+          "rank": 33,
+          "usage": "5.99"
         },
         {
           "tier": "nationaldex",
@@ -476,14 +476,14 @@ window.localDB = {
           "usage": "0.10"
         },
         {
+          "tier": "vgc2025",
+          "rank": 101,
+          "usage": "0.32"
+        },
+        {
           "tier": "ru",
           "rank": 125,
           "usage": "0.25"
-        },
-        {
-          "tier": "pu",
-          "rank": 82,
-          "usage": "1.23"
         },
         {
           "tier": "zu",
@@ -491,19 +491,9 @@ window.localDB = {
           "usage": "16.89"
         },
         {
-          "tier": "vgc2025",
-          "rank": 101,
-          "usage": "0.32"
-        },
-        {
           "tier": "uu",
           "rank": 236,
           "usage": "0.02"
-        },
-        {
-          "tier": "ubers",
-          "rank": 181,
-          "usage": "0.09"
         },
         {
           "tier": "ou",
@@ -516,9 +506,19 @@ window.localDB = {
           "usage": "0.31"
         },
         {
+          "tier": "ubers",
+          "rank": 181,
+          "usage": "0.09"
+        },
+        {
           "tier": "doublesou",
           "rank": 89,
           "usage": "1.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 82,
+          "usage": "1.23"
         },
         {
           "tier": "nationaldex",
@@ -827,11 +827,6 @@ window.localDB = {
           "usage": "0.85"
         },
         {
-          "tier": "ubers",
-          "rank": 214,
-          "usage": "0.05"
-        },
-        {
           "tier": "ou",
           "rank": 242,
           "usage": "0.02"
@@ -840,6 +835,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 251,
           "usage": "0.06"
+        },
+        {
+          "tier": "ubers",
+          "rank": 214,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -1661,11 +1661,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 148,
-          "usage": "0.19"
-        },
-        {
           "tier": "zu",
           "rank": 138,
           "usage": "0.24"
@@ -1674,6 +1669,11 @@ window.localDB = {
           "tier": "uu",
           "rank": 126,
           "usage": "0.31"
+        },
+        {
+          "tier": "pu",
+          "rank": 148,
+          "usage": "0.19"
         }
       ],
       "types": [
@@ -1726,11 +1726,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 190,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 180,
           "usage": "0.09"
@@ -1749,6 +1744,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 323,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 190,
+          "usage": "0.05"
         },
         {
           "tier": "nationaldex",
@@ -1828,19 +1828,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 109,
-          "usage": "0.54"
+          "tier": "vgc2025",
+          "rank": 87,
+          "usage": "0.48"
         },
         {
           "tier": "zu",
           "rank": 190,
           "usage": "0.06"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 87,
-          "usage": "0.48"
         },
         {
           "tier": "ubers",
@@ -1851,6 +1846,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 255,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 109,
+          "usage": "0.54"
         }
       ],
       "types": [
@@ -1894,14 +1894,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 62,
-          "usage": "0.70"
-        },
-        {
           "tier": "zu",
           "rank": 194,
           "usage": "0.06"
+        },
+        {
+          "tier": "lc",
+          "rank": 62,
+          "usage": "0.70"
         }
       ],
       "types": [
@@ -1971,11 +1971,6 @@ window.localDB = {
           "usage": "0.10"
         },
         {
-          "tier": "pu",
-          "rank": 117,
-          "usage": "0.44"
-        },
-        {
           "tier": "zu",
           "rank": 5,
           "usage": "21.52"
@@ -1984,6 +1979,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 324,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 117,
+          "usage": "0.44"
         }
       ],
       "types": [
@@ -2393,14 +2393,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "zu",
-          "rank": 128,
-          "usage": "0.32"
-        },
-        {
           "tier": "vgc2025",
           "rank": 43,
           "usage": "2.06"
+        },
+        {
+          "tier": "zu",
+          "rank": 128,
+          "usage": "0.32"
         },
         {
           "tier": "doublesou",
@@ -2453,7 +2453,7 @@ window.localDB = {
           "moves": [
             "Knock Off",
             "Moonlight",
-            "Stealth Rock / Encore / Thunder Wave",
+            "Stealth Rock / Encore / Thunder Wave / Moonblast",
             "Night Shade"
           ]
         },
@@ -2519,11 +2519,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "ubers",
-          "rank": 109,
-          "usage": "0.40"
-        },
-        {
           "tier": "ou",
           "rank": 27,
           "usage": "6.89"
@@ -2532,6 +2527,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 164,
           "usage": "0.42"
+        },
+        {
+          "tier": "ubers",
+          "rank": 109,
+          "usage": "0.40"
         },
         {
           "tier": "doublesou",
@@ -2731,6 +2731,11 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "vgc2025",
+          "rank": 273,
+          "usage": "0.01"
+        },
+        {
           "tier": "ru",
           "rank": 41,
           "usage": "5.17"
@@ -2741,19 +2746,9 @@ window.localDB = {
           "usage": "0.14"
         },
         {
-          "tier": "vgc2025",
-          "rank": 273,
-          "usage": "0.01"
-        },
-        {
           "tier": "uu",
           "rank": 64,
           "usage": "1.69"
-        },
-        {
-          "tier": "ubers",
-          "rank": 192,
-          "usage": "0.07"
         },
         {
           "tier": "ou",
@@ -2764,6 +2759,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 102,
           "usage": "1.51"
+        },
+        {
+          "tier": "ubers",
+          "rank": 192,
+          "usage": "0.07"
         },
         {
           "tier": "doublesou",
@@ -3153,11 +3153,6 @@ window.localDB = {
           "usage": "0.66"
         },
         {
-          "tier": "pu",
-          "rank": 94,
-          "usage": "0.89"
-        },
-        {
           "tier": "uu",
           "rank": 153,
           "usage": "0.14"
@@ -3171,6 +3166,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 271,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 94,
+          "usage": "0.89"
         },
         {
           "tier": "nationaldex",
@@ -3409,11 +3409,6 @@ window.localDB = {
           "usage": "0.68"
         },
         {
-          "tier": "pu",
-          "rank": 97,
-          "usage": "0.79"
-        },
-        {
           "tier": "vgc2025",
           "rank": 202,
           "usage": "0.04"
@@ -3422,6 +3417,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 331,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 97,
+          "usage": "0.79"
         }
       ],
       "types": [
@@ -3551,9 +3551,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 196,
-          "usage": "0.04"
+          "tier": "vgc2025",
+          "rank": 138,
+          "usage": "0.14"
         },
         {
           "tier": "zu",
@@ -3561,9 +3561,9 @@ window.localDB = {
           "usage": "0.49"
         },
         {
-          "tier": "vgc2025",
-          "rank": 138,
-          "usage": "0.14"
+          "tier": "monotype",
+          "rank": 204,
+          "usage": "0.17"
         },
         {
           "tier": "ubers",
@@ -3571,14 +3571,14 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "monotype",
-          "rank": 204,
-          "usage": "0.17"
-        },
-        {
           "tier": "doublesou",
           "rank": 299,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 196,
+          "usage": "0.04"
         },
         {
           "tier": "nationaldex",
@@ -3823,24 +3823,19 @@ window.localDB = {
           "usage": "0.07"
         },
         {
+          "tier": "vgc2025",
+          "rank": 265,
+          "usage": "0.01"
+        },
+        {
           "tier": "ru",
           "rank": 199,
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 213,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 100,
           "usage": "0.66"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 265,
-          "usage": "0.01"
         },
         {
           "tier": "uu",
@@ -3856,6 +3851,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 208,
           "usage": "0.10"
+        },
+        {
+          "tier": "pu",
+          "rank": 213,
+          "usage": "0.02"
         },
         {
           "tier": "nationaldex",
@@ -3979,11 +3979,6 @@ window.localDB = {
           "usage": "0.23"
         },
         {
-          "tier": "pu",
-          "rank": 93,
-          "usage": "0.91"
-        },
-        {
           "tier": "zu",
           "rank": 28,
           "usage": "7.18"
@@ -3992,6 +3987,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 138,
           "usage": "0.32"
+        },
+        {
+          "tier": "pu",
+          "rank": 93,
+          "usage": "0.91"
         },
         {
           "tier": "nationaldex",
@@ -4130,19 +4130,14 @@ window.localDB = {
           "usage": "3.03"
         },
         {
-          "tier": "ru",
-          "rank": 169,
-          "usage": "0.08"
-        },
-        {
-          "tier": "pu",
-          "rank": 10,
-          "usage": "15.02"
-        },
-        {
           "tier": "vgc2025",
           "rank": 258,
           "usage": "0.02"
+        },
+        {
+          "tier": "ru",
+          "rank": 169,
+          "usage": "0.08"
         },
         {
           "tier": "uu",
@@ -4158,6 +4153,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 192,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 10,
+          "usage": "15.02"
         },
         {
           "tier": "nationaldex",
@@ -4381,11 +4381,6 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 127,
-          "usage": "0.29"
-        },
-        {
           "tier": "zu",
           "rank": 60,
           "usage": "2.24"
@@ -4399,6 +4394,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 179,
           "usage": "0.16"
+        },
+        {
+          "tier": "pu",
+          "rank": 127,
+          "usage": "0.29"
         },
         {
           "tier": "nationaldex",
@@ -4934,11 +4934,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 174,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 185,
           "usage": "0.07"
@@ -4947,6 +4942,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 328,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 174,
+          "usage": "0.08"
         }
       ],
       "types": [
@@ -5084,19 +5084,9 @@ window.localDB = {
           "usage": "4.36"
         },
         {
-          "tier": "pu",
-          "rank": 14,
-          "usage": "13.81"
-        },
-        {
           "tier": "uu",
           "rank": 104,
           "usage": "0.57"
-        },
-        {
-          "tier": "ubers",
-          "rank": 185,
-          "usage": "0.08"
         },
         {
           "tier": "ou",
@@ -5107,6 +5097,16 @@ window.localDB = {
           "tier": "monotype",
           "rank": 119,
           "usage": "0.98"
+        },
+        {
+          "tier": "ubers",
+          "rank": 185,
+          "usage": "0.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 14,
+          "usage": "13.81"
         },
         {
           "tier": "nationaldex",
@@ -5323,14 +5323,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 122,
-          "usage": "0.41"
-        },
-        {
           "tier": "zu",
           "rank": 70,
           "usage": "1.87"
+        },
+        {
+          "tier": "pu",
+          "rank": 122,
+          "usage": "0.41"
         },
         {
           "tier": "nationaldex",
@@ -5545,11 +5545,6 @@ window.localDB = {
           "usage": "0.42"
         },
         {
-          "tier": "ubers",
-          "rank": 287,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 167,
           "usage": "0.11"
@@ -5558,6 +5553,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 143,
           "usage": "0.60"
+        },
+        {
+          "tier": "ubers",
+          "rank": 287,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -5809,14 +5809,14 @@ window.localDB = {
           "usage": "1.80"
         },
         {
-          "tier": "pu",
-          "rank": 52,
-          "usage": "3.42"
-        },
-        {
           "tier": "zu",
           "rank": 21,
           "usage": "9.31"
+        },
+        {
+          "tier": "pu",
+          "rank": 52,
+          "usage": "3.42"
         }
       ],
       "types": [
@@ -6049,11 +6049,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "pu",
-          "rank": 185,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 69,
           "usage": "1.95"
@@ -6062,6 +6057,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 283,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 185,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -6176,8 +6176,8 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 206,
+          "tier": "vgc2025",
+          "rank": 208,
           "usage": "0.03"
         },
         {
@@ -6186,14 +6186,14 @@ window.localDB = {
           "usage": "0.53"
         },
         {
-          "tier": "vgc2025",
-          "rank": 208,
-          "usage": "0.03"
-        },
-        {
           "tier": "monotype",
           "rank": 241,
           "usage": "0.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 206,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -6204,7 +6204,7 @@ window.localDB = {
         {
           "name": "Pivot (Ice)",
           "tier": "monotype",
-          "ability": "Thick Fat",
+          "ability": "Ice Body",
           "item": "Assault Vest",
           "nature": "Careful",
           "teraType": "Normal",
@@ -6313,11 +6313,6 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "pu",
-          "rank": 37,
-          "usage": "4.88"
-        },
-        {
           "tier": "zu",
           "rank": 20,
           "usage": "9.36"
@@ -6331,6 +6326,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 276,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 37,
+          "usage": "4.88"
         },
         {
           "tier": "nationaldex",
@@ -6474,11 +6474,6 @@ window.localDB = {
           "usage": "1.81"
         },
         {
-          "tier": "ubers",
-          "rank": 177,
-          "usage": "0.10"
-        },
-        {
           "tier": "ou",
           "rank": 72,
           "usage": "1.71"
@@ -6487,6 +6482,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 88,
           "usage": "2.16"
+        },
+        {
+          "tier": "ubers",
+          "rank": 177,
+          "usage": "0.10"
         },
         {
           "tier": "doublesou",
@@ -6695,11 +6695,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 114,
-          "usage": "0.48"
-        },
-        {
           "tier": "zu",
           "rank": 59,
           "usage": "2.36"
@@ -6718,6 +6713,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 273,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 114,
+          "usage": "0.48"
         },
         {
           "tier": "nationaldex",
@@ -6779,24 +6779,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 17,
-          "usage": "10.11"
-        },
-        {
           "tier": "vgc2025",
           "rank": 256,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 17,
+          "usage": "10.11"
+        },
+        {
           "tier": "uu",
           "rank": 68,
           "usage": "1.45"
-        },
-        {
-          "tier": "ubers",
-          "rank": 158,
-          "usage": "0.15"
         },
         {
           "tier": "ou",
@@ -6807,6 +6802,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 118,
           "usage": "1.00"
+        },
+        {
+          "tier": "ubers",
+          "rank": 158,
+          "usage": "0.15"
         },
         {
           "tier": "doublesou",
@@ -7486,24 +7486,19 @@ window.localDB = {
           "usage": "0.03"
         },
         {
+          "tier": "vgc2025",
+          "rank": 158,
+          "usage": "0.10"
+        },
+        {
           "tier": "ru",
           "rank": 154,
           "usage": "0.12"
         },
         {
-          "tier": "pu",
-          "rank": 129,
-          "usage": "0.28"
-        },
-        {
           "tier": "zu",
           "rank": 88,
           "usage": "0.95"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 158,
-          "usage": "0.10"
         },
         {
           "tier": "uu",
@@ -7519,6 +7514,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 291,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 129,
+          "usage": "0.28"
         },
         {
           "tier": "nationaldex",
@@ -7694,14 +7694,14 @@ window.localDB = {
           "usage": "0.20"
         },
         {
-          "tier": "pu",
-          "rank": 35,
-          "usage": "5.29"
-        },
-        {
           "tier": "uu",
           "rank": 164,
           "usage": "0.11"
+        },
+        {
+          "tier": "ou",
+          "rank": 262,
+          "usage": "0.01"
         },
         {
           "tier": "ubers",
@@ -7709,9 +7709,9 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ou",
-          "rank": 262,
-          "usage": "0.01"
+          "tier": "pu",
+          "rank": 35,
+          "usage": "5.29"
         },
         {
           "tier": "nationaldex",
@@ -7800,11 +7800,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 101,
-          "usage": "0.75"
-        },
-        {
           "tier": "zu",
           "rank": 76,
           "usage": "1.37"
@@ -7813,6 +7808,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 273,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 101,
+          "usage": "0.75"
         },
         {
           "tier": "nationaldex",
@@ -8017,24 +8017,19 @@ window.localDB = {
           "usage": "0.40"
         },
         {
+          "tier": "vgc2025",
+          "rank": 65,
+          "usage": "0.81"
+        },
+        {
           "tier": "ru",
           "rank": 208,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 157,
-          "usage": "0.12"
-        },
-        {
           "tier": "zu",
           "rank": 37,
           "usage": "4.53"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 65,
-          "usage": "0.81"
         },
         {
           "tier": "monotype",
@@ -8045,6 +8040,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 167,
           "usage": "0.19"
+        },
+        {
+          "tier": "pu",
+          "rank": 157,
+          "usage": "0.12"
         }
       ],
       "types": [
@@ -8190,11 +8190,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 1,
-          "usage": "22.85"
-        },
-        {
           "tier": "vgc2025",
           "rank": 83,
           "usage": "0.52"
@@ -8203,6 +8198,11 @@ window.localDB = {
           "tier": "uu",
           "rank": 253,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 1,
+          "usage": "22.85"
         }
       ],
       "types": [
@@ -8292,19 +8292,9 @@ window.localDB = {
           "usage": "1.04"
         },
         {
-          "tier": "pu",
-          "rank": 34,
-          "usage": "5.29"
-        },
-        {
           "tier": "uu",
           "rank": 158,
           "usage": "0.13"
-        },
-        {
-          "tier": "ubers",
-          "rank": 99,
-          "usage": "0.51"
         },
         {
           "tier": "ou",
@@ -8317,9 +8307,19 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "ubers",
+          "rank": 99,
+          "usage": "0.51"
+        },
+        {
           "tier": "doublesou",
           "rank": 287,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 34,
+          "usage": "5.29"
         },
         {
           "tier": "nationaldex",
@@ -9028,14 +9028,14 @@ window.localDB = {
           "usage": "17.74"
         },
         {
-          "tier": "ru",
-          "rank": 106,
-          "usage": "0.55"
-        },
-        {
           "tier": "vgc2025",
           "rank": 195,
           "usage": "0.04"
+        },
+        {
+          "tier": "ru",
+          "rank": 106,
+          "usage": "0.55"
         },
         {
           "tier": "uu",
@@ -9186,9 +9186,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 221,
-          "usage": "0.02"
+          "tier": "vgc2025",
+          "rank": 169,
+          "usage": "0.07"
         },
         {
           "tier": "zu",
@@ -9196,14 +9196,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "vgc2025",
-          "rank": 169,
-          "usage": "0.07"
-        },
-        {
           "tier": "doublesou",
           "rank": 202,
           "usage": "0.12"
+        },
+        {
+          "tier": "pu",
+          "rank": 221,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -9416,11 +9416,6 @@ window.localDB = {
           "usage": "0.32"
         },
         {
-          "tier": "pu",
-          "rank": 100,
-          "usage": "0.76"
-        },
-        {
           "tier": "zu",
           "rank": 90,
           "usage": "0.89"
@@ -9429,6 +9424,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 310,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 100,
+          "usage": "0.76"
         }
       ],
       "types": [
@@ -9563,11 +9563,6 @@ window.localDB = {
           "usage": "3.85"
         },
         {
-          "tier": "ubers",
-          "rank": 233,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 184,
           "usage": "0.07"
@@ -9576,6 +9571,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 77,
           "usage": "2.47"
+        },
+        {
+          "tier": "ubers",
+          "rank": 233,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -9746,11 +9746,6 @@ window.localDB = {
           "usage": "0.29"
         },
         {
-          "tier": "pu",
-          "rank": 115,
-          "usage": "0.46"
-        },
-        {
           "tier": "zu",
           "rank": 84,
           "usage": "1.10"
@@ -9759,11 +9754,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 258,
           "usage": "0.01"
-        },
-        {
-          "tier": "ubers",
-          "rank": 120,
-          "usage": "0.32"
         },
         {
           "tier": "ou",
@@ -9776,9 +9766,19 @@ window.localDB = {
           "usage": "0.06"
         },
         {
+          "tier": "ubers",
+          "rank": 120,
+          "usage": "0.32"
+        },
+        {
           "tier": "doublesou",
           "rank": 241,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 115,
+          "usage": "0.46"
         },
         {
           "tier": "nationaldex",
@@ -9868,14 +9868,14 @@ window.localDB = {
           "usage": "0.41"
         },
         {
+          "tier": "vgc2025",
+          "rank": 70,
+          "usage": "0.72"
+        },
+        {
           "tier": "ru",
           "rank": 103,
           "usage": "0.60"
-        },
-        {
-          "tier": "pu",
-          "rank": 112,
-          "usage": "0.49"
         },
         {
           "tier": "zu",
@@ -9883,19 +9883,9 @@ window.localDB = {
           "usage": "1.17"
         },
         {
-          "tier": "vgc2025",
-          "rank": 70,
-          "usage": "0.72"
-        },
-        {
           "tier": "uu",
           "rank": 137,
           "usage": "0.21"
-        },
-        {
-          "tier": "ubers",
-          "rank": 21,
-          "usage": "7.84"
         },
         {
           "tier": "ou",
@@ -9908,9 +9898,19 @@ window.localDB = {
           "usage": "1.63"
         },
         {
+          "tier": "ubers",
+          "rank": 21,
+          "usage": "7.84"
+        },
+        {
           "tier": "doublesou",
           "rank": 215,
           "usage": "0.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 112,
+          "usage": "0.49"
         },
         {
           "tier": "nationaldex",
@@ -10133,14 +10133,14 @@ window.localDB = {
           "usage": "12.93"
         },
         {
-          "tier": "ru",
-          "rank": 73,
-          "usage": "1.68"
-        },
-        {
           "tier": "vgc2025",
           "rank": 278,
           "usage": "0.01"
+        },
+        {
+          "tier": "ru",
+          "rank": 73,
+          "usage": "1.68"
         },
         {
           "tier": "uu",
@@ -10250,11 +10250,6 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 70,
-          "usage": "2.05"
-        },
-        {
           "tier": "zu",
           "rank": 4,
           "usage": "21.74"
@@ -10265,19 +10260,24 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "ubers",
-          "rank": 237,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 229,
           "usage": "0.03"
         },
         {
+          "tier": "ubers",
+          "rank": 237,
+          "usage": "0.04"
+        },
+        {
           "tier": "doublesou",
           "rank": 161,
           "usage": "0.22"
+        },
+        {
+          "tier": "pu",
+          "rank": 70,
+          "usage": "2.05"
         },
         {
           "tier": "nationaldex",
@@ -10816,14 +10816,14 @@ window.localDB = {
           "usage": "0.38"
         },
         {
+          "tier": "vgc2025",
+          "rank": 236,
+          "usage": "0.02"
+        },
+        {
           "tier": "ru",
           "rank": 234,
           "usage": "0.01"
-        },
-        {
-          "tier": "pu",
-          "rank": 36,
-          "usage": "5.26"
         },
         {
           "tier": "zu",
@@ -10831,19 +10831,9 @@ window.localDB = {
           "usage": "0.19"
         },
         {
-          "tier": "vgc2025",
-          "rank": 236,
-          "usage": "0.02"
-        },
-        {
           "tier": "uu",
           "rank": 149,
           "usage": "0.16"
-        },
-        {
-          "tier": "ubers",
-          "rank": 201,
-          "usage": "0.06"
         },
         {
           "tier": "ou",
@@ -10856,9 +10846,19 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "ubers",
+          "rank": 201,
+          "usage": "0.06"
+        },
+        {
           "tier": "doublesou",
           "rank": 238,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 36,
+          "usage": "5.26"
         },
         {
           "tier": "nationaldex",
@@ -10977,24 +10977,19 @@ window.localDB = {
           "usage": "0.05"
         },
         {
+          "tier": "vgc2025",
+          "rank": 166,
+          "usage": "0.08"
+        },
+        {
           "tier": "ru",
           "rank": 182,
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 135,
-          "usage": "0.24"
-        },
-        {
           "tier": "zu",
           "rank": 50,
           "usage": "3.38"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 166,
-          "usage": "0.08"
         },
         {
           "tier": "monotype",
@@ -11005,6 +11000,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 178,
           "usage": "0.16"
+        },
+        {
+          "tier": "pu",
+          "rank": 135,
+          "usage": "0.24"
         },
         {
           "tier": "nationaldex",
@@ -11130,11 +11130,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 131,
-          "usage": "0.27"
-        },
-        {
           "tier": "ou",
           "rank": 34,
           "usage": "4.67"
@@ -11143,6 +11138,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 59,
           "usage": "3.39"
+        },
+        {
+          "tier": "ubers",
+          "rank": 131,
+          "usage": "0.27"
         },
         {
           "tier": "doublesou",
@@ -11483,11 +11483,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 166,
-          "usage": "0.13"
-        },
-        {
           "tier": "ou",
           "rank": 28,
           "usage": "6.23"
@@ -11496,6 +11491,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 71,
           "usage": "2.74"
+        },
+        {
+          "tier": "ubers",
+          "rank": 166,
+          "usage": "0.13"
         },
         {
           "tier": "doublesou",
@@ -11687,14 +11687,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 231,
-          "usage": "0.01"
-        },
-        {
           "tier": "zu",
           "rank": 192,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 231,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -11759,11 +11759,6 @@ window.localDB = {
           "usage": "6.96"
         },
         {
-          "tier": "ubers",
-          "rank": 104,
-          "usage": "0.44"
-        },
-        {
           "tier": "ou",
           "rank": 7,
           "usage": "19.46"
@@ -11772,6 +11767,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 21,
           "usage": "7.57"
+        },
+        {
+          "tier": "ubers",
+          "rank": 104,
+          "usage": "0.44"
         },
         {
           "tier": "doublesou",
@@ -12374,24 +12374,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 25,
-          "usage": "8.36"
-        },
-        {
           "tier": "vgc2025",
           "rank": 127,
           "usage": "0.17"
         },
         {
+          "tier": "ru",
+          "rank": 25,
+          "usage": "8.36"
+        },
+        {
           "tier": "uu",
           "rank": 54,
           "usage": "2.08"
-        },
-        {
-          "tier": "ubers",
-          "rank": 155,
-          "usage": "0.16"
         },
         {
           "tier": "ou",
@@ -12402,6 +12397,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 222,
           "usage": "0.12"
+        },
+        {
+          "tier": "ubers",
+          "rank": 155,
+          "usage": "0.16"
         },
         {
           "tier": "doublesou",
@@ -12833,11 +12833,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 144,
-          "usage": "0.20"
-        },
-        {
           "tier": "zu",
           "rank": 29,
           "usage": "7.16"
@@ -12851,6 +12846,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 285,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 144,
+          "usage": "0.20"
         },
         {
           "tier": "nationaldex",
@@ -12995,7 +12995,7 @@ window.localDB = {
           "evs": "24 HP / 252 ATK / 232 SPE",
           "moves": [
             "Dragon Dance",
-            "Waterfall",
+            "Liquidation",
             "Ice Punch",
             "Substitute / Trailblaze / Aqua Jet"
           ]
@@ -13175,14 +13175,14 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 222,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 167,
           "usage": "0.12"
+        },
+        {
+          "tier": "pu",
+          "rank": 222,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -13281,14 +13281,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 136,
-          "usage": "0.24"
-        },
-        {
           "tier": "zu",
           "rank": 82,
           "usage": "1.15"
+        },
+        {
+          "tier": "pu",
+          "rank": 136,
+          "usage": "0.24"
         }
       ],
       "types": [
@@ -13490,14 +13490,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 181,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 173,
           "usage": "0.11"
+        },
+        {
+          "tier": "monotype",
+          "rank": 247,
+          "usage": "0.07"
         },
         {
           "tier": "ubers",
@@ -13505,9 +13505,9 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "monotype",
-          "rank": 247,
-          "usage": "0.07"
+          "tier": "pu",
+          "rank": 181,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -13634,14 +13634,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 10,
-          "usage": "19.90"
-        },
-        {
           "tier": "zu",
           "rank": 156,
           "usage": "0.15"
+        },
+        {
+          "tier": "lc",
+          "rank": 10,
+          "usage": "19.90"
         }
       ],
       "types": [
@@ -13652,7 +13652,7 @@ window.localDB = {
         {
           "name": "Pivot",
           "tier": "lc",
-          "ability": "Volt Absorb",
+          "ability": "Water Absorb",
           "item": "Eviolite",
           "nature": "Timid",
           "teraType": "Normal",
@@ -13731,11 +13731,6 @@ window.localDB = {
           "usage": "0.12"
         },
         {
-          "tier": "pu",
-          "rank": 48,
-          "usage": "3.76"
-        },
-        {
           "tier": "zu",
           "rank": 170,
           "usage": "0.11"
@@ -13744,6 +13739,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 265,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 48,
+          "usage": "3.76"
         }
       ],
       "types": [
@@ -14270,9 +14270,9 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 153,
-          "usage": "0.16"
+          "tier": "vgc2025",
+          "rank": 183,
+          "usage": "0.05"
         },
         {
           "tier": "zu",
@@ -14280,9 +14280,9 @@ window.localDB = {
           "usage": "0.41"
         },
         {
-          "tier": "vgc2025",
-          "rank": 183,
-          "usage": "0.05"
+          "tier": "pu",
+          "rank": 153,
+          "usage": "0.16"
         }
       ],
       "types": [
@@ -14326,14 +14326,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 105,
-          "usage": "0.58"
-        },
-        {
           "tier": "monotype",
           "rank": 287,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 105,
+          "usage": "0.58"
         }
       ],
       "types": [
@@ -14443,11 +14443,6 @@ window.localDB = {
           "usage": "5.00"
         },
         {
-          "tier": "ubers",
-          "rank": 174,
-          "usage": "0.11"
-        },
-        {
           "tier": "ou",
           "rank": 97,
           "usage": "0.60"
@@ -14456,6 +14451,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 48,
           "usage": "4.26"
+        },
+        {
+          "tier": "ubers",
+          "rank": 174,
+          "usage": "0.11"
         },
         {
           "tier": "doublesou",
@@ -14695,14 +14695,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 191,
-          "usage": "0.05"
-        },
-        {
           "tier": "ubers",
           "rank": 175,
           "usage": "0.11"
+        },
+        {
+          "tier": "pu",
+          "rank": 191,
+          "usage": "0.05"
         },
         {
           "tier": "nationaldex",
@@ -14755,24 +14755,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 16,
-          "usage": "10.70"
-        },
-        {
           "tier": "vgc2025",
           "rank": 253,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 16,
+          "usage": "10.70"
+        },
+        {
           "tier": "uu",
           "rank": 45,
           "usage": "3.57"
-        },
-        {
-          "tier": "ubers",
-          "rank": 248,
-          "usage": "0.03"
         },
         {
           "tier": "ou",
@@ -14783,6 +14778,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 160,
           "usage": "0.46"
+        },
+        {
+          "tier": "ubers",
+          "rank": 248,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -14973,19 +14973,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 193,
-          "usage": "0.04"
+          "tier": "vgc2025",
+          "rank": 116,
+          "usage": "0.22"
         },
         {
           "tier": "zu",
           "rank": 222,
           "usage": "0.01"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 116,
-          "usage": "0.22"
         },
         {
           "tier": "ubers",
@@ -14996,6 +14991,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 104,
           "usage": "0.73"
+        },
+        {
+          "tier": "pu",
+          "rank": 193,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -15343,11 +15343,6 @@ window.localDB = {
           "usage": "1.21"
         },
         {
-          "tier": "ubers",
-          "rank": 165,
-          "usage": "0.13"
-        },
-        {
           "tier": "ou",
           "rank": 188,
           "usage": "0.06"
@@ -15356,6 +15351,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 101,
           "usage": "1.54"
+        },
+        {
+          "tier": "ubers",
+          "rank": 165,
+          "usage": "0.13"
         },
         {
           "tier": "doublesou",
@@ -15520,11 +15520,6 @@ window.localDB = {
           "usage": "0.63"
         },
         {
-          "tier": "ubers",
-          "rank": 160,
-          "usage": "0.14"
-        },
-        {
           "tier": "ou",
           "rank": 171,
           "usage": "0.10"
@@ -15533,6 +15528,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 218,
           "usage": "0.13"
+        },
+        {
+          "tier": "ubers",
+          "rank": 160,
+          "usage": "0.14"
         },
         {
           "tier": "doublesou",
@@ -15672,11 +15672,6 @@ window.localDB = {
           "usage": "0.29"
         },
         {
-          "tier": "ubers",
-          "rank": 129,
-          "usage": "0.28"
-        },
-        {
           "tier": "ou",
           "rank": 78,
           "usage": "1.15"
@@ -15685,6 +15680,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 244,
           "usage": "0.08"
+        },
+        {
+          "tier": "ubers",
+          "rank": 129,
+          "usage": "0.28"
         },
         {
           "tier": "doublesou",
@@ -15814,19 +15814,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 226,
-          "usage": "0.01"
+          "tier": "vgc2025",
+          "rank": 82,
+          "usage": "0.53"
         },
         {
           "tier": "zu",
           "rank": 201,
           "usage": "0.04"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 82,
-          "usage": "0.53"
         },
         {
           "tier": "ubers",
@@ -15837,6 +15832,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 95,
           "usage": "0.93"
+        },
+        {
+          "tier": "pu",
+          "rank": 226,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -15906,11 +15906,6 @@ window.localDB = {
           "usage": "12.90"
         },
         {
-          "tier": "ubers",
-          "rank": 268,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 142,
           "usage": "0.16"
@@ -15919,6 +15914,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 113,
           "usage": "1.09"
+        },
+        {
+          "tier": "ubers",
+          "rank": 268,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -16133,14 +16133,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 211,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 197,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 211,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -16406,11 +16406,6 @@ window.localDB = {
           "usage": "1.22"
         },
         {
-          "tier": "ubers",
-          "rank": 176,
-          "usage": "0.11"
-        },
-        {
           "tier": "ou",
           "rank": 216,
           "usage": "0.03"
@@ -16419,6 +16414,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 60,
           "usage": "3.38"
+        },
+        {
+          "tier": "ubers",
+          "rank": 176,
+          "usage": "0.11"
         },
         {
           "tier": "nationaldex",
@@ -16925,14 +16925,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 131,
-          "usage": "0.26"
-        },
-        {
           "tier": "zu",
           "rank": 179,
           "usage": "0.09"
+        },
+        {
+          "tier": "pu",
+          "rank": 131,
+          "usage": "0.26"
         }
       ],
       "types": [
@@ -16990,11 +16990,6 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 47,
-          "usage": "3.79"
-        },
-        {
           "tier": "ou",
           "rank": 208,
           "usage": "0.04"
@@ -17003,6 +16998,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 277,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 47,
+          "usage": "3.79"
         }
       ],
       "types": [
@@ -17122,11 +17122,6 @@ window.localDB = {
           "usage": "10.14"
         },
         {
-          "tier": "ubers",
-          "rank": 134,
-          "usage": "0.25"
-        },
-        {
           "tier": "ou",
           "rank": 53,
           "usage": "3.09"
@@ -17135,6 +17130,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 24,
           "usage": "7.09"
+        },
+        {
+          "tier": "ubers",
+          "rank": 134,
+          "usage": "0.25"
         },
         {
           "tier": "doublesou",
@@ -17541,11 +17541,6 @@ window.localDB = {
           "usage": "3.08"
         },
         {
-          "tier": "pu",
-          "rank": 5,
-          "usage": "18.39"
-        },
-        {
           "tier": "uu",
           "rank": 152,
           "usage": "0.15"
@@ -17559,6 +17554,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 138,
           "usage": "0.65"
+        },
+        {
+          "tier": "pu",
+          "rank": 5,
+          "usage": "18.39"
         },
         {
           "tier": "nationaldex",
@@ -17743,14 +17743,14 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "pu",
-          "rank": 60,
-          "usage": "2.71"
-        },
-        {
           "tier": "zu",
           "rank": 33,
           "usage": "5.92"
+        },
+        {
+          "tier": "pu",
+          "rank": 60,
+          "usage": "2.71"
         }
       ],
       "types": [
@@ -17900,11 +17900,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 111,
-          "usage": "0.49"
-        },
-        {
           "tier": "zu",
           "rank": 78,
           "usage": "1.27"
@@ -17918,6 +17913,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 260,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 111,
+          "usage": "0.49"
         },
         {
           "tier": "nationaldex",
@@ -18071,14 +18071,14 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 183,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 131,
           "usage": "0.30"
+        },
+        {
+          "tier": "monotype",
+          "rank": 304,
+          "usage": "0.02"
         },
         {
           "tier": "ubers",
@@ -18086,9 +18086,9 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "monotype",
-          "rank": 304,
-          "usage": "0.02"
+          "tier": "pu",
+          "rank": 183,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -18137,14 +18137,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 131,
-          "usage": "0.05"
-        },
-        {
           "tier": "monotype",
           "rank": 295,
           "usage": "0.03"
+        },
+        {
+          "tier": "lc",
+          "rank": 131,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -18198,11 +18198,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 180,
-          "usage": "0.06"
-        },
-        {
           "tier": "zu",
           "rank": 68,
           "usage": "1.98"
@@ -18211,6 +18206,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 178,
           "usage": "0.32"
+        },
+        {
+          "tier": "pu",
+          "rank": 180,
+          "usage": "0.06"
         },
         {
           "tier": "nationaldex",
@@ -18634,11 +18634,6 @@ window.localDB = {
           "usage": "25.82"
         },
         {
-          "tier": "ubers",
-          "rank": 73,
-          "usage": "1.06"
-        },
-        {
           "tier": "ou",
           "rank": 44,
           "usage": "3.86"
@@ -18647,6 +18642,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 33,
           "usage": "6.23"
+        },
+        {
+          "tier": "ubers",
+          "rank": 73,
+          "usage": "1.06"
         },
         {
           "tier": "doublesou",
@@ -18877,11 +18877,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 118,
-          "usage": "0.43"
-        },
-        {
           "tier": "zu",
           "rank": 18,
           "usage": "9.75"
@@ -18895,6 +18890,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 322,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 118,
+          "usage": "0.43"
         }
       ],
       "types": [
@@ -18994,29 +18994,19 @@ window.localDB = {
           "usage": "4.24"
         },
         {
-          "tier": "ru",
-          "rank": 105,
-          "usage": "0.57"
-        },
-        {
-          "tier": "pu",
-          "rank": 65,
-          "usage": "2.29"
-        },
-        {
           "tier": "vgc2025",
           "rank": 184,
           "usage": "0.05"
         },
         {
+          "tier": "ru",
+          "rank": 105,
+          "usage": "0.57"
+        },
+        {
           "tier": "uu",
           "rank": 128,
           "usage": "0.29"
-        },
-        {
-          "tier": "ubers",
-          "rank": 219,
-          "usage": "0.04"
         },
         {
           "tier": "ou",
@@ -19029,9 +19019,19 @@ window.localDB = {
           "usage": "0.98"
         },
         {
+          "tier": "ubers",
+          "rank": 219,
+          "usage": "0.04"
+        },
+        {
           "tier": "doublesou",
           "rank": 45,
           "usage": "3.48"
+        },
+        {
+          "tier": "pu",
+          "rank": 65,
+          "usage": "2.29"
         },
         {
           "tier": "nationaldex",
@@ -19227,11 +19227,6 @@ window.localDB = {
           "usage": "15.21"
         },
         {
-          "tier": "ubers",
-          "rank": 149,
-          "usage": "0.18"
-        },
-        {
           "tier": "ou",
           "rank": 233,
           "usage": "0.03"
@@ -19240,6 +19235,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 198,
           "usage": "0.21"
+        },
+        {
+          "tier": "ubers",
+          "rank": 149,
+          "usage": "0.18"
         },
         {
           "tier": "nationaldex",
@@ -19324,29 +19324,19 @@ window.localDB = {
           "usage": "1.05"
         },
         {
-          "tier": "ru",
-          "rank": 167,
-          "usage": "0.08"
-        },
-        {
-          "tier": "pu",
-          "rank": 54,
-          "usage": "3.27"
-        },
-        {
           "tier": "vgc2025",
           "rank": 139,
           "usage": "0.13"
         },
         {
+          "tier": "ru",
+          "rank": 167,
+          "usage": "0.08"
+        },
+        {
           "tier": "uu",
           "rank": 94,
           "usage": "0.79"
-        },
-        {
-          "tier": "ubers",
-          "rank": 178,
-          "usage": "0.10"
         },
         {
           "tier": "ou",
@@ -19359,9 +19349,19 @@ window.localDB = {
           "usage": "1.49"
         },
         {
+          "tier": "ubers",
+          "rank": 178,
+          "usage": "0.10"
+        },
+        {
           "tier": "doublesou",
           "rank": 69,
           "usage": "1.81"
+        },
+        {
+          "tier": "pu",
+          "rank": 54,
+          "usage": "3.27"
         },
         {
           "tier": "nationaldex",
@@ -19600,7 +19600,7 @@ window.localDB = {
           "moves": [
             "Double-Edge",
             "Earthquake",
-            "Thief / Bite",
+            "Throat Chop",
             "Trick"
           ]
         },
@@ -19616,7 +19616,7 @@ window.localDB = {
             "Calm Mind",
             "Tera Blast",
             "Earth Power",
-            "Shadow Ball"
+            "Substitute / Shadow Ball"
           ]
         }
       ],
@@ -19666,14 +19666,14 @@ window.localDB = {
           "usage": "0.37"
         },
         {
+          "tier": "vgc2025",
+          "rank": 13,
+          "usage": "16.02"
+        },
+        {
           "tier": "ru",
           "rank": 156,
           "usage": "0.11"
-        },
-        {
-          "tier": "pu",
-          "rank": 87,
-          "usage": "1.13"
         },
         {
           "tier": "zu",
@@ -19681,19 +19681,9 @@ window.localDB = {
           "usage": "2.10"
         },
         {
-          "tier": "vgc2025",
-          "rank": 13,
-          "usage": "16.02"
-        },
-        {
           "tier": "uu",
           "rank": 123,
           "usage": "0.36"
-        },
-        {
-          "tier": "ubers",
-          "rank": 32,
-          "usage": "4.29"
         },
         {
           "tier": "ou",
@@ -19706,9 +19696,19 @@ window.localDB = {
           "usage": "0.28"
         },
         {
+          "tier": "ubers",
+          "rank": 32,
+          "usage": "4.29"
+        },
+        {
           "tier": "doublesou",
           "rank": 41,
           "usage": "4.32"
+        },
+        {
+          "tier": "pu",
+          "rank": 87,
+          "usage": "1.13"
         },
         {
           "tier": "nationaldex",
@@ -19922,14 +19922,14 @@ window.localDB = {
           "usage": "0.46"
         },
         {
+          "tier": "vgc2025",
+          "rank": 165,
+          "usage": "0.08"
+        },
+        {
           "tier": "ru",
           "rank": 188,
           "usage": "0.04"
-        },
-        {
-          "tier": "pu",
-          "rank": 95,
-          "usage": "0.87"
         },
         {
           "tier": "zu",
@@ -19937,19 +19937,9 @@ window.localDB = {
           "usage": "23.00"
         },
         {
-          "tier": "vgc2025",
-          "rank": 165,
-          "usage": "0.08"
-        },
-        {
           "tier": "uu",
           "rank": 228,
           "usage": "0.03"
-        },
-        {
-          "tier": "ubers",
-          "rank": 316,
-          "usage": "0.01"
         },
         {
           "tier": "monotype",
@@ -19957,9 +19947,19 @@ window.localDB = {
           "usage": "0.02"
         },
         {
+          "tier": "ubers",
+          "rank": 316,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 141,
           "usage": "0.31"
+        },
+        {
+          "tier": "pu",
+          "rank": 95,
+          "usage": "0.87"
         },
         {
           "tier": "nationaldex",
@@ -20247,11 +20247,6 @@ window.localDB = {
           "usage": "5.21"
         },
         {
-          "tier": "ubers",
-          "rank": 34,
-          "usage": "4.06"
-        },
-        {
           "tier": "ou",
           "rank": 47,
           "usage": "3.45"
@@ -20260,6 +20255,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 110,
           "usage": "1.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 34,
+          "usage": "4.06"
         },
         {
           "tier": "doublesou",
@@ -20543,14 +20543,14 @@ window.localDB = {
           "usage": "0.18"
         },
         {
-          "tier": "ubers",
-          "rank": 324,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 192,
           "usage": "0.05"
+        },
+        {
+          "tier": "ubers",
+          "rank": 324,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -20650,14 +20650,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 1,
-          "usage": "23.38"
-        },
-        {
           "tier": "vgc2025",
           "rank": 111,
           "usage": "0.23"
+        },
+        {
+          "tier": "ru",
+          "rank": 1,
+          "usage": "23.38"
         },
         {
           "tier": "uu",
@@ -20857,11 +20857,6 @@ window.localDB = {
           "usage": "0.99"
         },
         {
-          "tier": "ubers",
-          "rank": 258,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 154,
           "usage": "0.14"
@@ -20870,6 +20865,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 157,
           "usage": "0.48"
+        },
+        {
+          "tier": "ubers",
+          "rank": 258,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -21174,11 +21174,6 @@ window.localDB = {
           "usage": "13.26"
         },
         {
-          "tier": "ubers",
-          "rank": 56,
-          "usage": "1.80"
-        },
-        {
           "tier": "ou",
           "rank": 46,
           "usage": "3.75"
@@ -21187,6 +21182,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 76,
           "usage": "2.59"
+        },
+        {
+          "tier": "ubers",
+          "rank": 56,
+          "usage": "1.80"
         },
         {
           "tier": "doublesou",
@@ -22035,11 +22035,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "pu",
-          "rank": 49,
-          "usage": "3.74"
-        },
-        {
           "tier": "zu",
           "rank": 83,
           "usage": "1.15"
@@ -22048,11 +22043,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 201,
           "usage": "0.04"
-        },
-        {
-          "tier": "ubers",
-          "rank": 276,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -22065,9 +22055,19 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "ubers",
+          "rank": 276,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 298,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 49,
+          "usage": "3.74"
         },
         {
           "tier": "nationaldex",
@@ -22238,14 +22238,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 210,
-          "usage": "0.03"
-        },
-        {
           "tier": "zu",
           "rank": 174,
           "usage": "0.10"
+        },
+        {
+          "tier": "pu",
+          "rank": 210,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -22290,14 +22290,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 141,
-          "usage": "0.22"
-        },
-        {
           "tier": "ou",
           "rank": 85,
           "usage": "0.90"
+        },
+        {
+          "tier": "ubers",
+          "rank": 141,
+          "usage": "0.22"
         },
         {
           "tier": "doublesou",
@@ -22542,24 +22542,19 @@ window.localDB = {
           "usage": "20.49"
         },
         {
-          "tier": "ru",
-          "rank": 49,
-          "usage": "4.33"
-        },
-        {
           "tier": "vgc2025",
           "rank": 204,
           "usage": "0.04"
         },
         {
+          "tier": "ru",
+          "rank": 49,
+          "usage": "4.33"
+        },
+        {
           "tier": "uu",
           "rank": 69,
           "usage": "1.42"
-        },
-        {
-          "tier": "ubers",
-          "rank": 251,
-          "usage": "0.03"
         },
         {
           "tier": "ou",
@@ -22570,6 +22565,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 30,
           "usage": "6.48"
+        },
+        {
+          "tier": "ubers",
+          "rank": 251,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -23351,14 +23351,14 @@ window.localDB = {
           "usage": "0.25"
         },
         {
+          "tier": "vgc2025",
+          "rank": 61,
+          "usage": "1.00"
+        },
+        {
           "tier": "ru",
           "rank": 58,
           "usage": "3.02"
-        },
-        {
-          "tier": "pu",
-          "rank": 192,
-          "usage": "0.04"
         },
         {
           "tier": "zu",
@@ -23366,19 +23366,9 @@ window.localDB = {
           "usage": "0.83"
         },
         {
-          "tier": "vgc2025",
-          "rank": 61,
-          "usage": "1.00"
-        },
-        {
           "tier": "uu",
           "rank": 208,
           "usage": "0.04"
-        },
-        {
-          "tier": "ubers",
-          "rank": 311,
-          "usage": "0.01"
         },
         {
           "tier": "monotype",
@@ -23386,9 +23376,19 @@ window.localDB = {
           "usage": "0.07"
         },
         {
+          "tier": "ubers",
+          "rank": 311,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 93,
           "usage": "0.96"
+        },
+        {
+          "tier": "pu",
+          "rank": 192,
+          "usage": "0.04"
         },
         {
           "tier": "nationaldex",
@@ -23579,24 +23579,19 @@ window.localDB = {
           "usage": "0.33"
         },
         {
+          "tier": "vgc2025",
+          "rank": 228,
+          "usage": "0.02"
+        },
+        {
           "tier": "ru",
           "rank": 80,
           "usage": "1.47"
         },
         {
-          "tier": "pu",
-          "rank": 167,
-          "usage": "0.09"
-        },
-        {
           "tier": "zu",
           "rank": 108,
           "usage": "0.55"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 228,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -23612,6 +23607,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 176,
           "usage": "0.16"
+        },
+        {
+          "tier": "pu",
+          "rank": 167,
+          "usage": "0.09"
         },
         {
           "tier": "nationaldex",
@@ -23847,11 +23847,6 @@ window.localDB = {
           "usage": "3.55"
         },
         {
-          "tier": "ubers",
-          "rank": 119,
-          "usage": "0.32"
-        },
-        {
           "tier": "ou",
           "rank": 56,
           "usage": "2.56"
@@ -23860,6 +23855,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 61,
           "usage": "3.31"
+        },
+        {
+          "tier": "ubers",
+          "rank": 119,
+          "usage": "0.32"
         },
         {
           "tier": "doublesou",
@@ -24186,24 +24186,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 21,
-          "usage": "9.40"
-        },
-        {
           "tier": "vgc2025",
           "rank": 255,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 21,
+          "usage": "9.40"
+        },
+        {
           "tier": "uu",
           "rank": 24,
           "usage": "9.36"
-        },
-        {
-          "tier": "ubers",
-          "rank": 290,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -24214,6 +24209,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 225,
           "usage": "0.11"
+        },
+        {
+          "tier": "ubers",
+          "rank": 290,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -24430,11 +24430,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 232,
-          "usage": "0.01"
-        },
-        {
           "tier": "zu",
           "rank": 89,
           "usage": "0.90"
@@ -24448,6 +24443,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 262,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 232,
+          "usage": "0.01"
         },
         {
           "tier": "nationaldex",
@@ -24547,24 +24547,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 30,
-          "usage": "7.27"
-        },
-        {
           "tier": "vgc2025",
           "rank": 162,
           "usage": "0.09"
         },
         {
+          "tier": "ru",
+          "rank": 30,
+          "usage": "7.27"
+        },
+        {
           "tier": "uu",
           "rank": 138,
           "usage": "0.20"
-        },
-        {
-          "tier": "ubers",
-          "rank": 145,
-          "usage": "0.21"
         },
         {
           "tier": "ou",
@@ -24575,6 +24570,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 54,
           "usage": "3.91"
+        },
+        {
+          "tier": "ubers",
+          "rank": 145,
+          "usage": "0.21"
         },
         {
           "tier": "doublesou",
@@ -24873,19 +24873,14 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 202,
-          "usage": "0.04"
+          "tier": "vgc2025",
+          "rank": 178,
+          "usage": "0.06"
         },
         {
           "tier": "zu",
           "rank": 97,
           "usage": "0.69"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 178,
-          "usage": "0.06"
         },
         {
           "tier": "uu",
@@ -24901,6 +24896,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 117,
           "usage": "0.49"
+        },
+        {
+          "tier": "pu",
+          "rank": 202,
+          "usage": "0.04"
         },
         {
           "tier": "nationaldex",
@@ -25296,11 +25296,6 @@ window.localDB = {
           "usage": "0.24"
         },
         {
-          "tier": "pu",
-          "rank": 31,
-          "usage": "6.84"
-        },
-        {
           "tier": "uu",
           "rank": 199,
           "usage": "0.05"
@@ -25319,6 +25314,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 244,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 31,
+          "usage": "6.84"
         }
       ],
       "types": [
@@ -25654,14 +25654,14 @@ window.localDB = {
           "usage": "0.64"
         },
         {
+          "tier": "vgc2025",
+          "rank": 66,
+          "usage": "0.78"
+        },
+        {
           "tier": "ru",
           "rank": 86,
           "usage": "1.26"
-        },
-        {
-          "tier": "pu",
-          "rank": 72,
-          "usage": "1.99"
         },
         {
           "tier": "zu",
@@ -25669,19 +25669,9 @@ window.localDB = {
           "usage": "3.86"
         },
         {
-          "tier": "vgc2025",
-          "rank": 66,
-          "usage": "0.78"
-        },
-        {
           "tier": "uu",
           "rank": 259,
           "usage": "0.01"
-        },
-        {
-          "tier": "ubers",
-          "rank": 101,
-          "usage": "0.46"
         },
         {
           "tier": "ou",
@@ -25694,9 +25684,19 @@ window.localDB = {
           "usage": "4.57"
         },
         {
+          "tier": "ubers",
+          "rank": 101,
+          "usage": "0.46"
+        },
+        {
           "tier": "doublesou",
           "rank": 101,
           "usage": "0.75"
+        },
+        {
+          "tier": "pu",
+          "rank": 72,
+          "usage": "1.99"
         },
         {
           "tier": "nationaldex",
@@ -26175,9 +26175,9 @@ window.localDB = {
           "usage": "0.27"
         },
         {
-          "tier": "pu",
-          "rank": 133,
-          "usage": "0.26"
+          "tier": "vgc2025",
+          "rank": 209,
+          "usage": "0.03"
         },
         {
           "tier": "zu",
@@ -26185,19 +26185,9 @@ window.localDB = {
           "usage": "3.69"
         },
         {
-          "tier": "vgc2025",
-          "rank": 209,
-          "usage": "0.03"
-        },
-        {
           "tier": "uu",
           "rank": 66,
           "usage": "1.63"
-        },
-        {
-          "tier": "ubers",
-          "rank": 288,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -26210,9 +26200,19 @@ window.localDB = {
           "usage": "0.12"
         },
         {
+          "tier": "ubers",
+          "rank": 288,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 185,
           "usage": "0.14"
+        },
+        {
+          "tier": "pu",
+          "rank": 133,
+          "usage": "0.26"
         }
       ],
       "types": [
@@ -26419,14 +26419,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 223,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 204,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 223,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -26526,11 +26526,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 69,
-          "usage": "2.05"
-        },
-        {
           "tier": "zu",
           "rank": 104,
           "usage": "0.59"
@@ -26539,6 +26534,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 276,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 69,
+          "usage": "2.05"
         }
       ],
       "types": [
@@ -26586,9 +26586,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 166,
-          "usage": "0.10"
+          "tier": "vgc2025",
+          "rank": 174,
+          "usage": "0.06"
         },
         {
           "tier": "zu",
@@ -26596,9 +26596,9 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "vgc2025",
-          "rank": 174,
-          "usage": "0.06"
+          "tier": "monotype",
+          "rank": 148,
+          "usage": "0.57"
         },
         {
           "tier": "ubers",
@@ -26606,14 +26606,14 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "monotype",
-          "rank": 148,
-          "usage": "0.57"
-        },
-        {
           "tier": "doublesou",
           "rank": 249,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 166,
+          "usage": "0.10"
         },
         {
           "tier": "nationaldex",
@@ -26772,14 +26772,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 182,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 114,
           "usage": "0.43"
+        },
+        {
+          "tier": "pu",
+          "rank": 182,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -27165,14 +27165,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "zu",
-          "rank": 72,
-          "usage": "1.58"
-        },
-        {
           "tier": "vgc2025",
           "rank": 186,
           "usage": "0.05"
+        },
+        {
+          "tier": "zu",
+          "rank": 72,
+          "usage": "1.58"
         },
         {
           "tier": "monotype",
@@ -27252,14 +27252,14 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "vgc2025",
+          "rank": 34,
+          "usage": "4.38"
+        },
+        {
           "tier": "ru",
           "rank": 77,
           "usage": "1.56"
-        },
-        {
-          "tier": "pu",
-          "rank": 107,
-          "usage": "0.55"
         },
         {
           "tier": "zu",
@@ -27267,19 +27267,9 @@ window.localDB = {
           "usage": "0.71"
         },
         {
-          "tier": "vgc2025",
-          "rank": 34,
-          "usage": "4.38"
-        },
-        {
           "tier": "uu",
           "rank": 71,
           "usage": "1.41"
-        },
-        {
-          "tier": "ubers",
-          "rank": 137,
-          "usage": "0.23"
         },
         {
           "tier": "ou",
@@ -27292,9 +27282,19 @@ window.localDB = {
           "usage": "1.87"
         },
         {
+          "tier": "ubers",
+          "rank": 137,
+          "usage": "0.23"
+        },
+        {
           "tier": "doublesou",
           "rank": 11,
           "usage": "14.54"
+        },
+        {
+          "tier": "pu",
+          "rank": 107,
+          "usage": "0.55"
         },
         {
           "tier": "nationaldex",
@@ -27488,14 +27488,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 175,
-          "usage": "0.07"
-        },
-        {
           "tier": "zu",
           "rank": 145,
           "usage": "0.18"
+        },
+        {
+          "tier": "pu",
+          "rank": 175,
+          "usage": "0.07"
         }
       ],
       "types": [
@@ -27593,6 +27593,11 @@ window.localDB = {
       ],
       "allRanks": [
         {
+          "tier": "monotype",
+          "rank": 202,
+          "usage": "0.17"
+        },
+        {
           "tier": "lc",
           "rank": 16,
           "usage": "13.98"
@@ -27601,11 +27606,6 @@ window.localDB = {
           "tier": "ubers",
           "rank": 240,
           "usage": "0.03"
-        },
-        {
-          "tier": "monotype",
-          "rank": 202,
-          "usage": "0.17"
         }
       ],
       "types": [
@@ -27759,7 +27759,7 @@ window.localDB = {
             "Stealth Rock",
             "Earthquake",
             "Scale Shot",
-            "U-turn / Stone Edge"
+            "U-turn"
           ]
         },
         {
@@ -27772,7 +27772,7 @@ window.localDB = {
           "evs": "252 ATK / 4 SPD / 252 SPE",
           "moves": [
             "Earthquake",
-            "Outrage / Dragon Claw / Stone Edge",
+            "Outrage / Dragon Claw",
             "First Impression",
             "U-turn"
           ]
@@ -27788,8 +27788,8 @@ window.localDB = {
           "moves": [
             "Dragon Dance",
             "Earthquake",
-            "Stone Edge",
-            "Scale Shot / Fire Punch"
+            "Scale Shot",
+            "Fire Punch"
           ]
         },
         {
@@ -27798,7 +27798,7 @@ window.localDB = {
           "ability": "Levitate",
           "item": "Choice Scarf",
           "nature": "Jolly",
-          "teraType": "Steel / Dragon",
+          "teraType": "Ground / Dragon",
           "evs": "252 ATK / 4 SPD / 252 SPE",
           "moves": [
             "Earthquake",
@@ -27942,14 +27942,14 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "pu",
-          "rank": 119,
-          "usage": "0.43"
-        },
-        {
           "tier": "zu",
           "rank": 123,
           "usage": "0.36"
+        },
+        {
+          "tier": "pu",
+          "rank": 119,
+          "usage": "0.43"
         },
         {
           "tier": "nationaldex",
@@ -28164,11 +28164,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "pu",
-          "rank": 160,
-          "usage": "0.12"
-        },
-        {
           "tier": "zu",
           "rank": 74,
           "usage": "1.45"
@@ -28182,6 +28177,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 256,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 160,
+          "usage": "0.12"
         }
       ],
       "types": [
@@ -28241,14 +28241,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 188,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 211,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 188,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -28434,14 +28434,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 113,
-          "usage": "0.49"
-        },
-        {
           "tier": "zu",
           "rank": 12,
           "usage": "12.90"
+        },
+        {
+          "tier": "pu",
+          "rank": 113,
+          "usage": "0.49"
         }
       ],
       "types": [
@@ -29008,29 +29008,19 @@ window.localDB = {
           "usage": "1.53"
         },
         {
-          "tier": "ru",
-          "rank": 146,
-          "usage": "0.15"
-        },
-        {
-          "tier": "pu",
-          "rank": 6,
-          "usage": "18.14"
-        },
-        {
           "tier": "vgc2025",
           "rank": 199,
           "usage": "0.04"
         },
         {
+          "tier": "ru",
+          "rank": 146,
+          "usage": "0.15"
+        },
+        {
           "tier": "uu",
           "rank": 93,
           "usage": "0.80"
-        },
-        {
-          "tier": "ubers",
-          "rank": 194,
-          "usage": "0.07"
         },
         {
           "tier": "ou",
@@ -29043,9 +29033,19 @@ window.localDB = {
           "usage": "0.03"
         },
         {
+          "tier": "ubers",
+          "rank": 194,
+          "usage": "0.07"
+        },
+        {
           "tier": "doublesou",
           "rank": 81,
           "usage": "1.32"
+        },
+        {
+          "tier": "pu",
+          "rank": 6,
+          "usage": "18.14"
         },
         {
           "tier": "nationaldex",
@@ -29312,11 +29312,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 230,
-          "usage": "0.01"
-        },
-        {
           "tier": "zu",
           "rank": 66,
           "usage": "1.99"
@@ -29325,6 +29320,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 298,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 230,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -29434,14 +29434,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
+          "tier": "vgc2025",
+          "rank": 110,
+          "usage": "0.25"
+        },
+        {
           "tier": "ru",
           "rank": 218,
           "usage": "0.02"
-        },
-        {
-          "tier": "pu",
-          "rank": 199,
-          "usage": "0.04"
         },
         {
           "tier": "zu",
@@ -29449,9 +29449,9 @@ window.localDB = {
           "usage": "0.69"
         },
         {
-          "tier": "vgc2025",
-          "rank": 110,
-          "usage": "0.25"
+          "tier": "monotype",
+          "rank": 292,
+          "usage": "0.03"
         },
         {
           "tier": "ubers",
@@ -29459,14 +29459,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "monotype",
-          "rank": 292,
-          "usage": "0.03"
-        },
-        {
           "tier": "doublesou",
           "rank": 121,
           "usage": "0.46"
+        },
+        {
+          "tier": "pu",
+          "rank": 199,
+          "usage": "0.04"
         },
         {
           "tier": "nationaldex",
@@ -29515,14 +29515,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 198,
-          "usage": "0.04"
-        },
-        {
           "tier": "zu",
           "rank": 193,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 198,
+          "usage": "0.04"
         },
         {
           "tier": "nationaldex",
@@ -29586,11 +29586,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 172,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 132,
           "usage": "0.29"
@@ -29599,6 +29594,11 @@ window.localDB = {
           "tier": "uu",
           "rank": 267,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 172,
+          "usage": "0.08"
         }
       ],
       "types": [
@@ -30355,11 +30355,6 @@ window.localDB = {
           "usage": "4.39"
         },
         {
-          "tier": "ubers",
-          "rank": 128,
-          "usage": "0.28"
-        },
-        {
           "tier": "ou",
           "rank": 139,
           "usage": "0.17"
@@ -30368,6 +30363,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 153,
           "usage": "0.49"
+        },
+        {
+          "tier": "ubers",
+          "rank": 128,
+          "usage": "0.28"
         },
         {
           "tier": "doublesou",
@@ -30722,11 +30722,6 @@ window.localDB = {
           "usage": "8.29"
         },
         {
-          "tier": "ubers",
-          "rank": 183,
-          "usage": "0.09"
-        },
-        {
           "tier": "ou",
           "rank": 123,
           "usage": "0.26"
@@ -30735,6 +30730,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 132,
           "usage": "0.72"
+        },
+        {
+          "tier": "ubers",
+          "rank": 183,
+          "usage": "0.09"
         },
         {
           "tier": "doublesou",
@@ -30975,11 +30975,6 @@ window.localDB = {
           "usage": "0.93"
         },
         {
-          "tier": "pu",
-          "rank": 71,
-          "usage": "2.02"
-        },
-        {
           "tier": "zu",
           "rank": 25,
           "usage": "7.36"
@@ -30998,6 +30993,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 213,
           "usage": "0.09"
+        },
+        {
+          "tier": "pu",
+          "rank": 71,
+          "usage": "2.02"
         }
       ],
       "types": [
@@ -31082,11 +31082,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 173,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 101,
           "usage": "0.66"
@@ -31095,11 +31090,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 229,
           "usage": "0.02"
-        },
-        {
-          "tier": "ubers",
-          "rank": 322,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -31112,9 +31102,19 @@ window.localDB = {
           "usage": "0.02"
         },
         {
+          "tier": "ubers",
+          "rank": 322,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 164,
           "usage": "0.22"
+        },
+        {
+          "tier": "pu",
+          "rank": 173,
+          "usage": "0.08"
         },
         {
           "tier": "nationaldex",
@@ -31290,11 +31290,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "ubers",
-          "rank": 273,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 73,
           "usage": "1.65"
@@ -31303,6 +31298,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 51,
           "usage": "4.07"
+        },
+        {
+          "tier": "ubers",
+          "rank": 273,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -31529,11 +31529,6 @@ window.localDB = {
           "usage": "29.13"
         },
         {
-          "tier": "ubers",
-          "rank": 241,
-          "usage": "0.03"
-        },
-        {
           "tier": "ou",
           "rank": 81,
           "usage": "1.10"
@@ -31542,6 +31537,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 41,
           "usage": "5.55"
+        },
+        {
+          "tier": "ubers",
+          "rank": 241,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -32383,24 +32383,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 2,
-          "usage": "21.29"
-        },
-        {
           "tier": "vgc2025",
           "rank": 217,
           "usage": "0.03"
         },
         {
+          "tier": "ru",
+          "rank": 2,
+          "usage": "21.29"
+        },
+        {
           "tier": "uu",
           "rank": 70,
           "usage": "1.42"
-        },
-        {
-          "tier": "ubers",
-          "rank": 173,
-          "usage": "0.11"
         },
         {
           "tier": "ou",
@@ -32411,6 +32406,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 137,
           "usage": "0.66"
+        },
+        {
+          "tier": "ubers",
+          "rank": 173,
+          "usage": "0.11"
         },
         {
           "tier": "doublesou",
@@ -32872,24 +32872,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 39,
-          "usage": "5.34"
-        },
-        {
           "tier": "vgc2025",
           "rank": 134,
           "usage": "0.16"
         },
         {
+          "tier": "ru",
+          "rank": 39,
+          "usage": "5.34"
+        },
+        {
           "tier": "uu",
           "rank": 176,
           "usage": "0.09"
-        },
-        {
-          "tier": "ubers",
-          "rank": 275,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -32900,6 +32895,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 172,
           "usage": "0.38"
+        },
+        {
+          "tier": "ubers",
+          "rank": 275,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -32920,7 +32920,7 @@ window.localDB = {
         {
           "name": "Shell Smash",
           "tier": "ru",
-          "ability": "Overgrow",
+          "ability": "Shell Armor",
           "item": "Loaded Dice / White Herb",
           "nature": "Jolly",
           "teraType": "Fairy / Fire / Steel",
@@ -32950,7 +32950,7 @@ window.localDB = {
         {
           "name": "Shell Smash (Spe)",
           "tier": "godlygift",
-          "ability": "Overgrow",
+          "ability": "Shell Armor",
           "item": "White Herb",
           "nature": "Adamant",
           "teraType": "Normal",
@@ -33169,11 +33169,6 @@ window.localDB = {
           "usage": "0.49"
         },
         {
-          "tier": "ubers",
-          "rank": 262,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 174,
           "usage": "0.09"
@@ -33182,6 +33177,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 189,
           "usage": "0.28"
+        },
+        {
+          "tier": "ubers",
+          "rank": 262,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -33459,11 +33459,6 @@ window.localDB = {
           "usage": "1.91"
         },
         {
-          "tier": "ubers",
-          "rank": 228,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 126,
           "usage": "0.25"
@@ -33472,6 +33467,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 81,
           "usage": "2.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 228,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -33771,11 +33771,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "ubers",
-          "rank": 211,
-          "usage": "0.05"
-        },
-        {
           "tier": "ou",
           "rank": 122,
           "usage": "0.26"
@@ -33784,6 +33779,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 98,
           "usage": "1.65"
+        },
+        {
+          "tier": "ubers",
+          "rank": 211,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -34076,14 +34076,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 176,
-          "usage": "0.07"
-        },
-        {
           "tier": "zu",
           "rank": 184,
           "usage": "0.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 176,
+          "usage": "0.07"
         }
       ],
       "types": [
@@ -34232,11 +34232,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 204,
-          "usage": "0.03"
-        },
-        {
           "tier": "zu",
           "rank": 181,
           "usage": "0.08"
@@ -34255,6 +34250,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 194,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 204,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -34522,11 +34522,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 147,
-          "usage": "0.19"
-        },
-        {
           "tier": "zu",
           "rank": 91,
           "usage": "0.87"
@@ -34540,6 +34535,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 242,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 147,
+          "usage": "0.19"
         },
         {
           "tier": "nationaldex",
@@ -34640,14 +34640,14 @@ window.localDB = {
           "usage": "0.38"
         },
         {
+          "tier": "vgc2025",
+          "rank": 279,
+          "usage": "0.01"
+        },
+        {
           "tier": "ru",
           "rank": 170,
           "usage": "0.08"
-        },
-        {
-          "tier": "pu",
-          "rank": 132,
-          "usage": "0.26"
         },
         {
           "tier": "zu",
@@ -34655,14 +34655,14 @@ window.localDB = {
           "usage": "0.30"
         },
         {
-          "tier": "vgc2025",
-          "rank": 279,
-          "usage": "0.01"
-        },
-        {
           "tier": "doublesou",
           "rank": 220,
           "usage": "0.07"
+        },
+        {
+          "tier": "pu",
+          "rank": 132,
+          "usage": "0.26"
         }
       ],
       "types": [
@@ -34962,9 +34962,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 217,
-          "usage": "0.02"
+          "tier": "vgc2025",
+          "rank": 210,
+          "usage": "0.03"
         },
         {
           "tier": "zu",
@@ -34972,14 +34972,14 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "vgc2025",
-          "rank": 210,
-          "usage": "0.03"
-        },
-        {
           "tier": "doublesou",
           "rank": 218,
           "usage": "0.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 217,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -35099,11 +35099,6 @@ window.localDB = {
           "usage": "0.20"
         },
         {
-          "tier": "pu",
-          "rank": 67,
-          "usage": "2.15"
-        },
-        {
           "tier": "uu",
           "rank": 218,
           "usage": "0.03"
@@ -35117,6 +35112,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 280,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 67,
+          "usage": "2.15"
         },
         {
           "tier": "nationaldex",
@@ -35376,24 +35376,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 34,
-          "usage": "6.65"
-        },
-        {
           "tier": "vgc2025",
           "rank": 123,
           "usage": "0.19"
         },
         {
+          "tier": "ru",
+          "rank": 34,
+          "usage": "6.65"
+        },
+        {
           "tier": "uu",
           "rank": 42,
           "usage": "3.99"
-        },
-        {
-          "tier": "ubers",
-          "rank": 91,
-          "usage": "0.63"
         },
         {
           "tier": "ou",
@@ -35404,6 +35399,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 96,
           "usage": "1.68"
+        },
+        {
+          "tier": "ubers",
+          "rank": 91,
+          "usage": "0.63"
         },
         {
           "tier": "doublesou",
@@ -35593,19 +35593,9 @@ window.localDB = {
           "usage": "0.07"
         },
         {
-          "tier": "pu",
-          "rank": 8,
-          "usage": "15.64"
-        },
-        {
           "tier": "uu",
           "rank": 131,
           "usage": "0.28"
-        },
-        {
-          "tier": "ubers",
-          "rank": 212,
-          "usage": "0.05"
         },
         {
           "tier": "ou",
@@ -35618,9 +35608,19 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "ubers",
+          "rank": 212,
+          "usage": "0.05"
+        },
+        {
           "tier": "doublesou",
           "rank": 283,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 8,
+          "usage": "15.64"
         },
         {
           "tier": "nationaldex",
@@ -35781,24 +35781,19 @@ window.localDB = {
           "usage": "1.27"
         },
         {
+          "tier": "vgc2025",
+          "rank": 172,
+          "usage": "0.06"
+        },
+        {
           "tier": "ru",
           "rank": 231,
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 40,
-          "usage": "4.57"
-        },
-        {
           "tier": "zu",
           "rank": 51,
           "usage": "3.31"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 172,
-          "usage": "0.06"
         },
         {
           "tier": "uu",
@@ -35819,6 +35814,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 295,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 40,
+          "usage": "4.57"
         },
         {
           "tier": "nationaldex",
@@ -36074,11 +36074,6 @@ window.localDB = {
           "usage": "0.42"
         },
         {
-          "tier": "pu",
-          "rank": 68,
-          "usage": "2.06"
-        },
-        {
           "tier": "uu",
           "rank": 242,
           "usage": "0.02"
@@ -36087,6 +36082,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 268,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 68,
+          "usage": "2.06"
         },
         {
           "tier": "nationaldex",
@@ -36167,14 +36167,14 @@ window.localDB = {
           "usage": "1.97"
         },
         {
+          "tier": "vgc2025",
+          "rank": 280,
+          "usage": "0.01"
+        },
+        {
           "tier": "ru",
           "rank": 150,
           "usage": "0.14"
-        },
-        {
-          "tier": "pu",
-          "rank": 141,
-          "usage": "0.22"
         },
         {
           "tier": "zu",
@@ -36182,14 +36182,14 @@ window.localDB = {
           "usage": "3.73"
         },
         {
-          "tier": "vgc2025",
-          "rank": 280,
-          "usage": "0.01"
-        },
-        {
           "tier": "monotype",
           "rank": 259,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 141,
+          "usage": "0.22"
         },
         {
           "tier": "nationaldex",
@@ -36488,11 +36488,6 @@ window.localDB = {
           "usage": "0.10"
         },
         {
-          "tier": "pu",
-          "rank": 42,
-          "usage": "4.34"
-        },
-        {
           "tier": "zu",
           "rank": 2,
           "usage": "31.29"
@@ -36501,6 +36496,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 329,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 42,
+          "usage": "4.34"
         }
       ],
       "types": [
@@ -36610,14 +36610,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 80,
-          "usage": "0.36"
-        },
-        {
           "tier": "zu",
           "rank": 206,
           "usage": "0.03"
+        },
+        {
+          "tier": "lc",
+          "rank": 80,
+          "usage": "0.36"
         }
       ],
       "types": [
@@ -36687,14 +36687,14 @@ window.localDB = {
           "usage": "9.97"
         },
         {
-          "tier": "ru",
-          "rank": 140,
-          "usage": "0.18"
-        },
-        {
           "tier": "vgc2025",
           "rank": 140,
           "usage": "0.13"
+        },
+        {
+          "tier": "ru",
+          "rank": 140,
+          "usage": "0.18"
         },
         {
           "tier": "uu",
@@ -37056,11 +37056,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 57,
-          "usage": "2.98"
-        },
-        {
           "tier": "zu",
           "rank": 13,
           "usage": "11.03"
@@ -37079,6 +37074,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 336,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 57,
+          "usage": "2.98"
         },
         {
           "tier": "nationaldex",
@@ -37282,14 +37282,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 187,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 165,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 187,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -37370,11 +37370,6 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "ubers",
-          "rank": 105,
-          "usage": "0.43"
-        },
-        {
           "tier": "ou",
           "rank": 39,
           "usage": "4.21"
@@ -37383,6 +37378,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 22,
           "usage": "7.52"
+        },
+        {
+          "tier": "ubers",
+          "rank": 105,
+          "usage": "0.43"
         },
         {
           "tier": "doublesou",
@@ -37798,14 +37798,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 67,
-          "usage": "0.61"
-        },
-        {
           "tier": "zu",
           "rank": 121,
           "usage": "0.40"
+        },
+        {
+          "tier": "lc",
+          "rank": 67,
+          "usage": "0.61"
         }
       ],
       "types": [
@@ -37853,14 +37853,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 38,
-          "usage": "1.84"
-        },
-        {
           "tier": "vgc2025",
           "rank": 153,
           "usage": "0.10"
+        },
+        {
+          "tier": "lc",
+          "rank": 38,
+          "usage": "1.84"
         },
         {
           "tier": "doublesou",
@@ -37923,11 +37923,6 @@ window.localDB = {
           "usage": "0.75"
         },
         {
-          "tier": "ubers",
-          "rank": 226,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 220,
           "usage": "0.03"
@@ -37936,6 +37931,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 125,
           "usage": "0.77"
+        },
+        {
+          "tier": "ubers",
+          "rank": 226,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -38095,14 +38095,14 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "lc",
-          "rank": 70,
-          "usage": "0.55"
-        },
-        {
           "tier": "zu",
           "rank": 95,
           "usage": "0.71"
+        },
+        {
+          "tier": "lc",
+          "rank": 70,
+          "usage": "0.55"
         }
       ],
       "types": [
@@ -38172,11 +38172,6 @@ window.localDB = {
           "usage": "7.21"
         },
         {
-          "tier": "ubers",
-          "rank": 122,
-          "usage": "0.31"
-        },
-        {
           "tier": "ou",
           "rank": 98,
           "usage": "0.58"
@@ -38185,6 +38180,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 40,
           "usage": "5.57"
+        },
+        {
+          "tier": "ubers",
+          "rank": 122,
+          "usage": "0.31"
         },
         {
           "tier": "doublesou",
@@ -38548,24 +38548,19 @@ window.localDB = {
           "usage": "8.75"
         },
         {
+          "tier": "vgc2025",
+          "rank": 129,
+          "usage": "0.16"
+        },
+        {
           "tier": "ru",
           "rank": 46,
           "usage": "4.61"
         },
         {
-          "tier": "pu",
-          "rank": 76,
-          "usage": "1.65"
-        },
-        {
           "tier": "zu",
           "rank": 26,
           "usage": "7.31"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 129,
-          "usage": "0.16"
         },
         {
           "tier": "uu",
@@ -38581,6 +38576,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 237,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 76,
+          "usage": "1.65"
         },
         {
           "tier": "nationaldex",
@@ -38991,19 +38991,9 @@ window.localDB = {
           "usage": "0.15"
         },
         {
-          "tier": "pu",
-          "rank": 143,
-          "usage": "0.21"
-        },
-        {
           "tier": "zu",
           "rank": 47,
           "usage": "3.55"
-        },
-        {
-          "tier": "ubers",
-          "rank": 286,
-          "usage": "0.02"
         },
         {
           "tier": "monotype",
@@ -39011,9 +39001,19 @@ window.localDB = {
           "usage": "0.14"
         },
         {
+          "tier": "ubers",
+          "rank": 286,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 209,
           "usage": "0.10"
+        },
+        {
+          "tier": "pu",
+          "rank": 143,
+          "usage": "0.21"
         }
       ],
       "types": [
@@ -39099,11 +39099,6 @@ window.localDB = {
           "usage": "19.60"
         },
         {
-          "tier": "ubers",
-          "rank": 216,
-          "usage": "0.05"
-        },
-        {
           "tier": "ou",
           "rank": 57,
           "usage": "2.50"
@@ -39112,6 +39107,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 122,
           "usage": "0.93"
+        },
+        {
+          "tier": "ubers",
+          "rank": 216,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -39302,24 +39302,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 36,
-          "usage": "6.32"
-        },
-        {
           "tier": "vgc2025",
           "rank": 272,
           "usage": "0.01"
         },
         {
+          "tier": "ru",
+          "rank": 36,
+          "usage": "6.32"
+        },
+        {
           "tier": "uu",
           "rank": 59,
           "usage": "1.85"
-        },
-        {
-          "tier": "ubers",
-          "rank": 209,
-          "usage": "0.05"
         },
         {
           "tier": "ou",
@@ -39330,6 +39325,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 165,
           "usage": "0.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 209,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -39380,7 +39380,7 @@ window.localDB = {
         {
           "name": "Substitute + 3 Attacks",
           "tier": "nationaldexuu",
-          "ability": "Analytic",
+          "ability": "Sturdy",
           "item": "Electrium Z / Steelium Z",
           "nature": "Timid",
           "teraType": "Normal",
@@ -39425,7 +39425,7 @@ window.localDB = {
         {
           "name": "Iron Defense",
           "tier": "stabmons",
-          "ability": "Analytic",
+          "ability": "Sturdy",
           "item": "Chople Berry",
           "nature": "Bold",
           "teraType": "Normal",
@@ -39455,7 +39455,7 @@ window.localDB = {
         {
           "name": "Choice Scarf (Spe)",
           "tier": "godlygift",
-          "ability": "Analytic",
+          "ability": "Sturdy",
           "item": "Choice Scarf",
           "nature": "Timid",
           "teraType": "Normal",
@@ -39470,7 +39470,7 @@ window.localDB = {
         {
           "name": "Air Balloon (Electric)",
           "tier": "nationaldexmonotype",
-          "ability": "Analytic",
+          "ability": "Sturdy",
           "item": "Air Balloon",
           "nature": "Modest",
           "teraType": "Normal",
@@ -39579,14 +39579,14 @@ window.localDB = {
           "usage": "8.31"
         },
         {
-          "tier": "ru",
-          "rank": 62,
-          "usage": "2.75"
-        },
-        {
           "tier": "vgc2025",
           "rank": 175,
           "usage": "0.06"
+        },
+        {
+          "tier": "ru",
+          "rank": 62,
+          "usage": "2.75"
         },
         {
           "tier": "uu",
@@ -39867,24 +39867,19 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "vgc2025",
+          "rank": 206,
+          "usage": "0.04"
+        },
+        {
           "tier": "ru",
           "rank": 211,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 151,
-          "usage": "0.17"
-        },
-        {
           "tier": "zu",
           "rank": 86,
           "usage": "1.00"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 206,
-          "usage": "0.04"
         },
         {
           "tier": "uu",
@@ -39900,6 +39895,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 335,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 151,
+          "usage": "0.17"
         }
       ],
       "types": [
@@ -39948,11 +39948,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 165,
-          "usage": "0.10"
-        },
-        {
           "tier": "zu",
           "rank": 55,
           "usage": "2.85"
@@ -39966,6 +39961,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 241,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 165,
+          "usage": "0.10"
         }
       ],
       "types": [
@@ -40076,24 +40076,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 9,
-          "usage": "15.61"
-        },
-        {
           "tier": "vgc2025",
           "rank": 219,
           "usage": "0.03"
         },
         {
+          "tier": "ru",
+          "rank": 9,
+          "usage": "15.61"
+        },
+        {
           "tier": "uu",
           "rank": 156,
           "usage": "0.14"
-        },
-        {
-          "tier": "ubers",
-          "rank": 296,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -40104,6 +40099,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 131,
           "usage": "0.72"
+        },
+        {
+          "tier": "ubers",
+          "rank": 296,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -40122,7 +40122,7 @@ window.localDB = {
       ],
       "strategies": [
         {
-          "name": "Speed Boost Sweeper",
+          "name": "Throat Spray",
           "tier": "ru",
           "ability": "Speed Boost",
           "item": "Throat Spray",
@@ -40131,16 +40131,31 @@ window.localDB = {
           "evs": "4 DEF / 252 SPA / 252 SPE",
           "moves": [
             "Bug Buzz",
-            "Air Slash / Psychic Noise / Giga Drain",
+            "Air Slash / Psychic Noise",
             "Shadow Ball",
             "Protect"
           ]
         },
         {
-          "name": "Tinted Lens Wallbreaker",
+          "name": "Choice Specs",
           "tier": "ru",
           "ability": "Tinted Lens",
           "item": "Choice Specs",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "4 DEF / 252 SPA / 252 SPE",
+          "moves": [
+            "Bug Buzz",
+            "U-turn",
+            "Air Slash",
+            "Giga Drain / Psychic Noise"
+          ]
+        },
+        {
+          "name": "Choice Scarf",
+          "tier": "ru",
+          "ability": "Tinted Lens",
+          "item": "Choice Scarf",
           "nature": "Timid",
           "teraType": "Normal",
           "evs": "4 DEF / 252 SPA / 252 SPE",
@@ -40304,11 +40319,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "pu",
-          "rank": 146,
-          "usage": "0.19"
-        },
-        {
           "tier": "zu",
           "rank": 112,
           "usage": "0.46"
@@ -40327,6 +40337,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 268,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 146,
+          "usage": "0.19"
         }
       ],
       "types": [
@@ -40375,14 +40390,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "ubers",
-          "rank": 29,
-          "usage": "4.61"
-        },
-        {
           "tier": "ou",
           "rank": 14,
           "usage": "12.45"
+        },
+        {
+          "tier": "ubers",
+          "rank": 29,
+          "usage": "4.61"
         },
         {
           "tier": "doublesou",
@@ -40617,11 +40632,6 @@ window.localDB = {
           "usage": "3.36"
         },
         {
-          "tier": "ubers",
-          "rank": 319,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 114,
           "usage": "0.33"
@@ -40630,6 +40640,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 19,
           "usage": "8.03"
+        },
+        {
+          "tier": "ubers",
+          "rank": 319,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -40909,11 +40924,6 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "ubers",
-          "rank": 225,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 127,
           "usage": "0.24"
@@ -40922,6 +40932,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 195,
           "usage": "0.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 225,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -41070,24 +41085,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 31,
-          "usage": "7.24"
-        },
-        {
           "tier": "vgc2025",
           "rank": 94,
           "usage": "0.38"
         },
         {
+          "tier": "ru",
+          "rank": 31,
+          "usage": "7.24"
+        },
+        {
           "tier": "uu",
           "rank": 99,
           "usage": "0.66"
-        },
-        {
-          "tier": "ubers",
-          "rank": 136,
-          "usage": "0.24"
         },
         {
           "tier": "ou",
@@ -41098,6 +41108,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 34,
           "usage": "6.14"
+        },
+        {
+          "tier": "ubers",
+          "rank": 136,
+          "usage": "0.24"
         },
         {
           "tier": "doublesou",
@@ -41307,11 +41322,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 98,
-          "usage": "0.79"
-        },
-        {
           "tier": "zu",
           "rank": 79,
           "usage": "1.24"
@@ -41325,6 +41335,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 214,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 98,
+          "usage": "0.79"
         }
       ],
       "types": [
@@ -41399,11 +41414,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 145,
-          "usage": "0.20"
-        },
-        {
           "tier": "zu",
           "rank": 32,
           "usage": "5.95"
@@ -41417,6 +41427,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 266,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 145,
+          "usage": "0.20"
         }
       ],
       "types": [
@@ -41486,11 +41501,6 @@ window.localDB = {
           "usage": "0.14"
         },
         {
-          "tier": "pu",
-          "rank": 90,
-          "usage": "0.97"
-        },
-        {
           "tier": "zu",
           "rank": 16,
           "usage": "10.06"
@@ -41499,11 +41509,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 162,
           "usage": "0.11"
-        },
-        {
-          "tier": "ubers",
-          "rank": 271,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -41516,9 +41521,19 @@ window.localDB = {
           "usage": "1.32"
         },
         {
+          "tier": "ubers",
+          "rank": 271,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 195,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 90,
+          "usage": "0.97"
         },
         {
           "tier": "nationaldex",
@@ -41664,14 +41679,14 @@ window.localDB = {
           "usage": "0.08"
         },
         {
-          "tier": "pu",
-          "rank": 134,
-          "usage": "0.25"
-        },
-        {
           "tier": "zu",
           "rank": 19,
           "usage": "9.44"
+        },
+        {
+          "tier": "pu",
+          "rank": 134,
+          "usage": "0.25"
         },
         {
           "tier": "nationaldex",
@@ -41758,13 +41773,13 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "ubers",
-          "rank": 323,
+          "tier": "ou",
+          "rank": 270,
           "usage": "0.01"
         },
         {
-          "tier": "ou",
-          "rank": 270,
+          "tier": "ubers",
+          "rank": 323,
           "usage": "0.01"
         },
         {
@@ -41851,11 +41866,6 @@ window.localDB = {
           "usage": "1.49"
         },
         {
-          "tier": "pu",
-          "rank": 61,
-          "usage": "2.68"
-        },
-        {
           "tier": "zu",
           "rank": 1,
           "usage": "42.27"
@@ -41864,6 +41874,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 274,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 61,
+          "usage": "2.68"
         }
       ],
       "types": [
@@ -42004,14 +42019,14 @@ window.localDB = {
           "usage": "1.30"
         },
         {
-          "tier": "ubers",
-          "rank": 229,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 225,
           "usage": "0.03"
+        },
+        {
+          "tier": "ubers",
+          "rank": 229,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -42388,11 +42403,6 @@ window.localDB = {
           "usage": "18.84"
         },
         {
-          "tier": "ubers",
-          "rank": 159,
-          "usage": "0.14"
-        },
-        {
           "tier": "ou",
           "rank": 51,
           "usage": "3.15"
@@ -42401,6 +42411,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 17,
           "usage": "8.66"
+        },
+        {
+          "tier": "ubers",
+          "rank": 159,
+          "usage": "0.14"
         },
         {
           "tier": "doublesou",
@@ -42696,14 +42711,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 222,
+          "tier": "vgc2025",
+          "rank": 243,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 126,
-          "usage": "0.30"
+          "tier": "ru",
+          "rank": 222,
+          "usage": "0.02"
         },
         {
           "tier": "zu",
@@ -42711,18 +42726,8 @@ window.localDB = {
           "usage": "0.33"
         },
         {
-          "tier": "vgc2025",
-          "rank": 243,
-          "usage": "0.02"
-        },
-        {
           "tier": "uu",
           "rank": 260,
-          "usage": "0.01"
-        },
-        {
-          "tier": "ubers",
-          "rank": 310,
           "usage": "0.01"
         },
         {
@@ -42731,9 +42736,19 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "ubers",
+          "rank": 310,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 132,
           "usage": "0.38"
+        },
+        {
+          "tier": "pu",
+          "rank": 126,
+          "usage": "0.30"
         },
         {
           "tier": "nationaldex",
@@ -42871,24 +42886,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 40,
-          "usage": "5.30"
-        },
-        {
           "tier": "vgc2025",
           "rank": 74,
           "usage": "0.68"
         },
         {
+          "tier": "ru",
+          "rank": 40,
+          "usage": "5.30"
+        },
+        {
           "tier": "uu",
           "rank": 51,
           "usage": "2.24"
-        },
-        {
-          "tier": "ubers",
-          "rank": 92,
-          "usage": "0.62"
         },
         {
           "tier": "ou",
@@ -42899,6 +42909,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 208,
           "usage": "0.16"
+        },
+        {
+          "tier": "ubers",
+          "rank": 92,
+          "usage": "0.62"
         },
         {
           "tier": "doublesou",
@@ -43291,11 +43306,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 261,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 64,
           "usage": "1.82"
@@ -43304,6 +43314,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 180,
           "usage": "0.31"
+        },
+        {
+          "tier": "ubers",
+          "rank": 261,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -43509,11 +43524,6 @@ window.localDB = {
           "usage": "0.75"
         },
         {
-          "tier": "ubers",
-          "rank": 135,
-          "usage": "0.25"
-        },
-        {
           "tier": "ou",
           "rank": 23,
           "usage": "8.84"
@@ -43522,6 +43532,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 75,
           "usage": "2.60"
+        },
+        {
+          "tier": "ubers",
+          "rank": 135,
+          "usage": "0.25"
         }
       ],
       "types": [
@@ -43747,24 +43762,19 @@ window.localDB = {
           "usage": "0.21"
         },
         {
+          "tier": "vgc2025",
+          "rank": 192,
+          "usage": "0.05"
+        },
+        {
           "tier": "ru",
           "rank": 185,
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 28,
-          "usage": "7.42"
-        },
-        {
           "tier": "zu",
           "rank": 175,
           "usage": "0.10"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 192,
-          "usage": "0.05"
         },
         {
           "tier": "uu",
@@ -43775,6 +43785,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 280,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 28,
+          "usage": "7.42"
         },
         {
           "tier": "nationaldex",
@@ -44183,14 +44198,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 189,
-          "usage": "0.05"
-        },
-        {
           "tier": "zu",
           "rank": 178,
           "usage": "0.10"
+        },
+        {
+          "tier": "pu",
+          "rank": 189,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -44209,7 +44224,7 @@ window.localDB = {
             "Leaf Storm",
             "Synthesis",
             "Knock Off",
-            "Glare / Giga Drain / Tera Blast"
+            "Glare / Taunt / Giga Drain / Tera Blast"
           ]
         }
       ],
@@ -44255,11 +44270,6 @@ window.localDB = {
           "usage": "9.07"
         },
         {
-          "tier": "ubers",
-          "rank": 114,
-          "usage": "0.35"
-        },
-        {
           "tier": "ou",
           "rank": 87,
           "usage": "0.86"
@@ -44268,6 +44278,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 233,
           "usage": "0.09"
+        },
+        {
+          "tier": "ubers",
+          "rank": 114,
+          "usage": "0.35"
         },
         {
           "tier": "doublesou",
@@ -44621,11 +44636,6 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 88,
-          "usage": "1.08"
-        },
-        {
           "tier": "uu",
           "rank": 249,
           "usage": "0.02"
@@ -44639,6 +44649,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 193,
           "usage": "0.27"
+        },
+        {
+          "tier": "pu",
+          "rank": 88,
+          "usage": "1.08"
         }
       ],
       "types": [
@@ -44826,14 +44841,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 171,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 40,
           "usage": "4.17"
+        },
+        {
+          "tier": "pu",
+          "rank": 171,
+          "usage": "0.08"
         }
       ],
       "types": [
@@ -45827,14 +45842,14 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "zu",
-          "rank": 149,
-          "usage": "0.17"
-        },
-        {
           "tier": "vgc2025",
           "rank": 223,
           "usage": "0.03"
+        },
+        {
+          "tier": "zu",
+          "rank": 149,
+          "usage": "0.17"
         },
         {
           "tier": "uu",
@@ -46220,11 +46235,6 @@ window.localDB = {
           "usage": "29.49"
         },
         {
-          "tier": "ubers",
-          "rank": 108,
-          "usage": "0.41"
-        },
-        {
           "tier": "ou",
           "rank": 49,
           "usage": "3.41"
@@ -46233,6 +46243,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 36,
           "usage": "5.82"
+        },
+        {
+          "tier": "ubers",
+          "rank": 108,
+          "usage": "0.41"
         },
         {
           "tier": "doublesou",
@@ -46568,11 +46583,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 159,
-          "usage": "0.12"
-        },
-        {
           "tier": "zu",
           "rank": 41,
           "usage": "4.10"
@@ -46581,6 +46591,11 @@ window.localDB = {
           "tier": "ubers",
           "rank": 314,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 159,
+          "usage": "0.12"
         }
       ],
       "types": [
@@ -46654,11 +46669,6 @@ window.localDB = {
           "usage": "10.31"
         },
         {
-          "tier": "ubers",
-          "rank": 283,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 157,
           "usage": "0.14"
@@ -46667,6 +46677,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 200,
           "usage": "0.19"
+        },
+        {
+          "tier": "ubers",
+          "rank": 283,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -47144,11 +47159,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 212,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 127,
           "usage": "0.32"
@@ -47167,6 +47177,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 226,
           "usage": "0.07"
+        },
+        {
+          "tier": "pu",
+          "rank": 212,
+          "usage": "0.02"
         },
         {
           "tier": "nationaldex",
@@ -47455,14 +47470,14 @@ window.localDB = {
           "usage": "1.79"
         },
         {
+          "tier": "vgc2025",
+          "rank": 10,
+          "usage": "17.12"
+        },
+        {
           "tier": "ru",
           "rank": 197,
           "usage": "0.03"
-        },
-        {
-          "tier": "pu",
-          "rank": 56,
-          "usage": "3.00"
         },
         {
           "tier": "zu",
@@ -47470,19 +47485,9 @@ window.localDB = {
           "usage": "19.98"
         },
         {
-          "tier": "vgc2025",
-          "rank": 10,
-          "usage": "17.12"
-        },
-        {
           "tier": "uu",
           "rank": 181,
           "usage": "0.08"
-        },
-        {
-          "tier": "ubers",
-          "rank": 102,
-          "usage": "0.45"
         },
         {
           "tier": "ou",
@@ -47495,9 +47500,19 @@ window.localDB = {
           "usage": "0.39"
         },
         {
+          "tier": "ubers",
+          "rank": 102,
+          "usage": "0.45"
+        },
+        {
           "tier": "doublesou",
           "rank": 29,
           "usage": "7.68"
+        },
+        {
+          "tier": "pu",
+          "rank": 56,
+          "usage": "3.00"
         },
         {
           "tier": "nationaldex",
@@ -47842,24 +47857,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
+          "tier": "vgc2025",
+          "rank": 154,
+          "usage": "0.10"
+        },
+        {
           "tier": "ru",
           "rank": 217,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 158,
-          "usage": "0.12"
-        },
-        {
           "tier": "zu",
           "rank": 62,
           "usage": "2.11"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 154,
-          "usage": "0.10"
         },
         {
           "tier": "uu",
@@ -47875,6 +47885,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 254,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 158,
+          "usage": "0.12"
         },
         {
           "tier": "nationaldex",
@@ -47948,11 +47963,6 @@ window.localDB = {
           "usage": "0.28"
         },
         {
-          "tier": "pu",
-          "rank": 137,
-          "usage": "0.24"
-        },
-        {
           "tier": "zu",
           "rank": 8,
           "usage": "16.96"
@@ -47961,6 +47971,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 310,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 137,
+          "usage": "0.24"
         }
       ],
       "types": [
@@ -48167,11 +48182,6 @@ window.localDB = {
           "usage": "1.92"
         },
         {
-          "tier": "ubers",
-          "rank": 187,
-          "usage": "0.08"
-        },
-        {
           "tier": "ou",
           "rank": 209,
           "usage": "0.04"
@@ -48180,6 +48190,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 199,
           "usage": "0.19"
+        },
+        {
+          "tier": "ubers",
+          "rank": 187,
+          "usage": "0.08"
         },
         {
           "tier": "doublesou",
@@ -48599,14 +48614,14 @@ window.localDB = {
           "usage": "4.85"
         },
         {
-          "tier": "ru",
-          "rank": 60,
-          "usage": "2.95"
-        },
-        {
           "tier": "vgc2025",
           "rank": 152,
           "usage": "0.10"
+        },
+        {
+          "tier": "ru",
+          "rank": 60,
+          "usage": "2.95"
         },
         {
           "tier": "uu",
@@ -49217,11 +49232,6 @@ window.localDB = {
           "usage": "0.68"
         },
         {
-          "tier": "pu",
-          "rank": 20,
-          "usage": "10.10"
-        },
-        {
           "tier": "uu",
           "rank": 222,
           "usage": "0.03"
@@ -49230,6 +49240,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 271,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 20,
+          "usage": "10.10"
         },
         {
           "tier": "nationaldex",
@@ -49421,24 +49436,19 @@ window.localDB = {
           "usage": "14.46"
         },
         {
-          "tier": "ru",
-          "rank": 50,
-          "usage": "4.18"
-        },
-        {
           "tier": "vgc2025",
           "rank": 264,
           "usage": "0.01"
         },
         {
+          "tier": "ru",
+          "rank": 50,
+          "usage": "4.18"
+        },
+        {
           "tier": "uu",
           "rank": 189,
           "usage": "0.07"
-        },
-        {
-          "tier": "ubers",
-          "rank": 282,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -49449,6 +49459,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 258,
           "usage": "0.05"
+        },
+        {
+          "tier": "ubers",
+          "rank": 282,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -49663,14 +49678,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "vgc2025",
+          "rank": 63,
+          "usage": "0.89"
+        },
+        {
           "tier": "ru",
           "rank": 212,
           "usage": "0.02"
-        },
-        {
-          "tier": "pu",
-          "rank": 168,
-          "usage": "0.09"
         },
         {
           "tier": "zu",
@@ -49678,19 +49693,9 @@ window.localDB = {
           "usage": "0.40"
         },
         {
-          "tier": "vgc2025",
-          "rank": 63,
-          "usage": "0.89"
-        },
-        {
           "tier": "uu",
           "rank": 202,
           "usage": "0.04"
-        },
-        {
-          "tier": "ubers",
-          "rank": 138,
-          "usage": "0.23"
         },
         {
           "tier": "ou",
@@ -49698,9 +49703,19 @@ window.localDB = {
           "usage": "0.16"
         },
         {
+          "tier": "ubers",
+          "rank": 138,
+          "usage": "0.23"
+        },
+        {
           "tier": "doublesou",
           "rank": 292,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 168,
+          "usage": "0.09"
         }
       ],
       "types": [
@@ -49965,11 +49980,6 @@ window.localDB = {
           "usage": "0.45"
         },
         {
-          "tier": "ubers",
-          "rank": 256,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 166,
           "usage": "0.11"
@@ -49978,6 +49988,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 252,
           "usage": "0.06"
+        },
+        {
+          "tier": "ubers",
+          "rank": 256,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -50162,14 +50177,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 152,
-          "usage": "0.16"
-        },
-        {
           "tier": "zu",
           "rank": 61,
           "usage": "2.22"
+        },
+        {
+          "tier": "pu",
+          "rank": 152,
+          "usage": "0.16"
         }
       ],
       "types": [
@@ -50456,11 +50471,6 @@ window.localDB = {
           "usage": "0.10"
         },
         {
-          "tier": "pu",
-          "rank": 197,
-          "usage": "0.04"
-        },
-        {
           "tier": "zu",
           "rank": 155,
           "usage": "0.15"
@@ -50474,6 +50484,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 284,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 197,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -50738,29 +50753,19 @@ window.localDB = {
           "usage": "1.72"
         },
         {
-          "tier": "ru",
-          "rank": 70,
-          "usage": "1.86"
-        },
-        {
-          "tier": "pu",
-          "rank": 66,
-          "usage": "2.26"
-        },
-        {
           "tier": "vgc2025",
           "rank": 14,
           "usage": "15.64"
         },
         {
+          "tier": "ru",
+          "rank": 70,
+          "usage": "1.86"
+        },
+        {
           "tier": "uu",
           "rank": 195,
           "usage": "0.05"
-        },
-        {
-          "tier": "ubers",
-          "rank": 148,
-          "usage": "0.18"
         },
         {
           "tier": "ou",
@@ -50773,9 +50778,19 @@ window.localDB = {
           "usage": "2.02"
         },
         {
+          "tier": "ubers",
+          "rank": 148,
+          "usage": "0.18"
+        },
+        {
           "tier": "doublesou",
           "rank": 19,
           "usage": "9.70"
+        },
+        {
+          "tier": "pu",
+          "rank": 66,
+          "usage": "2.26"
         },
         {
           "tier": "nationaldex",
@@ -51143,11 +51158,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ubers",
-          "rank": 24,
-          "usage": "6.18"
-        },
-        {
           "tier": "ou",
           "rank": 24,
           "usage": "8.73"
@@ -51156,6 +51166,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 86,
           "usage": "2.24"
+        },
+        {
+          "tier": "ubers",
+          "rank": 24,
+          "usage": "6.18"
         },
         {
           "tier": "doublesou",
@@ -51410,19 +51425,9 @@ window.localDB = {
           "usage": "0.28"
         },
         {
-          "tier": "pu",
-          "rank": 39,
-          "usage": "4.65"
-        },
-        {
           "tier": "uu",
           "rank": 163,
           "usage": "0.11"
-        },
-        {
-          "tier": "ubers",
-          "rank": 126,
-          "usage": "0.28"
         },
         {
           "tier": "ou",
@@ -51435,9 +51440,19 @@ window.localDB = {
           "usage": "0.94"
         },
         {
+          "tier": "ubers",
+          "rank": 126,
+          "usage": "0.28"
+        },
+        {
           "tier": "doublesou",
           "rank": 265,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 39,
+          "usage": "4.65"
         },
         {
           "tier": "nationaldex",
@@ -52008,11 +52023,6 @@ window.localDB = {
           "usage": "0.07"
         },
         {
-          "tier": "pu",
-          "rank": 120,
-          "usage": "0.43"
-        },
-        {
           "tier": "zu",
           "rank": 23,
           "usage": "8.22"
@@ -52031,6 +52041,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 305,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 120,
+          "usage": "0.43"
         },
         {
           "tier": "nationaldex",
@@ -52344,14 +52359,14 @@ window.localDB = {
           "usage": "8.46"
         },
         {
-          "tier": "ru",
-          "rank": 61,
-          "usage": "2.83"
-        },
-        {
           "tier": "vgc2025",
           "rank": 213,
           "usage": "0.03"
+        },
+        {
+          "tier": "ru",
+          "rank": 61,
+          "usage": "2.83"
         },
         {
           "tier": "uu",
@@ -52673,11 +52688,6 @@ window.localDB = {
           "usage": "1.56"
         },
         {
-          "tier": "ubers",
-          "rank": 210,
-          "usage": "0.05"
-        },
-        {
           "tier": "ou",
           "rank": 156,
           "usage": "0.14"
@@ -52686,6 +52696,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 171,
           "usage": "0.38"
+        },
+        {
+          "tier": "ubers",
+          "rank": 210,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -52874,11 +52889,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 139,
-          "usage": "0.23"
-        },
-        {
           "tier": "zu",
           "rank": 57,
           "usage": "2.53"
@@ -52897,6 +52907,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 333,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 139,
+          "usage": "0.23"
         }
       ],
       "types": [
@@ -52970,11 +52985,6 @@ window.localDB = {
           "usage": "0.47"
         },
         {
-          "tier": "pu",
-          "rank": 116,
-          "usage": "0.45"
-        },
-        {
           "tier": "zu",
           "rank": 31,
           "usage": "6.15"
@@ -52998,6 +53008,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 245,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 116,
+          "usage": "0.45"
         }
       ],
       "types": [
@@ -53204,14 +53219,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 194,
-          "usage": "0.04"
-        },
-        {
           "tier": "lc",
           "rank": 1,
           "usage": "85.46"
+        },
+        {
+          "tier": "pu",
+          "rank": 194,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -53506,9 +53521,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 228,
-          "usage": "0.01"
+          "tier": "zu",
+          "rank": 188,
+          "usage": "0.07"
         },
         {
           "tier": "lc",
@@ -53516,9 +53531,9 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "zu",
-          "rank": 188,
-          "usage": "0.07"
+          "tier": "pu",
+          "rank": 228,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -53577,11 +53592,6 @@ window.localDB = {
           "usage": "3.56"
         },
         {
-          "tier": "pu",
-          "rank": 46,
-          "usage": "3.85"
-        },
-        {
           "tier": "uu",
           "rank": 230,
           "usage": "0.02"
@@ -53600,6 +53610,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 317,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 46,
+          "usage": "3.85"
         },
         {
           "tier": "nationaldex",
@@ -53729,8 +53744,8 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 214,
+          "tier": "zu",
+          "rank": 221,
           "usage": "0.02"
         },
         {
@@ -53739,8 +53754,8 @@ window.localDB = {
           "usage": "1.86"
         },
         {
-          "tier": "zu",
-          "rank": 221,
+          "tier": "pu",
+          "rank": 214,
           "usage": "0.02"
         }
       ],
@@ -53831,11 +53846,6 @@ window.localDB = {
           "usage": "1.79"
         },
         {
-          "tier": "ubers",
-          "rank": 278,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 272,
           "usage": "0.01"
@@ -53844,6 +53854,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 42,
           "usage": "5.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 278,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -54145,14 +54160,14 @@ window.localDB = {
           "usage": "5.08"
         },
         {
-          "tier": "ru",
-          "rank": 229,
-          "usage": "0.01"
-        },
-        {
           "tier": "vgc2025",
           "rank": 194,
           "usage": "0.05"
+        },
+        {
+          "tier": "ru",
+          "rank": 229,
+          "usage": "0.01"
         },
         {
           "tier": "monotype",
@@ -54237,9 +54252,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 208,
-          "usage": "0.03"
+          "tier": "zu",
+          "rank": 116,
+          "usage": "0.41"
         },
         {
           "tier": "lc",
@@ -54247,9 +54262,9 @@ window.localDB = {
           "usage": "69.58"
         },
         {
-          "tier": "zu",
-          "rank": 116,
-          "usage": "0.41"
+          "tier": "pu",
+          "rank": 208,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -54319,11 +54334,6 @@ window.localDB = {
           "usage": "16.39"
         },
         {
-          "tier": "ubers",
-          "rank": 117,
-          "usage": "0.33"
-        },
-        {
           "tier": "ou",
           "rank": 67,
           "usage": "1.78"
@@ -54332,6 +54342,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 53,
           "usage": "3.95"
+        },
+        {
+          "tier": "ubers",
+          "rank": 117,
+          "usage": "0.33"
         },
         {
           "tier": "doublesou",
@@ -54753,11 +54768,6 @@ window.localDB = {
           "usage": "7.11"
         },
         {
-          "tier": "ubers",
-          "rank": 163,
-          "usage": "0.14"
-        },
-        {
           "tier": "ou",
           "rank": 77,
           "usage": "1.19"
@@ -54766,6 +54776,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 80,
           "usage": "2.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 163,
+          "usage": "0.14"
         },
         {
           "tier": "doublesou",
@@ -55095,14 +55110,14 @@ window.localDB = {
           "usage": "10.21"
         },
         {
-          "tier": "ubers",
-          "rank": 90,
-          "usage": "0.68"
-        },
-        {
           "tier": "monotype",
           "rank": 26,
           "usage": "6.95"
+        },
+        {
+          "tier": "ubers",
+          "rank": 90,
+          "usage": "0.68"
         },
         {
           "tier": "doublesou",
@@ -55453,11 +55468,6 @@ window.localDB = {
           "usage": "5.65"
         },
         {
-          "tier": "ubers",
-          "rank": 239,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 176,
           "usage": "0.08"
@@ -55466,6 +55476,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 159,
           "usage": "0.46"
+        },
+        {
+          "tier": "ubers",
+          "rank": 239,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -55607,14 +55622,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 13,
-          "usage": "12.63"
-        },
-        {
           "tier": "vgc2025",
           "rank": 267,
           "usage": "0.01"
+        },
+        {
+          "tier": "ru",
+          "rank": 13,
+          "usage": "12.63"
         },
         {
           "tier": "uu",
@@ -55826,11 +55841,6 @@ window.localDB = {
           "usage": "0.33"
         },
         {
-          "tier": "pu",
-          "rank": 79,
-          "usage": "1.30"
-        },
-        {
           "tier": "zu",
           "rank": 30,
           "usage": "6.72"
@@ -55839,6 +55849,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 319,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 79,
+          "usage": "1.30"
         }
       ],
       "types": [
@@ -55900,24 +55915,19 @@ window.localDB = {
           "usage": "6.74"
         },
         {
-          "tier": "ru",
-          "rank": 54,
-          "usage": "3.50"
-        },
-        {
           "tier": "vgc2025",
           "rank": 11,
           "usage": "17.12"
         },
         {
+          "tier": "ru",
+          "rank": 54,
+          "usage": "3.50"
+        },
+        {
           "tier": "uu",
           "rank": 132,
           "usage": "0.26"
-        },
-        {
-          "tier": "ubers",
-          "rank": 317,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -55927,6 +55937,11 @@ window.localDB = {
         {
           "tier": "monotype",
           "rank": 327,
+          "usage": "0.01"
+        },
+        {
+          "tier": "ubers",
+          "rank": 317,
           "usage": "0.01"
         },
         {
@@ -56187,11 +56202,6 @@ window.localDB = {
           "usage": "4.21"
         },
         {
-          "tier": "ubers",
-          "rank": 206,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 200,
           "usage": "0.04"
@@ -56200,6 +56210,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 192,
           "usage": "0.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 206,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -56518,14 +56533,14 @@ window.localDB = {
           "usage": "11.83"
         },
         {
-          "tier": "ubers",
-          "rank": 94,
-          "usage": "0.60"
-        },
-        {
           "tier": "monotype",
           "rank": 10,
           "usage": "10.69"
+        },
+        {
+          "tier": "ubers",
+          "rank": 94,
+          "usage": "0.60"
         },
         {
           "tier": "doublesou",
@@ -56861,11 +56876,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 246,
-          "usage": "0.03"
-        },
-        {
           "tier": "ou",
           "rank": 13,
           "usage": "12.46"
@@ -56874,6 +56884,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 49,
           "usage": "4.22"
+        },
+        {
+          "tier": "ubers",
+          "rank": 246,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -57205,11 +57220,6 @@ window.localDB = {
           "usage": "21.67"
         },
         {
-          "tier": "ubers",
-          "rank": 197,
-          "usage": "0.07"
-        },
-        {
           "tier": "ou",
           "rank": 63,
           "usage": "1.86"
@@ -57218,6 +57228,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 97,
           "usage": "1.68"
+        },
+        {
+          "tier": "ubers",
+          "rank": 197,
+          "usage": "0.07"
         },
         {
           "tier": "doublesou",
@@ -57740,24 +57755,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 11,
-          "usage": "14.77"
-        },
-        {
           "tier": "vgc2025",
           "rank": 125,
           "usage": "0.18"
         },
         {
+          "tier": "ru",
+          "rank": 11,
+          "usage": "14.77"
+        },
+        {
           "tier": "uu",
           "rank": 80,
           "usage": "1.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 303,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -57768,6 +57778,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 245,
           "usage": "0.07"
+        },
+        {
+          "tier": "ubers",
+          "rank": 303,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -58016,11 +58031,6 @@ window.localDB = {
           "usage": "0.10"
         },
         {
-          "tier": "pu",
-          "rank": 23,
-          "usage": "8.67"
-        },
-        {
           "tier": "ou",
           "rank": 236,
           "usage": "0.02"
@@ -58034,6 +58044,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 307,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 23,
+          "usage": "8.67"
         },
         {
           "tier": "nationaldex",
@@ -58257,11 +58272,6 @@ window.localDB = {
           "usage": "8.87"
         },
         {
-          "tier": "ubers",
-          "rank": 133,
-          "usage": "0.25"
-        },
-        {
           "tier": "ou",
           "rank": 110,
           "usage": "0.35"
@@ -58270,6 +58280,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 8,
           "usage": "11.10"
+        },
+        {
+          "tier": "ubers",
+          "rank": 133,
+          "usage": "0.25"
         },
         {
           "tier": "doublesou",
@@ -58714,14 +58729,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 86,
-          "usage": "1.13"
-        },
-        {
           "tier": "zu",
           "rank": 218,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 86,
+          "usage": "1.13"
         }
       ],
       "types": [
@@ -58732,7 +58747,7 @@ window.localDB = {
         {
           "name": "Utility",
           "tier": "nfe",
-          "ability": "Gale Wings",
+          "ability": "Flame Body",
           "item": "Heavy-Duty Boots",
           "nature": "Jolly",
           "teraType": "Normal",
@@ -58747,7 +58762,7 @@ window.localDB = {
         {
           "name": "Swords Dance",
           "tier": "nfe",
-          "ability": "Gale Wings",
+          "ability": "Flame Body",
           "item": "Heavy-Duty Boots",
           "nature": "Jolly",
           "teraType": "Normal",
@@ -58807,11 +58822,6 @@ window.localDB = {
           "usage": "7.39"
         },
         {
-          "tier": "ubers",
-          "rank": 57,
-          "usage": "1.65"
-        },
-        {
           "tier": "ou",
           "rank": 102,
           "usage": "0.44"
@@ -58820,6 +58830,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 151,
           "usage": "0.49"
+        },
+        {
+          "tier": "ubers",
+          "rank": 57,
+          "usage": "1.65"
         },
         {
           "tier": "doublesou",
@@ -59347,11 +59362,6 @@ window.localDB = {
           "usage": "0.32"
         },
         {
-          "tier": "pu",
-          "rank": 3,
-          "usage": "20.60"
-        },
-        {
           "tier": "uu",
           "rank": 184,
           "usage": "0.08"
@@ -59365,6 +59375,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 251,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 3,
+          "usage": "20.60"
         },
         {
           "tier": "nationaldex",
@@ -59520,11 +59535,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 215,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 202,
           "usage": "0.04"
@@ -59537,6 +59547,11 @@ window.localDB = {
         {
           "tier": "monotype",
           "rank": 309,
+          "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 215,
           "usage": "0.02"
         }
       ],
@@ -59774,9 +59789,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 224,
-          "usage": "0.02"
+          "tier": "vgc2025",
+          "rank": 121,
+          "usage": "0.19"
         },
         {
           "tier": "zu",
@@ -59784,9 +59799,9 @@ window.localDB = {
           "usage": "0.35"
         },
         {
-          "tier": "vgc2025",
-          "rank": 121,
-          "usage": "0.19"
+          "tier": "monotype",
+          "rank": 268,
+          "usage": "0.04"
         },
         {
           "tier": "ubers",
@@ -59794,14 +59809,14 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "monotype",
-          "rank": 268,
-          "usage": "0.04"
-        },
-        {
           "tier": "doublesou",
           "rank": 177,
           "usage": "0.16"
+        },
+        {
+          "tier": "pu",
+          "rank": 224,
+          "usage": "0.02"
         },
         {
           "tier": "nationaldex",
@@ -60300,9 +60315,9 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 78,
-          "usage": "1.51"
+          "tier": "vgc2025",
+          "rank": 156,
+          "usage": "0.10"
         },
         {
           "tier": "zu",
@@ -60310,19 +60325,9 @@ window.localDB = {
           "usage": "4.77"
         },
         {
-          "tier": "vgc2025",
-          "rank": 156,
-          "usage": "0.10"
-        },
-        {
           "tier": "uu",
           "rank": 194,
           "usage": "0.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 218,
-          "usage": "0.04"
         },
         {
           "tier": "monotype",
@@ -60330,9 +60335,19 @@ window.localDB = {
           "usage": "0.04"
         },
         {
+          "tier": "ubers",
+          "rank": 218,
+          "usage": "0.04"
+        },
+        {
           "tier": "doublesou",
           "rank": 80,
           "usage": "1.40"
+        },
+        {
+          "tier": "pu",
+          "rank": 78,
+          "usage": "1.51"
         }
       ],
       "types": [
@@ -60585,14 +60600,14 @@ window.localDB = {
           "usage": "2.33"
         },
         {
-          "tier": "ru",
-          "rank": 159,
-          "usage": "0.10"
-        },
-        {
           "tier": "vgc2025",
           "rank": 238,
           "usage": "0.02"
+        },
+        {
+          "tier": "ru",
+          "rank": 159,
+          "usage": "0.10"
         },
         {
           "tier": "uu",
@@ -60749,11 +60764,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 110,
-          "usage": "0.50"
-        },
-        {
           "tier": "zu",
           "rank": 10,
           "usage": "13.71"
@@ -60777,6 +60787,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 227,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 110,
+          "usage": "0.50"
         },
         {
           "tier": "nationaldex",
@@ -61132,24 +61147,19 @@ window.localDB = {
           "usage": "7.70"
         },
         {
-          "tier": "ru",
-          "rank": 134,
-          "usage": "0.21"
-        },
-        {
           "tier": "vgc2025",
           "rank": 137,
           "usage": "0.14"
         },
         {
+          "tier": "ru",
+          "rank": 134,
+          "usage": "0.21"
+        },
+        {
           "tier": "uu",
           "rank": 122,
           "usage": "0.38"
-        },
-        {
-          "tier": "ubers",
-          "rank": 252,
-          "usage": "0.03"
         },
         {
           "tier": "ou",
@@ -61160,6 +61170,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 275,
           "usage": "0.04"
+        },
+        {
+          "tier": "ubers",
+          "rank": 252,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -61389,11 +61404,6 @@ window.localDB = {
           "usage": "2.34"
         },
         {
-          "tier": "ubers",
-          "rank": 182,
-          "usage": "0.09"
-        },
-        {
           "tier": "ou",
           "rank": 68,
           "usage": "1.77"
@@ -61402,6 +61412,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 184,
           "usage": "0.30"
+        },
+        {
+          "tier": "ubers",
+          "rank": 182,
+          "usage": "0.09"
         },
         {
           "tier": "doublesou",
@@ -61506,14 +61521,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 227,
-          "usage": "0.01"
-        },
-        {
           "tier": "zu",
           "rank": 159,
           "usage": "0.14"
+        },
+        {
+          "tier": "pu",
+          "rank": 227,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -61567,19 +61582,9 @@ window.localDB = {
           "usage": "0.08"
         },
         {
-          "tier": "pu",
-          "rank": 140,
-          "usage": "0.23"
-        },
-        {
           "tier": "zu",
           "rank": 42,
           "usage": "4.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 189,
-          "usage": "0.08"
         },
         {
           "tier": "ou",
@@ -61592,9 +61597,19 @@ window.localDB = {
           "usage": "0.02"
         },
         {
+          "tier": "ubers",
+          "rank": 189,
+          "usage": "0.08"
+        },
+        {
           "tier": "doublesou",
           "rank": 337,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 140,
+          "usage": "0.23"
         },
         {
           "tier": "nationaldex",
@@ -61694,13 +61709,13 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 186,
+          "tier": "zu",
+          "rank": 200,
           "usage": "0.05"
         },
         {
-          "tier": "zu",
-          "rank": 200,
+          "tier": "pu",
+          "rank": 186,
           "usage": "0.05"
         }
       ],
@@ -61890,24 +61905,19 @@ window.localDB = {
           "usage": "10.54"
         },
         {
-          "tier": "ru",
-          "rank": 102,
-          "usage": "0.60"
-        },
-        {
           "tier": "vgc2025",
           "rank": 226,
           "usage": "0.03"
         },
         {
+          "tier": "ru",
+          "rank": 102,
+          "usage": "0.60"
+        },
+        {
           "tier": "uu",
           "rank": 178,
           "usage": "0.09"
-        },
-        {
-          "tier": "ubers",
-          "rank": 179,
-          "usage": "0.10"
         },
         {
           "tier": "ou",
@@ -61918,6 +61928,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 50,
           "usage": "4.13"
+        },
+        {
+          "tier": "ubers",
+          "rank": 179,
+          "usage": "0.10"
         },
         {
           "tier": "doublesou",
@@ -62119,24 +62134,19 @@ window.localDB = {
           "usage": "0.19"
         },
         {
+          "tier": "vgc2025",
+          "rank": 135,
+          "usage": "0.15"
+        },
+        {
           "tier": "ru",
           "rank": 195,
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 124,
-          "usage": "0.30"
-        },
-        {
           "tier": "zu",
           "rank": 71,
           "usage": "1.60"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 135,
-          "usage": "0.15"
         },
         {
           "tier": "ou",
@@ -62147,6 +62157,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 323,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 124,
+          "usage": "0.30"
         },
         {
           "tier": "nationaldex",
@@ -62580,11 +62595,6 @@ window.localDB = {
           "usage": "0.10"
         },
         {
-          "tier": "ubers",
-          "rank": 235,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 292,
           "usage": "0.01"
@@ -62593,6 +62603,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 221,
           "usage": "0.12"
+        },
+        {
+          "tier": "ubers",
+          "rank": 235,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -62932,24 +62947,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 43,
-          "usage": "5.06"
-        },
-        {
           "tier": "vgc2025",
           "rank": 114,
           "usage": "0.22"
         },
         {
+          "tier": "ru",
+          "rank": 43,
+          "usage": "5.06"
+        },
+        {
           "tier": "uu",
           "rank": 75,
           "usage": "1.29"
-        },
-        {
-          "tier": "ubers",
-          "rank": 167,
-          "usage": "0.13"
         },
         {
           "tier": "ou",
@@ -62960,6 +62970,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 152,
           "usage": "0.49"
+        },
+        {
+          "tier": "ubers",
+          "rank": 167,
+          "usage": "0.13"
         },
         {
           "tier": "doublesou",
@@ -63171,14 +63186,14 @@ window.localDB = {
           "usage": "0.21"
         },
         {
-          "tier": "pu",
-          "rank": 4,
-          "usage": "19.19"
-        },
-        {
           "tier": "uu",
           "rank": 121,
           "usage": "0.38"
+        },
+        {
+          "tier": "pu",
+          "rank": 4,
+          "usage": "19.19"
         },
         {
           "tier": "nationaldex",
@@ -63295,11 +63310,6 @@ window.localDB = {
           "usage": "2.05"
         },
         {
-          "tier": "ubers",
-          "rank": 234,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 71,
           "usage": "1.71"
@@ -63308,6 +63318,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 84,
           "usage": "2.25"
+        },
+        {
+          "tier": "ubers",
+          "rank": 234,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -63948,24 +63963,19 @@ window.localDB = {
           "usage": "25.25"
         },
         {
-          "tier": "ru",
-          "rank": 126,
-          "usage": "0.25"
-        },
-        {
           "tier": "vgc2025",
           "rank": 1,
           "usage": "39.43"
         },
         {
-          "tier": "uu",
-          "rank": 134,
+          "tier": "ru",
+          "rank": 126,
           "usage": "0.25"
         },
         {
-          "tier": "ubers",
-          "rank": 151,
-          "usage": "0.17"
+          "tier": "uu",
+          "rank": 134,
+          "usage": "0.25"
         },
         {
           "tier": "ou",
@@ -63976,6 +63986,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 154,
           "usage": "0.48"
+        },
+        {
+          "tier": "ubers",
+          "rank": 151,
+          "usage": "0.17"
         },
         {
           "tier": "doublesou",
@@ -64248,11 +64263,6 @@ window.localDB = {
           "usage": "0.12"
         },
         {
-          "tier": "ubers",
-          "rank": 144,
-          "usage": "0.21"
-        },
-        {
           "tier": "ou",
           "rank": 33,
           "usage": "5.08"
@@ -64261,6 +64271,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 32,
           "usage": "6.41"
+        },
+        {
+          "tier": "ubers",
+          "rank": 144,
+          "usage": "0.21"
         },
         {
           "tier": "doublesou",
@@ -64773,11 +64788,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 164,
-          "usage": "0.10"
-        },
-        {
           "tier": "zu",
           "rank": 134,
           "usage": "0.27"
@@ -64796,6 +64806,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 270,
           "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 164,
+          "usage": "0.10"
         }
       ],
       "types": [
@@ -64996,13 +65011,13 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "zu",
-          "rank": 216,
+          "tier": "vgc2025",
+          "rank": 242,
           "usage": "0.02"
         },
         {
-          "tier": "vgc2025",
-          "rank": 242,
+          "tier": "zu",
+          "rank": 216,
           "usage": "0.02"
         },
         {
@@ -65070,14 +65085,14 @@ window.localDB = {
           "usage": "0.11"
         },
         {
+          "tier": "vgc2025",
+          "rank": 214,
+          "usage": "0.03"
+        },
+        {
           "tier": "ru",
           "rank": 176,
           "usage": "0.06"
-        },
-        {
-          "tier": "pu",
-          "rank": 53,
-          "usage": "3.31"
         },
         {
           "tier": "zu",
@@ -65085,19 +65100,9 @@ window.localDB = {
           "usage": "9.17"
         },
         {
-          "tier": "vgc2025",
-          "rank": 214,
-          "usage": "0.03"
-        },
-        {
           "tier": "uu",
           "rank": 217,
           "usage": "0.03"
-        },
-        {
-          "tier": "ubers",
-          "rank": 308,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -65110,9 +65115,19 @@ window.localDB = {
           "usage": "0.38"
         },
         {
+          "tier": "ubers",
+          "rank": 308,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 180,
           "usage": "0.15"
+        },
+        {
+          "tier": "pu",
+          "rank": 53,
+          "usage": "3.31"
         },
         {
           "tier": "nationaldex",
@@ -65371,11 +65386,6 @@ window.localDB = {
           "usage": "1.50"
         },
         {
-          "tier": "pu",
-          "rank": 92,
-          "usage": "0.93"
-        },
-        {
           "tier": "zu",
           "rank": 153,
           "usage": "0.16"
@@ -65389,6 +65399,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 306,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 92,
+          "usage": "0.93"
         }
       ],
       "types": [
@@ -65527,24 +65542,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 45,
-          "usage": "4.85"
-        },
-        {
           "tier": "vgc2025",
           "rank": 232,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 45,
+          "usage": "4.85"
+        },
+        {
           "tier": "uu",
           "rank": 97,
           "usage": "0.73"
-        },
-        {
-          "tier": "ubers",
-          "rank": 8,
-          "usage": "19.90"
         },
         {
           "tier": "ou",
@@ -65555,6 +65565,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 141,
           "usage": "0.60"
+        },
+        {
+          "tier": "ubers",
+          "rank": 8,
+          "usage": "19.90"
         },
         {
           "tier": "doublesou",
@@ -65764,11 +65779,6 @@ window.localDB = {
           "usage": "1.64"
         },
         {
-          "tier": "pu",
-          "rank": 75,
-          "usage": "1.70"
-        },
-        {
           "tier": "zu",
           "rank": 14,
           "usage": "10.58"
@@ -65787,6 +65797,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 114,
           "usage": "0.58"
+        },
+        {
+          "tier": "pu",
+          "rank": 75,
+          "usage": "1.70"
         },
         {
           "tier": "nationaldex",
@@ -65942,14 +65957,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 7,
-          "usage": "24.93"
-        },
-        {
           "tier": "zu",
           "rank": 186,
           "usage": "0.07"
+        },
+        {
+          "tier": "lc",
+          "rank": 7,
+          "usage": "24.93"
         }
       ],
       "types": [
@@ -65997,9 +66012,9 @@ window.localDB = {
           "evs": "252 HP / 76 DEF / 180 SPD",
           "moves": [
             "Recover",
-            "Haze",
-            "Toxic / Infestation",
-            "Surf / Sludge Bomb"
+            "Surf",
+            "Infestation / Toxic",
+            "Haze / Toxic"
           ]
         }
       ],
@@ -66054,11 +66069,6 @@ window.localDB = {
           "usage": "4.97"
         },
         {
-          "tier": "ubers",
-          "rank": 80,
-          "usage": "0.93"
-        },
-        {
           "tier": "ou",
           "rank": 48,
           "usage": "3.41"
@@ -66067,6 +66077,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 12,
           "usage": "10.10"
+        },
+        {
+          "tier": "ubers",
+          "rank": 80,
+          "usage": "0.93"
         },
         {
           "tier": "doublesou",
@@ -66407,19 +66422,14 @@ window.localDB = {
           "usage": "0.69"
         },
         {
-          "tier": "ru",
-          "rank": 148,
-          "usage": "0.14"
-        },
-        {
-          "tier": "pu",
-          "rank": 17,
-          "usage": "12.42"
-        },
-        {
           "tier": "vgc2025",
           "rank": 229,
           "usage": "0.02"
+        },
+        {
+          "tier": "ru",
+          "rank": 148,
+          "usage": "0.14"
         },
         {
           "tier": "uu",
@@ -66435,6 +66445,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 309,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 17,
+          "usage": "12.42"
         },
         {
           "tier": "nationaldex",
@@ -66586,29 +66601,19 @@ window.localDB = {
           "usage": "2.86"
         },
         {
-          "tier": "ru",
-          "rank": 115,
-          "usage": "0.38"
-        },
-        {
-          "tier": "pu",
-          "rank": 24,
-          "usage": "8.33"
-        },
-        {
           "tier": "vgc2025",
           "rank": 78,
           "usage": "0.59"
         },
         {
+          "tier": "ru",
+          "rank": 115,
+          "usage": "0.38"
+        },
+        {
           "tier": "uu",
           "rank": 91,
           "usage": "0.82"
-        },
-        {
-          "tier": "ubers",
-          "rank": 130,
-          "usage": "0.28"
         },
         {
           "tier": "ou",
@@ -66621,9 +66626,19 @@ window.localDB = {
           "usage": "5.03"
         },
         {
+          "tier": "ubers",
+          "rank": 130,
+          "usage": "0.28"
+        },
+        {
           "tier": "doublesou",
           "rank": 98,
           "usage": "0.78"
+        },
+        {
+          "tier": "pu",
+          "rank": 24,
+          "usage": "8.33"
         },
         {
           "tier": "nationaldex",
@@ -66890,11 +66905,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 81,
-          "usage": "1.26"
-        },
-        {
           "tier": "zu",
           "rank": 80,
           "usage": "1.21"
@@ -66905,19 +66915,24 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "ubers",
-          "rank": 315,
-          "usage": "0.01"
-        },
-        {
           "tier": "monotype",
           "rank": 274,
           "usage": "0.04"
         },
         {
+          "tier": "ubers",
+          "rank": 315,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 172,
           "usage": "0.17"
+        },
+        {
+          "tier": "pu",
+          "rank": 81,
+          "usage": "1.26"
         }
       ],
       "types": [
@@ -67167,19 +67182,9 @@ window.localDB = {
           "usage": "0.34"
         },
         {
-          "tier": "pu",
-          "rank": 27,
-          "usage": "7.48"
-        },
-        {
           "tier": "uu",
           "rank": 150,
           "usage": "0.15"
-        },
-        {
-          "tier": "ubers",
-          "rank": 284,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -67192,9 +67197,19 @@ window.localDB = {
           "usage": "0.47"
         },
         {
+          "tier": "ubers",
+          "rank": 284,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 229,
           "usage": "0.06"
+        },
+        {
+          "tier": "pu",
+          "rank": 27,
+          "usage": "7.48"
         },
         {
           "tier": "nationaldex",
@@ -67497,14 +67512,14 @@ window.localDB = {
           "usage": "12.16"
         },
         {
-          "tier": "ru",
-          "rank": 71,
-          "usage": "1.83"
-        },
-        {
           "tier": "vgc2025",
           "rank": 90,
           "usage": "0.41"
+        },
+        {
+          "tier": "ru",
+          "rank": 71,
+          "usage": "1.83"
         },
         {
           "tier": "uu",
@@ -67512,14 +67527,14 @@ window.localDB = {
           "usage": "0.81"
         },
         {
-          "tier": "ubers",
-          "rank": 297,
-          "usage": "0.01"
-        },
-        {
           "tier": "monotype",
           "rank": 282,
           "usage": "0.03"
+        },
+        {
+          "tier": "ubers",
+          "rank": 297,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -67638,24 +67653,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 33,
-          "usage": "6.71"
-        },
-        {
           "tier": "vgc2025",
           "rank": 91,
           "usage": "0.41"
         },
         {
+          "tier": "ru",
+          "rank": 33,
+          "usage": "6.71"
+        },
+        {
           "tier": "uu",
           "rank": 115,
           "usage": "0.45"
-        },
-        {
-          "tier": "ubers",
-          "rank": 116,
-          "usage": "0.33"
         },
         {
           "tier": "ou",
@@ -67666,6 +67676,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 229,
           "usage": "0.10"
+        },
+        {
+          "tier": "ubers",
+          "rank": 116,
+          "usage": "0.33"
         },
         {
           "tier": "doublesou",
@@ -67784,9 +67799,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 225,
-          "usage": "0.02"
+          "tier": "vgc2025",
+          "rank": 84,
+          "usage": "0.51"
         },
         {
           "tier": "zu",
@@ -67794,14 +67809,14 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "vgc2025",
-          "rank": 84,
-          "usage": "0.51"
-        },
-        {
           "tier": "doublesou",
           "rank": 113,
           "usage": "0.62"
+        },
+        {
+          "tier": "pu",
+          "rank": 225,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -67855,11 +67870,6 @@ window.localDB = {
           "usage": "0.07"
         },
         {
-          "tier": "pu",
-          "rank": 77,
-          "usage": "1.57"
-        },
-        {
           "tier": "zu",
           "rank": 177,
           "usage": "0.10"
@@ -67868,6 +67878,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 281,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 77,
+          "usage": "1.57"
         }
       ],
       "types": [
@@ -68028,14 +68043,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 132,
-          "usage": "0.04"
-        },
-        {
           "tier": "zu",
           "rank": 142,
           "usage": "0.19"
+        },
+        {
+          "tier": "lc",
+          "rank": 132,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -68090,11 +68105,6 @@ window.localDB = {
           "usage": "0.35"
         },
         {
-          "tier": "pu",
-          "rank": 22,
-          "usage": "9.19"
-        },
-        {
           "tier": "uu",
           "rank": 148,
           "usage": "0.16"
@@ -68108,6 +68118,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 170,
           "usage": "0.38"
+        },
+        {
+          "tier": "pu",
+          "rank": 22,
+          "usage": "9.19"
         }
       ],
       "types": [
@@ -68323,11 +68338,6 @@ window.localDB = {
           "usage": "0.43"
         },
         {
-          "tier": "pu",
-          "rank": 84,
-          "usage": "1.16"
-        },
-        {
           "tier": "zu",
           "rank": 15,
           "usage": "10.37"
@@ -68336,11 +68346,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 180,
           "usage": "0.08"
-        },
-        {
-          "tier": "ubers",
-          "rank": 196,
-          "usage": "0.07"
         },
         {
           "tier": "ou",
@@ -68353,9 +68358,19 @@ window.localDB = {
           "usage": "0.70"
         },
         {
+          "tier": "ubers",
+          "rank": 196,
+          "usage": "0.07"
+        },
+        {
           "tier": "doublesou",
           "rank": 219,
           "usage": "0.07"
+        },
+        {
+          "tier": "pu",
+          "rank": 84,
+          "usage": "1.16"
         },
         {
           "tier": "nationaldex",
@@ -68452,11 +68467,6 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 80,
-          "usage": "1.26"
-        },
-        {
           "tier": "zu",
           "rank": 99,
           "usage": "0.68"
@@ -68465,6 +68475,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 175,
           "usage": "0.09"
+        },
+        {
+          "tier": "pu",
+          "rank": 80,
+          "usage": "1.26"
         },
         {
           "tier": "nationaldex",
@@ -68603,24 +68618,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 8,
-          "usage": "16.09"
-        },
-        {
           "tier": "vgc2025",
           "rank": 142,
           "usage": "0.13"
         },
         {
+          "tier": "ru",
+          "rank": 8,
+          "usage": "16.09"
+        },
+        {
           "tier": "uu",
           "rank": 65,
           "usage": "1.65"
-        },
-        {
-          "tier": "ubers",
-          "rank": 95,
-          "usage": "0.56"
         },
         {
           "tier": "ou",
@@ -68631,6 +68641,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 90,
           "usage": "2.12"
+        },
+        {
+          "tier": "ubers",
+          "rank": 95,
+          "usage": "0.56"
         },
         {
           "tier": "doublesou",
@@ -68852,19 +68867,14 @@ window.localDB = {
           "usage": "0.07"
         },
         {
-          "tier": "ru",
-          "rank": 215,
-          "usage": "0.02"
-        },
-        {
-          "tier": "pu",
-          "rank": 9,
-          "usage": "15.42"
-        },
-        {
           "tier": "vgc2025",
           "rank": 163,
           "usage": "0.08"
+        },
+        {
+          "tier": "ru",
+          "rank": 215,
+          "usage": "0.02"
         },
         {
           "tier": "monotype",
@@ -68875,6 +68885,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 83,
           "usage": "1.21"
+        },
+        {
+          "tier": "pu",
+          "rank": 9,
+          "usage": "15.42"
         }
       ],
       "types": [
@@ -69129,14 +69144,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 138,
-          "usage": "0.23"
-        },
-        {
           "tier": "zu",
           "rank": 227,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 138,
+          "usage": "0.23"
         }
       ],
       "types": [
@@ -69221,11 +69236,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ubers",
-          "rank": 222,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 93,
           "usage": "0.64"
@@ -69234,6 +69244,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 115,
           "usage": "1.05"
+        },
+        {
+          "tier": "ubers",
+          "rank": 222,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -72098,14 +72113,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 23,
-          "usage": "4.81"
-        },
-        {
           "tier": "zu",
           "rank": 157,
           "usage": "0.15"
+        },
+        {
+          "tier": "lc",
+          "rank": 23,
+          "usage": "4.81"
         }
       ],
       "types": [
@@ -72267,11 +72282,6 @@ window.localDB = {
           "usage": "21.72"
         },
         {
-          "tier": "ubers",
-          "rank": 112,
-          "usage": "0.38"
-        },
-        {
           "tier": "ou",
           "rank": 41,
           "usage": "4.07"
@@ -72280,6 +72290,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 107,
           "usage": "1.32"
+        },
+        {
+          "tier": "ubers",
+          "rank": 112,
+          "usage": "0.38"
         },
         {
           "tier": "doublesou",
@@ -72712,11 +72727,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 98,
-          "usage": "0.53"
-        },
-        {
           "tier": "ou",
           "rank": 16,
           "usage": "12.15"
@@ -72725,6 +72735,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 62,
           "usage": "3.31"
+        },
+        {
+          "tier": "ubers",
+          "rank": 98,
+          "usage": "0.53"
         },
         {
           "tier": "doublesou",
@@ -72759,7 +72774,7 @@ window.localDB = {
         {
           "name": "Bulky Pivot",
           "tier": "ou",
-          "ability": "Libero",
+          "ability": "Blaze",
           "item": "Heavy-Duty Boots",
           "nature": "Jolly",
           "teraType": "Fire / Flying / Ghost",
@@ -73006,14 +73021,14 @@ window.localDB = {
           "usage": "0.12"
         },
         {
-          "tier": "ubers",
-          "rank": 312,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 195,
           "usage": "0.05"
+        },
+        {
+          "tier": "ubers",
+          "rank": 312,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -73144,14 +73159,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 156,
-          "usage": "0.13"
-        },
-        {
           "tier": "zu",
           "rank": 105,
           "usage": "0.58"
+        },
+        {
+          "tier": "pu",
+          "rank": 156,
+          "usage": "0.13"
         }
       ],
       "types": [
@@ -73316,11 +73331,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "ubers",
-          "rank": 36,
-          "usage": "3.65"
-        },
-        {
           "tier": "ou",
           "rank": 21,
           "usage": "10.51"
@@ -73329,6 +73339,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 15,
           "usage": "9.37"
+        },
+        {
+          "tier": "ubers",
+          "rank": 36,
+          "usage": "3.65"
         },
         {
           "tier": "doublesou",
@@ -74251,11 +74266,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ubers",
-          "rank": 321,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 218,
           "usage": "0.03"
@@ -74264,6 +74274,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 227,
           "usage": "0.11"
+        },
+        {
+          "tier": "ubers",
+          "rank": 321,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -74531,19 +74546,14 @@ window.localDB = {
           "usage": "0.73"
         },
         {
-          "tier": "ru",
-          "rank": 133,
-          "usage": "0.22"
-        },
-        {
-          "tier": "pu",
-          "rank": 45,
-          "usage": "3.86"
-        },
-        {
           "tier": "vgc2025",
           "rank": 277,
           "usage": "0.01"
+        },
+        {
+          "tier": "ru",
+          "rank": 133,
+          "usage": "0.22"
         },
         {
           "tier": "uu",
@@ -74559,6 +74569,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 207,
           "usage": "0.11"
+        },
+        {
+          "tier": "pu",
+          "rank": 45,
+          "usage": "3.86"
         },
         {
           "tier": "nationaldex",
@@ -74709,14 +74724,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 213,
+          "tier": "vgc2025",
+          "rank": 235,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 178,
-          "usage": "0.06"
+          "tier": "ru",
+          "rank": 213,
+          "usage": "0.02"
         },
         {
           "tier": "zu",
@@ -74724,14 +74739,14 @@ window.localDB = {
           "usage": "0.30"
         },
         {
-          "tier": "vgc2025",
-          "rank": 235,
-          "usage": "0.02"
-        },
-        {
           "tier": "doublesou",
           "rank": 348,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 178,
+          "usage": "0.06"
         }
       ],
       "types": [
@@ -74780,11 +74795,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 220,
-          "usage": "0.02"
-        },
-        {
           "tier": "zu",
           "rank": 34,
           "usage": "5.56"
@@ -74793,6 +74803,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 257,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 220,
+          "usage": "0.02"
         }
       ],
       "types": [
@@ -74917,11 +74932,6 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 55,
-          "usage": "3.13"
-        },
-        {
           "tier": "zu",
           "rank": 43,
           "usage": "3.96"
@@ -74935,6 +74945,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 349,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 55,
+          "usage": "3.13"
         }
       ],
       "types": [
@@ -75068,19 +75083,9 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 19,
-          "usage": "10.18"
-        },
-        {
           "tier": "uu",
           "rank": 110,
           "usage": "0.49"
-        },
-        {
-          "tier": "ubers",
-          "rank": 304,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -75091,6 +75096,16 @@ window.localDB = {
           "tier": "monotype",
           "rank": 248,
           "usage": "0.07"
+        },
+        {
+          "tier": "ubers",
+          "rank": 304,
+          "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 19,
+          "usage": "10.18"
         },
         {
           "tier": "nationaldex",
@@ -75213,24 +75228,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 55,
-          "usage": "3.28"
-        },
-        {
           "tier": "vgc2025",
           "rank": 251,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 55,
+          "usage": "3.28"
+        },
+        {
           "tier": "uu",
           "rank": 47,
           "usage": "3.18"
-        },
-        {
-          "tier": "ubers",
-          "rank": 162,
-          "usage": "0.14"
         },
         {
           "tier": "ou",
@@ -75241,6 +75251,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 92,
           "usage": "1.94"
+        },
+        {
+          "tier": "ubers",
+          "rank": 162,
+          "usage": "0.14"
         },
         {
           "tier": "doublesou",
@@ -75446,11 +75461,6 @@ window.localDB = {
           "usage": "0.35"
         },
         {
-          "tier": "ubers",
-          "rank": 280,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 133,
           "usage": "0.20"
@@ -75459,6 +75469,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 239,
           "usage": "0.08"
+        },
+        {
+          "tier": "ubers",
+          "rank": 280,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -75772,9 +75787,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 219,
-          "usage": "0.02"
+          "tier": "zu",
+          "rank": 195,
+          "usage": "0.05"
         },
         {
           "tier": "lc",
@@ -75782,13 +75797,13 @@ window.localDB = {
           "usage": "0.15"
         },
         {
-          "tier": "zu",
-          "rank": 195,
-          "usage": "0.05"
-        },
-        {
           "tier": "ubers",
           "rank": 291,
+          "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 219,
           "usage": "0.02"
         }
       ],
@@ -75833,11 +75848,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 35,
-          "usage": "3.97"
-        },
-        {
           "tier": "ou",
           "rank": 141,
           "usage": "0.16"
@@ -75846,6 +75856,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 228,
           "usage": "0.11"
+        },
+        {
+          "tier": "ubers",
+          "rank": 35,
+          "usage": "3.97"
         },
         {
           "tier": "doublesou",
@@ -75990,11 +76005,6 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "pu",
-          "rank": 58,
-          "usage": "2.93"
-        },
-        {
           "tier": "zu",
           "rank": 48,
           "usage": "3.43"
@@ -76003,6 +76013,11 @@ window.localDB = {
           "tier": "ou",
           "rank": 281,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 58,
+          "usage": "2.93"
         }
       ],
       "types": [
@@ -76019,7 +76034,7 @@ window.localDB = {
           "evs": "252 HP / 252 DEF / 4 SPD",
           "moves": [
             "Psychic",
-            "Giga Drain / Mystical Fire / Nuzzle",
+            "Giga Drain / Mystical Fire / Nuzzle / Calm Mind",
             "Rest / Mystical Fire / Nuzzle",
             "Sleep Talk / Healing Wish"
           ]
@@ -76116,11 +76131,6 @@ window.localDB = {
           "usage": "0.40"
         },
         {
-          "tier": "ubers",
-          "rank": 10,
-          "usage": "14.99"
-        },
-        {
           "tier": "ou",
           "rank": 17,
           "usage": "12.14"
@@ -76129,6 +76139,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 37,
           "usage": "5.77"
+        },
+        {
+          "tier": "ubers",
+          "rank": 10,
+          "usage": "14.99"
         },
         {
           "tier": "doublesou",
@@ -76597,29 +76612,19 @@ window.localDB = {
           "usage": "1.57"
         },
         {
-          "tier": "ru",
-          "rank": 96,
-          "usage": "0.73"
-        },
-        {
-          "tier": "pu",
-          "rank": 43,
-          "usage": "4.32"
-        },
-        {
           "tier": "vgc2025",
           "rank": 25,
           "usage": "8.34"
         },
         {
+          "tier": "ru",
+          "rank": 96,
+          "usage": "0.73"
+        },
+        {
           "tier": "uu",
           "rank": 52,
           "usage": "2.21"
-        },
-        {
-          "tier": "ubers",
-          "rank": 33,
-          "usage": "4.10"
         },
         {
           "tier": "ou",
@@ -76632,9 +76637,19 @@ window.localDB = {
           "usage": "1.03"
         },
         {
+          "tier": "ubers",
+          "rank": 33,
+          "usage": "4.10"
+        },
+        {
           "tier": "doublesou",
           "rank": 27,
           "usage": "7.76"
+        },
+        {
+          "tier": "pu",
+          "rank": 43,
+          "usage": "4.32"
         },
         {
           "tier": "nationaldex",
@@ -76915,11 +76930,6 @@ window.localDB = {
           "usage": "0.20"
         },
         {
-          "tier": "pu",
-          "rank": 150,
-          "usage": "0.18"
-        },
-        {
           "tier": "zu",
           "rank": 56,
           "usage": "2.72"
@@ -76938,6 +76948,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 214,
           "usage": "0.09"
+        },
+        {
+          "tier": "pu",
+          "rank": 150,
+          "usage": "0.18"
         },
         {
           "tier": "nationaldex",
@@ -77243,19 +77258,14 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ru",
-          "rank": 157,
-          "usage": "0.10"
-        },
-        {
-          "tier": "pu",
-          "rank": 102,
-          "usage": "0.71"
-        },
-        {
           "tier": "vgc2025",
           "rank": 211,
           "usage": "0.03"
+        },
+        {
+          "tier": "ru",
+          "rank": 157,
+          "usage": "0.10"
         },
         {
           "tier": "uu",
@@ -77271,6 +77281,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 193,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 102,
+          "usage": "0.71"
         },
         {
           "tier": "nationaldex",
@@ -77345,14 +77360,14 @@ window.localDB = {
           "usage": "0.56"
         },
         {
-          "tier": "ubers",
-          "rank": 318,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 204,
           "usage": "0.04"
+        },
+        {
+          "tier": "ubers",
+          "rank": 318,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -77411,11 +77426,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "pu",
-          "rank": 73,
-          "usage": "1.88"
-        },
-        {
           "tier": "zu",
           "rank": 103,
           "usage": "0.62"
@@ -77424,11 +77434,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 142,
           "usage": "0.20"
-        },
-        {
-          "tier": "ubers",
-          "rank": 221,
-          "usage": "0.04"
         },
         {
           "tier": "ou",
@@ -77441,9 +77446,19 @@ window.localDB = {
           "usage": "0.62"
         },
         {
+          "tier": "ubers",
+          "rank": 221,
+          "usage": "0.04"
+        },
+        {
           "tier": "doublesou",
           "rank": 211,
           "usage": "0.09"
+        },
+        {
+          "tier": "pu",
+          "rank": 73,
+          "usage": "1.88"
         },
         {
           "tier": "nationaldex",
@@ -77575,29 +77590,19 @@ window.localDB = {
           "usage": "0.25"
         },
         {
-          "tier": "ru",
-          "rank": 166,
-          "usage": "0.08"
-        },
-        {
-          "tier": "pu",
-          "rank": 64,
-          "usage": "2.47"
-        },
-        {
           "tier": "vgc2025",
           "rank": 193,
           "usage": "0.05"
         },
         {
+          "tier": "ru",
+          "rank": 166,
+          "usage": "0.08"
+        },
+        {
           "tier": "uu",
           "rank": 168,
           "usage": "0.11"
-        },
-        {
-          "tier": "ubers",
-          "rank": 277,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -77610,9 +77615,19 @@ window.localDB = {
           "usage": "0.39"
         },
         {
+          "tier": "ubers",
+          "rank": 277,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 166,
           "usage": "0.19"
+        },
+        {
+          "tier": "pu",
+          "rank": 64,
+          "usage": "2.47"
         }
       ],
       "types": [
@@ -77718,9 +77733,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 229,
-          "usage": "0.01"
+          "tier": "vgc2025",
+          "rank": 205,
+          "usage": "0.04"
         },
         {
           "tier": "zu",
@@ -77728,14 +77743,14 @@ window.localDB = {
           "usage": "0.24"
         },
         {
-          "tier": "vgc2025",
-          "rank": 205,
-          "usage": "0.04"
-        },
-        {
           "tier": "doublesou",
           "rank": 248,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 229,
+          "usage": "0.01"
         }
       ],
       "types": [
@@ -77780,19 +77795,9 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 169,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 141,
           "usage": "0.20"
-        },
-        {
-          "tier": "ubers",
-          "rank": 327,
-          "usage": "0.01"
         },
         {
           "tier": "monotype",
@@ -77800,9 +77805,19 @@ window.localDB = {
           "usage": "0.03"
         },
         {
+          "tier": "ubers",
+          "rank": 327,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 319,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 169,
+          "usage": "0.08"
         },
         {
           "tier": "nationaldex",
@@ -77852,24 +77867,19 @@ window.localDB = {
           "usage": "1.18"
         },
         {
-          "tier": "ru",
-          "rank": 168,
-          "usage": "0.08"
-        },
-        {
           "tier": "vgc2025",
           "rank": 119,
           "usage": "0.20"
         },
         {
+          "tier": "ru",
+          "rank": 168,
+          "usage": "0.08"
+        },
+        {
           "tier": "uu",
           "rank": 83,
           "usage": "1.01"
-        },
-        {
-          "tier": "ubers",
-          "rank": 70,
-          "usage": "1.14"
         },
         {
           "tier": "ou",
@@ -77880,6 +77890,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 74,
           "usage": "2.64"
+        },
+        {
+          "tier": "ubers",
+          "rank": 70,
+          "usage": "1.14"
         },
         {
           "tier": "doublesou",
@@ -78069,11 +78084,6 @@ window.localDB = {
           "usage": "0.54"
         },
         {
-          "tier": "pu",
-          "rank": 83,
-          "usage": "1.23"
-        },
-        {
           "tier": "zu",
           "rank": 85,
           "usage": "1.05"
@@ -78084,14 +78094,19 @@ window.localDB = {
           "usage": "0.01"
         },
         {
+          "tier": "monotype",
+          "rank": 139,
+          "usage": "0.64"
+        },
+        {
           "tier": "ubers",
           "rank": 118,
           "usage": "0.33"
         },
         {
-          "tier": "monotype",
-          "rank": 139,
-          "usage": "0.64"
+          "tier": "pu",
+          "rank": 83,
+          "usage": "1.23"
         }
       ],
       "types": [
@@ -78736,14 +78751,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 209,
-          "usage": "0.03"
-        },
-        {
           "tier": "zu",
           "rank": 171,
           "usage": "0.11"
+        },
+        {
+          "tier": "pu",
+          "rank": 209,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -78858,11 +78873,6 @@ window.localDB = {
           "usage": "0.19"
         },
         {
-          "tier": "ubers",
-          "rank": 106,
-          "usage": "0.43"
-        },
-        {
           "tier": "ou",
           "rank": 22,
           "usage": "9.67"
@@ -78871,6 +78881,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 2,
           "usage": "16.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 106,
+          "usage": "0.43"
         },
         {
           "tier": "doublesou",
@@ -79298,14 +79313,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 62,
-          "usage": "1.34"
-        },
-        {
           "tier": "ou",
           "rank": 4,
           "usage": "24.04"
+        },
+        {
+          "tier": "ubers",
+          "rank": 62,
+          "usage": "1.34"
         },
         {
           "tier": "nationaldex",
@@ -80270,24 +80285,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 35,
-          "usage": "6.32"
-        },
-        {
           "tier": "vgc2025",
           "rank": 88,
           "usage": "0.48"
         },
         {
+          "tier": "ru",
+          "rank": 35,
+          "usage": "6.32"
+        },
+        {
           "tier": "uu",
           "rank": 78,
           "usage": "1.12"
-        },
-        {
-          "tier": "ubers",
-          "rank": 52,
-          "usage": "2.03"
         },
         {
           "tier": "ou",
@@ -80298,6 +80308,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 126,
           "usage": "0.75"
+        },
+        {
+          "tier": "ubers",
+          "rank": 52,
+          "usage": "2.03"
         },
         {
           "tier": "doublesou",
@@ -80468,24 +80483,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 68,
-          "usage": "2.03"
-        },
-        {
           "tier": "vgc2025",
           "rank": 197,
           "usage": "0.04"
         },
         {
+          "tier": "ru",
+          "rank": 68,
+          "usage": "2.03"
+        },
+        {
           "tier": "uu",
           "rank": 125,
           "usage": "0.35"
-        },
-        {
-          "tier": "ubers",
-          "rank": 269,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -80496,6 +80506,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 194,
           "usage": "0.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 269,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -80641,14 +80656,14 @@ window.localDB = {
           "usage": "0.26"
         },
         {
+          "tier": "vgc2025",
+          "rank": 187,
+          "usage": "0.05"
+        },
+        {
           "tier": "ru",
           "rank": 124,
           "usage": "0.27"
-        },
-        {
-          "tier": "pu",
-          "rank": 91,
-          "usage": "0.95"
         },
         {
           "tier": "zu",
@@ -80656,19 +80671,9 @@ window.localDB = {
           "usage": "12.96"
         },
         {
-          "tier": "vgc2025",
-          "rank": 187,
-          "usage": "0.05"
-        },
-        {
           "tier": "uu",
           "rank": 206,
           "usage": "0.04"
-        },
-        {
-          "tier": "ubers",
-          "rank": 247,
-          "usage": "0.03"
         },
         {
           "tier": "ou",
@@ -80681,9 +80686,19 @@ window.localDB = {
           "usage": "0.03"
         },
         {
+          "tier": "ubers",
+          "rank": 247,
+          "usage": "0.03"
+        },
+        {
           "tier": "doublesou",
           "rank": 170,
           "usage": "0.18"
+        },
+        {
+          "tier": "pu",
+          "rank": 91,
+          "usage": "0.95"
         },
         {
           "tier": "nationaldex",
@@ -80759,14 +80774,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 113,
-          "usage": "0.35"
-        },
-        {
           "tier": "monotype",
           "rank": 47,
           "usage": "4.36"
+        },
+        {
+          "tier": "ubers",
+          "rank": 113,
+          "usage": "0.35"
         },
         {
           "tier": "doublesou",
@@ -80902,14 +80917,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 103,
-          "usage": "0.69"
-        },
-        {
           "tier": "zu",
           "rank": 189,
           "usage": "0.07"
+        },
+        {
+          "tier": "pu",
+          "rank": 103,
+          "usage": "0.69"
         }
       ],
       "types": [
@@ -80950,11 +80965,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 162,
-          "usage": "0.11"
-        },
-        {
           "tier": "zu",
           "rank": 158,
           "usage": "0.15"
@@ -80968,6 +80978,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 253,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 162,
+          "usage": "0.11"
         }
       ],
       "types": [
@@ -81016,24 +81031,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 7,
-          "usage": "16.78"
-        },
-        {
           "tier": "vgc2025",
           "rank": 221,
           "usage": "0.03"
         },
         {
+          "tier": "ru",
+          "rank": 7,
+          "usage": "16.78"
+        },
+        {
           "tier": "uu",
           "rank": 100,
           "usage": "0.65"
-        },
-        {
-          "tier": "ubers",
-          "rank": 193,
-          "usage": "0.07"
         },
         {
           "tier": "ou",
@@ -81044,6 +81054,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 35,
           "usage": "6.05"
+        },
+        {
+          "tier": "ubers",
+          "rank": 193,
+          "usage": "0.07"
         },
         {
           "tier": "doublesou",
@@ -81213,11 +81228,6 @@ window.localDB = {
           "usage": "10.51"
         },
         {
-          "tier": "ubers",
-          "rank": 82,
-          "usage": "0.89"
-        },
-        {
           "tier": "ou",
           "rank": 59,
           "usage": "2.40"
@@ -81226,6 +81236,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 69,
           "usage": "2.86"
+        },
+        {
+          "tier": "ubers",
+          "rank": 82,
+          "usage": "0.89"
         },
         {
           "tier": "doublesou",
@@ -81515,24 +81530,19 @@ window.localDB = {
           "usage": "14.34"
         },
         {
-          "tier": "ru",
-          "rank": 26,
-          "usage": "8.22"
-        },
-        {
           "tier": "vgc2025",
           "rank": 103,
           "usage": "0.29"
         },
         {
+          "tier": "ru",
+          "rank": 26,
+          "usage": "8.22"
+        },
+        {
           "tier": "uu",
           "rank": 129,
           "usage": "0.29"
-        },
-        {
-          "tier": "ubers",
-          "rank": 171,
-          "usage": "0.12"
         },
         {
           "tier": "ou",
@@ -81543,6 +81553,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 106,
           "usage": "1.36"
+        },
+        {
+          "tier": "ubers",
+          "rank": 171,
+          "usage": "0.12"
         },
         {
           "tier": "nationaldex",
@@ -81812,14 +81827,14 @@ window.localDB = {
           "usage": "1.34"
         },
         {
-          "tier": "ubers",
-          "rank": 54,
-          "usage": "1.92"
-        },
-        {
           "tier": "monotype",
           "rank": 11,
           "usage": "10.67"
+        },
+        {
+          "tier": "ubers",
+          "rank": 54,
+          "usage": "1.92"
         },
         {
           "tier": "doublesou",
@@ -82104,24 +82119,19 @@ window.localDB = {
           "usage": "12.03"
         },
         {
-          "tier": "ru",
-          "rank": 51,
-          "usage": "3.59"
-        },
-        {
           "tier": "vgc2025",
           "rank": 181,
           "usage": "0.05"
         },
         {
+          "tier": "ru",
+          "rank": 51,
+          "usage": "3.59"
+        },
+        {
           "tier": "uu",
           "rank": 111,
           "usage": "0.47"
-        },
-        {
-          "tier": "ubers",
-          "rank": 281,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -82132,6 +82142,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 147,
           "usage": "0.57"
+        },
+        {
+          "tier": "ubers",
+          "rank": 281,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -82256,11 +82271,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "ubers",
-          "rank": 153,
-          "usage": "0.17"
-        },
-        {
           "tier": "ou",
           "rank": 40,
           "usage": "4.20"
@@ -82269,6 +82279,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 43,
           "usage": "5.40"
+        },
+        {
+          "tier": "ubers",
+          "rank": 153,
+          "usage": "0.17"
         },
         {
           "tier": "doublesou",
@@ -82571,11 +82586,6 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "ubers",
-          "rank": 139,
-          "usage": "0.23"
-        },
-        {
           "tier": "ou",
           "rank": 60,
           "usage": "2.15"
@@ -82584,6 +82594,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 7,
           "usage": "11.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 139,
+          "usage": "0.23"
         },
         {
           "tier": "doublesou",
@@ -82921,14 +82936,14 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 149,
-          "usage": "0.19"
-        },
-        {
           "tier": "zu",
           "rank": 164,
           "usage": "0.14"
+        },
+        {
+          "tier": "pu",
+          "rank": 149,
+          "usage": "0.19"
         }
       ],
       "types": [
@@ -83013,11 +83028,6 @@ window.localDB = {
           "usage": "12.88"
         },
         {
-          "tier": "ubers",
-          "rank": 30,
-          "usage": "4.58"
-        },
-        {
           "tier": "ou",
           "rank": 83,
           "usage": "1.04"
@@ -83026,6 +83036,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 135,
           "usage": "0.68"
+        },
+        {
+          "tier": "ubers",
+          "rank": 30,
+          "usage": "4.58"
         },
         {
           "tier": "doublesou",
@@ -83325,11 +83340,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 154,
-          "usage": "0.17"
-        },
-        {
           "tier": "ou",
           "rank": 100,
           "usage": "0.47"
@@ -83338,6 +83348,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 112,
           "usage": "1.14"
+        },
+        {
+          "tier": "ubers",
+          "rank": 154,
+          "usage": "0.17"
         },
         {
           "tier": "doublesou",
@@ -83694,11 +83709,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 142,
-          "usage": "0.21"
-        },
-        {
           "tier": "zu",
           "rank": 77,
           "usage": "1.35"
@@ -83712,6 +83722,11 @@ window.localDB = {
           "tier": "ubers",
           "rank": 266,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 142,
+          "usage": "0.21"
         }
       ],
       "types": [
@@ -83822,11 +83837,6 @@ window.localDB = {
           "usage": "21.09"
         },
         {
-          "tier": "ubers",
-          "rank": 150,
-          "usage": "0.18"
-        },
-        {
           "tier": "ou",
           "rank": 54,
           "usage": "2.81"
@@ -83835,6 +83845,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 57,
           "usage": "3.49"
+        },
+        {
+          "tier": "ubers",
+          "rank": 150,
+          "usage": "0.18"
         },
         {
           "tier": "doublesou",
@@ -84161,29 +84176,19 @@ window.localDB = {
           "usage": "2.87"
         },
         {
-          "tier": "ru",
-          "rank": 82,
-          "usage": "1.44"
-        },
-        {
-          "tier": "pu",
-          "rank": 29,
-          "usage": "7.21"
-        },
-        {
           "tier": "vgc2025",
           "rank": 157,
           "usage": "0.10"
         },
         {
+          "tier": "ru",
+          "rank": 82,
+          "usage": "1.44"
+        },
+        {
           "tier": "uu",
           "rank": 105,
           "usage": "0.54"
-        },
-        {
-          "tier": "ubers",
-          "rank": 110,
-          "usage": "0.40"
         },
         {
           "tier": "ou",
@@ -84196,9 +84201,19 @@ window.localDB = {
           "usage": "1.61"
         },
         {
+          "tier": "ubers",
+          "rank": 110,
+          "usage": "0.40"
+        },
+        {
           "tier": "doublesou",
           "rank": 128,
           "usage": "0.40"
+        },
+        {
+          "tier": "pu",
+          "rank": 29,
+          "usage": "7.21"
         },
         {
           "tier": "nationaldex",
@@ -84468,24 +84483,19 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "ru",
-          "rank": 12,
-          "usage": "13.50"
-        },
-        {
           "tier": "vgc2025",
           "rank": 80,
           "usage": "0.57"
         },
         {
+          "tier": "ru",
+          "rank": 12,
+          "usage": "13.50"
+        },
+        {
           "tier": "uu",
           "rank": 82,
           "usage": "1.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 121,
-          "usage": "0.31"
         },
         {
           "tier": "ou",
@@ -84496,6 +84506,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 145,
           "usage": "0.58"
+        },
+        {
+          "tier": "ubers",
+          "rank": 121,
+          "usage": "0.31"
         },
         {
           "tier": "doublesou",
@@ -84560,7 +84575,7 @@ window.localDB = {
         {
           "name": "Bulky Support",
           "tier": "vgc2025",
-          "ability": "Technician",
+          "ability": "Friend Guard",
           "item": "Safety Goggles",
           "nature": "Jolly",
           "teraType": "Ghost / Fairy",
@@ -84680,19 +84695,9 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "pu",
-          "rank": 200,
-          "usage": "0.04"
-        },
-        {
           "tier": "zu",
           "rank": 102,
           "usage": "0.64"
-        },
-        {
-          "tier": "ubers",
-          "rank": 83,
-          "usage": "0.81"
         },
         {
           "tier": "monotype",
@@ -84700,9 +84705,19 @@ window.localDB = {
           "usage": "0.02"
         },
         {
+          "tier": "ubers",
+          "rank": 83,
+          "usage": "0.81"
+        },
+        {
           "tier": "doublesou",
           "rank": 191,
           "usage": "0.13"
+        },
+        {
+          "tier": "pu",
+          "rank": 200,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -84845,14 +84860,14 @@ window.localDB = {
           "usage": "0.27"
         },
         {
+          "tier": "vgc2025",
+          "rank": 64,
+          "usage": "0.84"
+        },
+        {
           "tier": "ru",
           "rank": 147,
           "usage": "0.15"
-        },
-        {
-          "tier": "pu",
-          "rank": 128,
-          "usage": "0.29"
         },
         {
           "tier": "zu",
@@ -84860,19 +84875,9 @@ window.localDB = {
           "usage": "2.37"
         },
         {
-          "tier": "vgc2025",
-          "rank": 64,
-          "usage": "0.84"
-        },
-        {
           "tier": "uu",
           "rank": 211,
           "usage": "0.04"
-        },
-        {
-          "tier": "ubers",
-          "rank": 326,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -84885,9 +84890,19 @@ window.localDB = {
           "usage": "0.59"
         },
         {
+          "tier": "ubers",
+          "rank": 326,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 301,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 128,
+          "usage": "0.29"
         },
         {
           "tier": "nationaldex",
@@ -85028,11 +85043,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 130,
-          "usage": "0.26"
-        },
-        {
           "tier": "zu",
           "rank": 94,
           "usage": "0.74"
@@ -85046,6 +85056,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 334,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 130,
+          "usage": "0.26"
         }
       ],
       "types": [
@@ -85149,14 +85164,14 @@ window.localDB = {
           "usage": "0.42"
         },
         {
-          "tier": "pu",
-          "rank": 121,
-          "usage": "0.41"
-        },
-        {
           "tier": "zu",
           "rank": 35,
           "usage": "5.29"
+        },
+        {
+          "tier": "pu",
+          "rank": 121,
+          "usage": "0.41"
         }
       ],
       "types": [
@@ -85190,7 +85205,7 @@ window.localDB = {
             "Stealth Rock",
             "Salt Cure",
             "Recover",
-            "Body Press / Curse"
+            "Protect / Curse"
           ]
         },
         {
@@ -85255,11 +85270,6 @@ window.localDB = {
           "usage": "0.75"
         },
         {
-          "tier": "ubers",
-          "rank": 72,
-          "usage": "1.09"
-        },
-        {
           "tier": "ou",
           "rank": 52,
           "usage": "3.10"
@@ -85268,6 +85278,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 94,
           "usage": "1.81"
+        },
+        {
+          "tier": "ubers",
+          "rank": 72,
+          "usage": "1.09"
         },
         {
           "tier": "doublesou",
@@ -85562,11 +85577,6 @@ window.localDB = {
           "usage": "1.99"
         },
         {
-          "tier": "ubers",
-          "rank": 142,
-          "usage": "0.22"
-        },
-        {
           "tier": "ou",
           "rank": 118,
           "usage": "0.30"
@@ -85575,6 +85585,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 130,
           "usage": "0.73"
+        },
+        {
+          "tier": "ubers",
+          "rank": 142,
+          "usage": "0.22"
         },
         {
           "tier": "doublesou",
@@ -85755,11 +85770,6 @@ window.localDB = {
           "usage": "0.94"
         },
         {
-          "tier": "ubers",
-          "rank": 67,
-          "usage": "1.18"
-        },
-        {
           "tier": "ou",
           "rank": 26,
           "usage": "7.63"
@@ -85768,6 +85778,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 18,
           "usage": "8.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 67,
+          "usage": "1.18"
         },
         {
           "tier": "doublesou",
@@ -86296,29 +86311,19 @@ window.localDB = {
           "usage": "3.26"
         },
         {
-          "tier": "ru",
-          "rank": 47,
-          "usage": "4.52"
-        },
-        {
-          "tier": "pu",
-          "rank": 16,
-          "usage": "12.55"
-        },
-        {
           "tier": "vgc2025",
           "rank": 233,
           "usage": "0.02"
         },
         {
+          "tier": "ru",
+          "rank": 47,
+          "usage": "4.52"
+        },
+        {
           "tier": "uu",
           "rank": 139,
           "usage": "0.20"
-        },
-        {
-          "tier": "ubers",
-          "rank": 272,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -86331,9 +86336,19 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "ubers",
+          "rank": 272,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 136,
           "usage": "0.35"
+        },
+        {
+          "tier": "pu",
+          "rank": 16,
+          "usage": "12.55"
         },
         {
           "tier": "nationaldex",
@@ -86559,11 +86574,6 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 170,
-          "usage": "0.08"
-        },
-        {
           "tier": "zu",
           "rank": 73,
           "usage": "1.53"
@@ -86572,6 +86582,11 @@ window.localDB = {
           "tier": "ubers",
           "rank": 244,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 170,
+          "usage": "0.08"
         },
         {
           "tier": "nationaldex",
@@ -86757,11 +86772,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "ubers",
-          "rank": 115,
-          "usage": "0.34"
-        },
-        {
           "tier": "ou",
           "rank": 203,
           "usage": "0.04"
@@ -86770,6 +86780,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 231,
           "usage": "0.09"
+        },
+        {
+          "tier": "ubers",
+          "rank": 115,
+          "usage": "0.34"
         },
         {
           "tier": "doublesou",
@@ -86828,14 +86843,14 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "lc",
-          "rank": 53,
-          "usage": "0.96"
-        },
-        {
           "tier": "zu",
           "rank": 225,
           "usage": "0.01"
+        },
+        {
+          "tier": "lc",
+          "rank": 53,
+          "usage": "0.96"
         }
       ],
       "types": [
@@ -86911,11 +86926,6 @@ window.localDB = {
           "usage": "0.92"
         },
         {
-          "tier": "ubers",
-          "rank": 264,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 201,
           "usage": "0.04"
@@ -86924,6 +86934,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 39,
           "usage": "5.63"
+        },
+        {
+          "tier": "ubers",
+          "rank": 264,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -87133,14 +87148,14 @@ window.localDB = {
           "usage": "0.15"
         },
         {
+          "tier": "vgc2025",
+          "rank": 230,
+          "usage": "0.02"
+        },
+        {
           "tier": "ru",
           "rank": 207,
           "usage": "0.03"
-        },
-        {
-          "tier": "pu",
-          "rank": 85,
-          "usage": "1.14"
         },
         {
           "tier": "zu",
@@ -87148,19 +87163,9 @@ window.localDB = {
           "usage": "3.09"
         },
         {
-          "tier": "vgc2025",
-          "rank": 230,
-          "usage": "0.02"
-        },
-        {
           "tier": "uu",
           "rank": 255,
           "usage": "0.01"
-        },
-        {
-          "tier": "ubers",
-          "rank": 263,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -87173,9 +87178,19 @@ window.localDB = {
           "usage": "0.57"
         },
         {
+          "tier": "ubers",
+          "rank": 263,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 147,
           "usage": "0.30"
+        },
+        {
+          "tier": "pu",
+          "rank": 85,
+          "usage": "1.14"
         },
         {
           "tier": "nationaldex",
@@ -87257,11 +87272,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 106,
-          "usage": "0.56"
-        },
-        {
           "tier": "zu",
           "rank": 115,
           "usage": "0.43"
@@ -87280,6 +87290,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 281,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 106,
+          "usage": "0.56"
         }
       ],
       "types": [
@@ -87382,14 +87397,14 @@ window.localDB = {
           "usage": "1.38"
         },
         {
+          "tier": "vgc2025",
+          "rank": 168,
+          "usage": "0.08"
+        },
+        {
           "tier": "ru",
           "rank": 69,
           "usage": "1.89"
-        },
-        {
-          "tier": "pu",
-          "rank": 63,
-          "usage": "2.49"
         },
         {
           "tier": "zu",
@@ -87397,19 +87412,9 @@ window.localDB = {
           "usage": "0.37"
         },
         {
-          "tier": "vgc2025",
-          "rank": 168,
-          "usage": "0.08"
-        },
-        {
           "tier": "uu",
           "rank": 165,
           "usage": "0.11"
-        },
-        {
-          "tier": "ubers",
-          "rank": 301,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -87422,9 +87427,19 @@ window.localDB = {
           "usage": "0.36"
         },
         {
+          "tier": "ubers",
+          "rank": 301,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 271,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 63,
+          "usage": "2.49"
         },
         {
           "tier": "nationaldex",
@@ -87655,19 +87670,9 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 155,
-          "usage": "0.14"
-        },
-        {
           "tier": "zu",
           "rank": 67,
           "usage": "1.99"
-        },
-        {
-          "tier": "ubers",
-          "rank": 125,
-          "usage": "0.29"
         },
         {
           "tier": "ou",
@@ -87680,9 +87685,19 @@ window.localDB = {
           "usage": "0.08"
         },
         {
+          "tier": "ubers",
+          "rank": 125,
+          "usage": "0.29"
+        },
+        {
           "tier": "doublesou",
           "rank": 146,
           "usage": "0.30"
+        },
+        {
+          "tier": "pu",
+          "rank": 155,
+          "usage": "0.14"
         },
         {
           "tier": "nationaldex",
@@ -88087,11 +88102,6 @@ window.localDB = {
           "usage": "12.34"
         },
         {
-          "tier": "ubers",
-          "rank": 249,
-          "usage": "0.03"
-        },
-        {
           "tier": "ou",
           "rank": 62,
           "usage": "1.91"
@@ -88100,6 +88110,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 83,
           "usage": "2.26"
+        },
+        {
+          "tier": "ubers",
+          "rank": 249,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -88439,11 +88454,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 195,
-          "usage": "0.04"
-        },
-        {
           "tier": "zu",
           "rank": 150,
           "usage": "0.16"
@@ -88452,6 +88462,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 296,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 195,
+          "usage": "0.04"
         }
       ],
       "types": [
@@ -88509,14 +88524,14 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 7,
-          "usage": "17.35"
-        },
-        {
           "tier": "monotype",
           "rank": 289,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 7,
+          "usage": "17.35"
         }
       ],
       "types": [
@@ -88983,11 +88998,6 @@ window.localDB = {
           "usage": "0.78"
         },
         {
-          "tier": "ubers",
-          "rank": 79,
-          "usage": "0.95"
-        },
-        {
           "tier": "ou",
           "rank": 193,
           "usage": "0.05"
@@ -88996,6 +89006,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 162,
           "usage": "0.43"
+        },
+        {
+          "tier": "ubers",
+          "rank": 79,
+          "usage": "0.95"
         },
         {
           "tier": "doublesou",
@@ -89131,11 +89146,6 @@ window.localDB = {
           "usage": "0.98"
         },
         {
-          "tier": "pu",
-          "rank": 50,
-          "usage": "3.61"
-        },
-        {
           "tier": "zu",
           "rank": 17,
           "usage": "9.86"
@@ -89144,11 +89154,6 @@ window.localDB = {
           "tier": "uu",
           "rank": 248,
           "usage": "0.02"
-        },
-        {
-          "tier": "ubers",
-          "rank": 132,
-          "usage": "0.26"
         },
         {
           "tier": "ou",
@@ -89161,9 +89166,19 @@ window.localDB = {
           "usage": "0.06"
         },
         {
+          "tier": "ubers",
+          "rank": 132,
+          "usage": "0.26"
+        },
+        {
           "tier": "doublesou",
           "rank": 91,
           "usage": "0.97"
+        },
+        {
+          "tier": "pu",
+          "rank": 50,
+          "usage": "3.61"
         },
         {
           "tier": "nationaldex",
@@ -89333,9 +89348,9 @@ window.localDB = {
       ],
       "allRanks": [
         {
-          "tier": "pu",
-          "rank": 184,
-          "usage": "0.05"
+          "tier": "zu",
+          "rank": 172,
+          "usage": "0.11"
         },
         {
           "tier": "lc",
@@ -89343,14 +89358,14 @@ window.localDB = {
           "usage": "23.13"
         },
         {
-          "tier": "zu",
-          "rank": 172,
-          "usage": "0.11"
-        },
-        {
           "tier": "ubers",
           "rank": 289,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 184,
+          "usage": "0.05"
         }
       ],
       "types": [
@@ -89446,11 +89461,6 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "ubers",
-          "rank": 13,
-          "usage": "12.59"
-        },
-        {
           "tier": "ou",
           "rank": 10,
           "usage": "15.65"
@@ -89459,6 +89469,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 56,
           "usage": "3.51"
+        },
+        {
+          "tier": "ubers",
+          "rank": 13,
+          "usage": "12.59"
         },
         {
           "tier": "doublesou",
@@ -89927,14 +89942,14 @@ window.localDB = {
           "usage": "27.67"
         },
         {
-          "tier": "ru",
-          "rank": 66,
-          "usage": "2.29"
-        },
-        {
           "tier": "vgc2025",
           "rank": 73,
           "usage": "0.69"
+        },
+        {
+          "tier": "ru",
+          "rank": 66,
+          "usage": "2.29"
         },
         {
           "tier": "uu",
@@ -90144,11 +90159,6 @@ window.localDB = {
           "usage": "0.41"
         },
         {
-          "tier": "ubers",
-          "rank": 298,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 164,
           "usage": "0.12"
@@ -90157,6 +90167,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 156,
           "usage": "0.48"
+        },
+        {
+          "tier": "ubers",
+          "rank": 298,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -90240,11 +90255,6 @@ window.localDB = {
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 123,
-          "usage": "0.37"
-        },
-        {
           "tier": "zu",
           "rank": 49,
           "usage": "3.39"
@@ -90258,6 +90268,11 @@ window.localDB = {
           "tier": "ubers",
           "rank": 242,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 123,
+          "usage": "0.37"
         },
         {
           "tier": "nationaldex",
@@ -90343,11 +90358,6 @@ window.localDB = {
           "usage": "2.40"
         },
         {
-          "tier": "ubers",
-          "rank": 40,
-          "usage": "3.23"
-        },
-        {
           "tier": "ou",
           "rank": 30,
           "usage": "5.87"
@@ -90356,6 +90366,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 142,
           "usage": "0.60"
+        },
+        {
+          "tier": "ubers",
+          "rank": 40,
+          "usage": "3.23"
         },
         {
           "tier": "doublesou",
@@ -90704,29 +90719,19 @@ window.localDB = {
           "usage": "7.15"
         },
         {
-          "tier": "ru",
-          "rank": 116,
-          "usage": "0.35"
-        },
-        {
-          "tier": "pu",
-          "rank": 12,
-          "usage": "14.07"
-        },
-        {
           "tier": "vgc2025",
           "rank": 47,
           "usage": "1.94"
         },
         {
+          "tier": "ru",
+          "rank": 116,
+          "usage": "0.35"
+        },
+        {
           "tier": "uu",
           "rank": 246,
           "usage": "0.02"
-        },
-        {
-          "tier": "ubers",
-          "rank": 180,
-          "usage": "0.10"
         },
         {
           "tier": "ou",
@@ -90739,9 +90744,19 @@ window.localDB = {
           "usage": "0.17"
         },
         {
+          "tier": "ubers",
+          "rank": 180,
+          "usage": "0.10"
+        },
+        {
           "tier": "doublesou",
           "rank": 240,
           "usage": "0.05"
+        },
+        {
+          "tier": "pu",
+          "rank": 12,
+          "usage": "14.07"
         },
         {
           "tier": "nationaldex",
@@ -91174,11 +91189,6 @@ window.localDB = {
           "usage": "15.00"
         },
         {
-          "tier": "ubers",
-          "rank": 39,
-          "usage": "3.36"
-        },
-        {
           "tier": "ou",
           "rank": 36,
           "usage": "4.58"
@@ -91187,6 +91197,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 16,
           "usage": "9.14"
+        },
+        {
+          "tier": "ubers",
+          "rank": 39,
+          "usage": "3.36"
         },
         {
           "tier": "doublesou",
@@ -91431,29 +91446,19 @@ window.localDB = {
           "usage": "0.52"
         },
         {
-          "tier": "ru",
-          "rank": 206,
-          "usage": "0.03"
-        },
-        {
-          "tier": "pu",
-          "rank": 96,
-          "usage": "0.85"
-        },
-        {
-          "tier": "zu",
-          "rank": 39,
-          "usage": "4.18"
-        },
-        {
           "tier": "vgc2025",
           "rank": 17,
           "usage": "13.70"
         },
         {
-          "tier": "ubers",
-          "rank": 320,
-          "usage": "0.01"
+          "tier": "ru",
+          "rank": 206,
+          "usage": "0.03"
+        },
+        {
+          "tier": "zu",
+          "rank": 39,
+          "usage": "4.18"
         },
         {
           "tier": "ou",
@@ -91466,9 +91471,19 @@ window.localDB = {
           "usage": "0.07"
         },
         {
+          "tier": "ubers",
+          "rank": 320,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 9,
           "usage": "15.31"
+        },
+        {
+          "tier": "pu",
+          "rank": 96,
+          "usage": "0.85"
         },
         {
           "tier": "nationaldex",
@@ -91658,11 +91673,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "ubers",
-          "rank": 123,
-          "usage": "0.30"
-        },
-        {
           "tier": "ou",
           "rank": 213,
           "usage": "0.04"
@@ -91671,6 +91681,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 168,
           "usage": "0.38"
+        },
+        {
+          "tier": "ubers",
+          "rank": 123,
+          "usage": "0.30"
         },
         {
           "tier": "doublesou",
@@ -91764,14 +91779,14 @@ window.localDB = {
           "usage": "1.55"
         },
         {
-          "tier": "ubers",
-          "rank": 19,
-          "usage": "8.10"
-        },
-        {
           "tier": "ou",
           "rank": 5,
           "usage": "24.00"
+        },
+        {
+          "tier": "ubers",
+          "rank": 19,
+          "usage": "8.10"
         },
         {
           "tier": "doublesou",
@@ -91956,11 +91971,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "ubers",
-          "rank": 46,
-          "usage": "2.64"
-        },
-        {
           "tier": "ou",
           "rank": 1,
           "usage": "30.49"
@@ -91969,6 +91979,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 6,
           "usage": "11.75"
+        },
+        {
+          "tier": "ubers",
+          "rank": 46,
+          "usage": "2.64"
         },
         {
           "tier": "doublesou",
@@ -92505,24 +92520,19 @@ window.localDB = {
           "usage": "4.64"
         },
         {
-          "tier": "ru",
-          "rank": 132,
-          "usage": "0.23"
-        },
-        {
           "tier": "vgc2025",
           "rank": 53,
           "usage": "1.39"
         },
         {
+          "tier": "ru",
+          "rank": 132,
+          "usage": "0.23"
+        },
+        {
           "tier": "uu",
           "rank": 90,
           "usage": "0.82"
-        },
-        {
-          "tier": "ubers",
-          "rank": 227,
-          "usage": "0.04"
         },
         {
           "tier": "ou",
@@ -92533,6 +92543,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 216,
           "usage": "0.13"
+        },
+        {
+          "tier": "ubers",
+          "rank": 227,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -92799,14 +92814,14 @@ window.localDB = {
           "usage": "5.02"
         },
         {
+          "tier": "vgc2025",
+          "rank": 33,
+          "usage": "4.57"
+        },
+        {
           "tier": "ru",
           "rank": 99,
           "usage": "0.66"
-        },
-        {
-          "tier": "pu",
-          "rank": 51,
-          "usage": "3.43"
         },
         {
           "tier": "zu",
@@ -92814,19 +92829,9 @@ window.localDB = {
           "usage": "7.51"
         },
         {
-          "tier": "vgc2025",
-          "rank": 33,
-          "usage": "4.57"
-        },
-        {
           "tier": "uu",
           "rank": 144,
           "usage": "0.18"
-        },
-        {
-          "tier": "ubers",
-          "rank": 325,
-          "usage": "0.01"
         },
         {
           "tier": "ou",
@@ -92834,9 +92839,19 @@ window.localDB = {
           "usage": "0.03"
         },
         {
+          "tier": "ubers",
+          "rank": 325,
+          "usage": "0.01"
+        },
+        {
           "tier": "doublesou",
           "rank": 109,
           "usage": "0.68"
+        },
+        {
+          "tier": "pu",
+          "rank": 51,
+          "usage": "3.43"
         },
         {
           "tier": "nationaldex",
@@ -92993,14 +93008,14 @@ window.localDB = {
           "usage": "13.52"
         },
         {
-          "tier": "ubers",
-          "rank": 18,
-          "usage": "8.23"
-        },
-        {
           "tier": "monotype",
           "rank": 4,
           "usage": "12.45"
+        },
+        {
+          "tier": "ubers",
+          "rank": 18,
+          "usage": "8.23"
         }
       ],
       "types": [
@@ -93302,11 +93317,6 @@ window.localDB = {
           "usage": "10.82"
         },
         {
-          "tier": "ubers",
-          "rank": 245,
-          "usage": "0.03"
-        },
-        {
           "tier": "ou",
           "rank": 74,
           "usage": "1.41"
@@ -93315,6 +93325,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 78,
           "usage": "2.43"
+        },
+        {
+          "tier": "ubers",
+          "rank": 245,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -93571,11 +93586,6 @@ window.localDB = {
           "usage": "5.26"
         },
         {
-          "tier": "ubers",
-          "rank": 217,
-          "usage": "0.04"
-        },
-        {
           "tier": "ou",
           "rank": 131,
           "usage": "0.21"
@@ -93584,6 +93594,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 105,
           "usage": "1.39"
+        },
+        {
+          "tier": "ubers",
+          "rank": 217,
+          "usage": "0.04"
         },
         {
           "tier": "doublesou",
@@ -93880,11 +93895,6 @@ window.localDB = {
           "usage": "1.64"
         },
         {
-          "tier": "ubers",
-          "rank": 51,
-          "usage": "2.09"
-        },
-        {
           "tier": "ou",
           "rank": 15,
           "usage": "12.25"
@@ -93893,6 +93903,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 27,
           "usage": "6.77"
+        },
+        {
+          "tier": "ubers",
+          "rank": 51,
+          "usage": "2.09"
         },
         {
           "tier": "doublesou",
@@ -94393,11 +94408,6 @@ window.localDB = {
           "usage": "8.39"
         },
         {
-          "tier": "ubers",
-          "rank": 204,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 66,
           "usage": "1.79"
@@ -94406,6 +94416,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 31,
           "usage": "6.45"
+        },
+        {
+          "tier": "ubers",
+          "rank": 204,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -94782,11 +94797,6 @@ window.localDB = {
           "usage": "4.66"
         },
         {
-          "tier": "ubers",
-          "rank": 257,
-          "usage": "0.02"
-        },
-        {
           "tier": "ou",
           "rank": 119,
           "usage": "0.29"
@@ -94795,6 +94805,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 182,
           "usage": "0.31"
+        },
+        {
+          "tier": "ubers",
+          "rank": 257,
+          "usage": "0.02"
         },
         {
           "tier": "doublesou",
@@ -95001,11 +95016,6 @@ window.localDB = {
           "usage": "0.15"
         },
         {
-          "tier": "ubers",
-          "rank": 190,
-          "usage": "0.08"
-        },
-        {
           "tier": "ou",
           "rank": 20,
           "usage": "10.78"
@@ -95014,6 +95024,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 72,
           "usage": "2.70"
+        },
+        {
+          "tier": "ubers",
+          "rank": 190,
+          "usage": "0.08"
         },
         {
           "tier": "doublesou",
@@ -95888,11 +95903,6 @@ window.localDB = {
           "usage": "0.34"
         },
         {
-          "tier": "ubers",
-          "rank": 48,
-          "usage": "2.31"
-        },
-        {
           "tier": "ou",
           "rank": 2,
           "usage": "28.71"
@@ -95901,6 +95911,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 9,
           "usage": "10.97"
+        },
+        {
+          "tier": "ubers",
+          "rank": 48,
+          "usage": "2.31"
         },
         {
           "tier": "doublesou",
@@ -96302,29 +96317,19 @@ window.localDB = {
           "usage": "7.37"
         },
         {
-          "tier": "ru",
-          "rank": 63,
-          "usage": "2.48"
-        },
-        {
-          "tier": "pu",
-          "rank": 18,
-          "usage": "12.06"
-        },
-        {
           "tier": "vgc2025",
           "rank": 99,
           "usage": "0.33"
         },
         {
+          "tier": "ru",
+          "rank": 63,
+          "usage": "2.48"
+        },
+        {
           "tier": "uu",
           "rank": 133,
           "usage": "0.25"
-        },
-        {
-          "tier": "ubers",
-          "rank": 107,
-          "usage": "0.42"
         },
         {
           "tier": "ou",
@@ -96337,9 +96342,19 @@ window.localDB = {
           "usage": "0.05"
         },
         {
+          "tier": "ubers",
+          "rank": 107,
+          "usage": "0.42"
+        },
+        {
           "tier": "doublesou",
           "rank": 162,
           "usage": "0.22"
+        },
+        {
+          "tier": "pu",
+          "rank": 18,
+          "usage": "12.06"
         },
         {
           "tier": "nationaldex",
@@ -96685,11 +96700,6 @@ window.localDB = {
           "usage": "1.95"
         },
         {
-          "tier": "ubers",
-          "rank": 37,
-          "usage": "3.57"
-        },
-        {
           "tier": "ou",
           "rank": 19,
           "usage": "10.98"
@@ -96698,6 +96708,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 20,
           "usage": "7.95"
+        },
+        {
+          "tier": "ubers",
+          "rank": 37,
+          "usage": "3.57"
         },
         {
           "tier": "doublesou",
@@ -97423,11 +97438,6 @@ window.localDB = {
           "usage": "1.27"
         },
         {
-          "tier": "ubers",
-          "rank": 93,
-          "usage": "0.62"
-        },
-        {
           "tier": "ou",
           "rank": 3,
           "usage": "25.00"
@@ -97436,6 +97446,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 29,
           "usage": "6.65"
+        },
+        {
+          "tier": "ubers",
+          "rank": 93,
+          "usage": "0.62"
         },
         {
           "tier": "doublesou",
@@ -97802,11 +97817,6 @@ window.localDB = {
           "usage": "1.98"
         },
         {
-          "tier": "ubers",
-          "rank": 87,
-          "usage": "0.72"
-        },
-        {
           "tier": "ou",
           "rank": 8,
           "usage": "17.38"
@@ -97815,6 +97825,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 5,
           "usage": "11.79"
+        },
+        {
+          "tier": "ubers",
+          "rank": 87,
+          "usage": "0.72"
         },
         {
           "tier": "doublesou",
@@ -98639,11 +98654,6 @@ window.localDB = {
           "usage": "1.25"
         },
         {
-          "tier": "ubers",
-          "rank": 85,
-          "usage": "0.76"
-        },
-        {
           "tier": "ou",
           "rank": 29,
           "usage": "6.14"
@@ -98652,6 +98662,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 68,
           "usage": "2.91"
+        },
+        {
+          "tier": "ubers",
+          "rank": 85,
+          "usage": "0.76"
         },
         {
           "tier": "doublesou",
@@ -99162,11 +99177,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 163,
-          "usage": "0.11"
-        },
-        {
           "tier": "zu",
           "rank": 75,
           "usage": "1.40"
@@ -99175,6 +99185,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 306,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 163,
+          "usage": "0.11"
         }
       ],
       "types": [
@@ -99311,11 +99326,6 @@ window.localDB = {
           "usage": "12.67"
         },
         {
-          "tier": "ubers",
-          "rank": 243,
-          "usage": "0.03"
-        },
-        {
           "tier": "ou",
           "rank": 58,
           "usage": "2.42"
@@ -99324,6 +99334,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 58,
           "usage": "3.45"
+        },
+        {
+          "tier": "ubers",
+          "rank": 243,
+          "usage": "0.03"
         },
         {
           "tier": "doublesou",
@@ -99549,11 +99564,6 @@ window.localDB = {
           "usage": "0.63"
         },
         {
-          "tier": "ubers",
-          "rank": 156,
-          "usage": "0.16"
-        },
-        {
           "tier": "ou",
           "rank": 88,
           "usage": "0.86"
@@ -99562,6 +99572,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 95,
           "usage": "1.76"
+        },
+        {
+          "tier": "ubers",
+          "rank": 156,
+          "usage": "0.16"
         },
         {
           "tier": "doublesou",
@@ -99910,11 +99925,6 @@ window.localDB = {
           "usage": "8.78"
         },
         {
-          "tier": "ubers",
-          "rank": 186,
-          "usage": "0.08"
-        },
-        {
           "tier": "ou",
           "rank": 111,
           "usage": "0.35"
@@ -99923,6 +99933,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 176,
           "usage": "0.34"
+        },
+        {
+          "tier": "ubers",
+          "rank": 186,
+          "usage": "0.08"
         },
         {
           "tier": "doublesou",
@@ -100118,14 +100133,14 @@ window.localDB = {
           "usage": "0.11"
         },
         {
-          "tier": "ubers",
-          "rank": 200,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 38,
           "usage": "4.24"
+        },
+        {
+          "tier": "ubers",
+          "rank": 200,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -100301,14 +100316,14 @@ window.localDB = {
           "usage": "0.40"
         },
         {
-          "tier": "ubers",
-          "rank": 53,
-          "usage": "2.02"
-        },
-        {
           "tier": "monotype",
           "rank": 1,
           "usage": "16.48"
+        },
+        {
+          "tier": "ubers",
+          "rank": 53,
+          "usage": "2.02"
         },
         {
           "tier": "nationaldex",
@@ -100628,11 +100643,6 @@ window.localDB = {
           "usage": "14.75"
         },
         {
-          "tier": "ubers",
-          "rank": 309,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 55,
           "usage": "2.65"
@@ -100641,6 +100651,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 117,
           "usage": "1.01"
+        },
+        {
+          "tier": "ubers",
+          "rank": 309,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -101164,11 +101179,6 @@ window.localDB = {
           "usage": "16.71"
         },
         {
-          "tier": "ubers",
-          "rank": 68,
-          "usage": "1.17"
-        },
-        {
           "tier": "ou",
           "rank": 9,
           "usage": "16.53"
@@ -101177,6 +101187,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 25,
           "usage": "7.02"
+        },
+        {
+          "tier": "ubers",
+          "rank": 68,
+          "usage": "1.17"
         },
         {
           "tier": "doublesou",
@@ -101593,11 +101608,6 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "ubers",
-          "rank": 299,
-          "usage": "0.01"
-        },
-        {
           "tier": "ou",
           "rank": 82,
           "usage": "1.04"
@@ -101606,6 +101616,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 82,
           "usage": "2.35"
+        },
+        {
+          "tier": "ubers",
+          "rank": 299,
+          "usage": "0.01"
         },
         {
           "tier": "doublesou",
@@ -101842,11 +101857,6 @@ window.localDB = {
           "usage": "0.70"
         },
         {
-          "tier": "ubers",
-          "rank": 202,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 37,
           "usage": "4.57"
@@ -101855,6 +101865,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 109,
           "usage": "1.29"
+        },
+        {
+          "tier": "ubers",
+          "rank": 202,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -102226,14 +102241,14 @@ window.localDB = {
           "usage": "5.26"
         },
         {
-          "tier": "ubers",
-          "rank": 20,
-          "usage": "7.91"
-        },
-        {
           "tier": "monotype",
           "rank": 67,
           "usage": "2.93"
+        },
+        {
+          "tier": "ubers",
+          "rank": 20,
+          "usage": "7.91"
         },
         {
           "tier": "nationaldex",
@@ -102434,11 +102449,6 @@ window.localDB = {
           "usage": "0.57"
         },
         {
-          "tier": "ubers",
-          "rank": 111,
-          "usage": "0.40"
-        },
-        {
           "tier": "ou",
           "rank": 25,
           "usage": "8.47"
@@ -102447,6 +102457,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 45,
           "usage": "4.64"
+        },
+        {
+          "tier": "ubers",
+          "rank": 111,
+          "usage": "0.40"
         },
         {
           "tier": "doublesou",
@@ -102751,14 +102766,14 @@ window.localDB = {
           "usage": "6.92"
         },
         {
-          "tier": "ru",
-          "rank": 175,
-          "usage": "0.06"
-        },
-        {
           "tier": "vgc2025",
           "rank": 131,
           "usage": "0.16"
+        },
+        {
+          "tier": "ru",
+          "rank": 175,
+          "usage": "0.06"
         },
         {
           "tier": "uu",
@@ -102844,19 +102859,9 @@ window.localDB = {
           "usage": "0.67"
         },
         {
-          "tier": "pu",
-          "rank": 25,
-          "usage": "8.12"
-        },
-        {
           "tier": "uu",
           "rank": 146,
           "usage": "0.17"
-        },
-        {
-          "tier": "ubers",
-          "rank": 293,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -102869,9 +102874,19 @@ window.localDB = {
           "usage": "0.66"
         },
         {
+          "tier": "ubers",
+          "rank": 293,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 278,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 25,
+          "usage": "8.12"
         },
         {
           "tier": "nationaldex",
@@ -103026,19 +103041,9 @@ window.localDB = {
           "usage": "0.78"
         },
         {
-          "tier": "pu",
-          "rank": 2,
-          "usage": "21.49"
-        },
-        {
           "tier": "uu",
           "rank": 174,
           "usage": "0.09"
-        },
-        {
-          "tier": "ubers",
-          "rank": 274,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -103051,9 +103056,19 @@ window.localDB = {
           "usage": "0.04"
         },
         {
+          "tier": "ubers",
+          "rank": 274,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 339,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 2,
+          "usage": "21.49"
         },
         {
           "tier": "nationaldex",
@@ -103186,19 +103201,9 @@ window.localDB = {
           "usage": "1.24"
         },
         {
-          "tier": "pu",
-          "rank": 13,
-          "usage": "13.83"
-        },
-        {
           "tier": "uu",
           "rank": 193,
           "usage": "0.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 100,
-          "usage": "0.47"
         },
         {
           "tier": "ou",
@@ -103211,9 +103216,19 @@ window.localDB = {
           "usage": "0.74"
         },
         {
+          "tier": "ubers",
+          "rank": 100,
+          "usage": "0.47"
+        },
+        {
           "tier": "doublesou",
           "rank": 272,
           "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 13,
+          "usage": "13.83"
         },
         {
           "tier": "nationaldex",
@@ -103292,29 +103307,19 @@ window.localDB = {
           "usage": "3.25"
         },
         {
-          "tier": "ru",
-          "rank": 67,
-          "usage": "2.15"
-        },
-        {
-          "tier": "pu",
-          "rank": 44,
-          "usage": "3.89"
-        },
-        {
           "tier": "vgc2025",
           "rank": 85,
           "usage": "0.50"
         },
         {
+          "tier": "ru",
+          "rank": 67,
+          "usage": "2.15"
+        },
+        {
           "tier": "uu",
           "rank": 44,
           "usage": "3.69"
-        },
-        {
-          "tier": "ubers",
-          "rank": 103,
-          "usage": "0.44"
         },
         {
           "tier": "ou",
@@ -103327,9 +103332,19 @@ window.localDB = {
           "usage": "2.13"
         },
         {
+          "tier": "ubers",
+          "rank": 103,
+          "usage": "0.44"
+        },
+        {
           "tier": "doublesou",
           "rank": 22,
           "usage": "9.08"
+        },
+        {
+          "tier": "pu",
+          "rank": 44,
+          "usage": "3.89"
         },
         {
           "tier": "nationaldex",
@@ -103608,11 +103623,6 @@ window.localDB = {
           "usage": "1.23"
         },
         {
-          "tier": "pu",
-          "rank": 11,
-          "usage": "14.83"
-        },
-        {
           "tier": "uu",
           "rank": 234,
           "usage": "0.02"
@@ -103631,6 +103641,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 304,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 11,
+          "usage": "14.83"
         }
       ],
       "types": [
@@ -103749,14 +103764,14 @@ window.localDB = {
           "usage": "1.47"
         },
         {
-          "tier": "pu",
-          "rank": 207,
-          "usage": "0.03"
-        },
-        {
           "tier": "zu",
           "rank": 120,
           "usage": "0.40"
+        },
+        {
+          "tier": "pu",
+          "rank": 207,
+          "usage": "0.03"
         }
       ],
       "types": [
@@ -103800,19 +103815,9 @@ window.localDB = {
           "usage": "0.60"
         },
         {
-          "tier": "pu",
-          "rank": 21,
-          "usage": "9.82"
-        },
-        {
           "tier": "uu",
           "rank": 177,
           "usage": "0.09"
-        },
-        {
-          "tier": "ubers",
-          "rank": 267,
-          "usage": "0.02"
         },
         {
           "tier": "monotype",
@@ -103820,9 +103825,19 @@ window.localDB = {
           "usage": "0.15"
         },
         {
+          "tier": "ubers",
+          "rank": 267,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 73,
           "usage": "1.61"
+        },
+        {
+          "tier": "pu",
+          "rank": 21,
+          "usage": "9.82"
         },
         {
           "tier": "nationaldex",
@@ -103953,24 +103968,19 @@ window.localDB = {
           "usage": "1.22"
         },
         {
+          "tier": "vgc2025",
+          "rank": 118,
+          "usage": "0.20"
+        },
+        {
           "tier": "ru",
           "rank": 220,
           "usage": "0.02"
         },
         {
-          "tier": "pu",
-          "rank": 74,
-          "usage": "1.86"
-        },
-        {
           "tier": "zu",
           "rank": 92,
           "usage": "0.85"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 118,
-          "usage": "0.20"
         },
         {
           "tier": "uu",
@@ -103991,6 +104001,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 342,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 74,
+          "usage": "1.86"
         },
         {
           "tier": "nationaldex",
@@ -104080,19 +104095,14 @@ window.localDB = {
           "usage": "0.97"
         },
         {
-          "tier": "ru",
-          "rank": 109,
-          "usage": "0.45"
-        },
-        {
-          "tier": "pu",
-          "rank": 38,
-          "usage": "4.86"
-        },
-        {
           "tier": "vgc2025",
           "rank": 271,
           "usage": "0.01"
+        },
+        {
+          "tier": "ru",
+          "rank": 109,
+          "usage": "0.45"
         },
         {
           "tier": "uu",
@@ -104113,6 +104123,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 205,
           "usage": "0.11"
+        },
+        {
+          "tier": "pu",
+          "rank": 38,
+          "usage": "4.86"
         },
         {
           "tier": "nationaldex",
@@ -104195,24 +104210,19 @@ window.localDB = {
           "usage": "0.78"
         },
         {
+          "tier": "vgc2025",
+          "rank": 177,
+          "usage": "0.06"
+        },
+        {
           "tier": "ru",
           "rank": 165,
           "usage": "0.08"
         },
         {
-          "tier": "pu",
-          "rank": 125,
-          "usage": "0.30"
-        },
-        {
           "tier": "zu",
           "rank": 65,
           "usage": "2.06"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 177,
-          "usage": "0.06"
         },
         {
           "tier": "monotype",
@@ -104223,6 +104233,11 @@ window.localDB = {
           "tier": "doublesou",
           "rank": 341,
           "usage": "0.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 125,
+          "usage": "0.30"
         },
         {
           "tier": "nationaldex",
@@ -104336,14 +104351,14 @@ window.localDB = {
           "usage": "0.20"
         },
         {
-          "tier": "pu",
-          "rank": 62,
-          "usage": "2.53"
-        },
-        {
           "tier": "zu",
           "rank": 27,
           "usage": "7.30"
+        },
+        {
+          "tier": "pu",
+          "rank": 62,
+          "usage": "2.53"
         }
       ],
       "types": [
@@ -104451,23 +104466,18 @@ window.localDB = {
           "usage": "0.67"
         },
         {
+          "tier": "vgc2025",
+          "rank": 244,
+          "usage": "0.02"
+        },
+        {
           "tier": "ru",
           "rank": 127,
           "usage": "0.24"
         },
         {
-          "tier": "pu",
-          "rank": 41,
-          "usage": "4.48"
-        },
-        {
           "tier": "zu",
           "rank": 219,
-          "usage": "0.02"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 244,
           "usage": "0.02"
         },
         {
@@ -104479,6 +104489,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 197,
           "usage": "0.25"
+        },
+        {
+          "tier": "pu",
+          "rank": 41,
+          "usage": "4.48"
         },
         {
           "tier": "nationaldex",
@@ -104583,14 +104598,14 @@ window.localDB = {
           "usage": "0.66"
         },
         {
-          "tier": "pu",
-          "rank": 26,
-          "usage": "7.87"
-        },
-        {
           "tier": "uu",
           "rank": 207,
           "usage": "0.04"
+        },
+        {
+          "tier": "monotype",
+          "rank": 234,
+          "usage": "0.09"
         },
         {
           "tier": "ubers",
@@ -104598,9 +104613,9 @@ window.localDB = {
           "usage": "0.13"
         },
         {
-          "tier": "monotype",
-          "rank": 234,
-          "usage": "0.09"
+          "tier": "pu",
+          "rank": 26,
+          "usage": "7.87"
         }
       ],
       "types": [
@@ -104678,29 +104693,19 @@ window.localDB = {
           "usage": "0.21"
         },
         {
-          "tier": "ru",
-          "rank": 141,
-          "usage": "0.18"
-        },
-        {
-          "tier": "pu",
-          "rank": 30,
-          "usage": "7.04"
-        },
-        {
           "tier": "vgc2025",
           "rank": 159,
           "usage": "0.09"
         },
         {
+          "tier": "ru",
+          "rank": 141,
+          "usage": "0.18"
+        },
+        {
           "tier": "uu",
           "rank": 175,
           "usage": "0.09"
-        },
-        {
-          "tier": "ubers",
-          "rank": 260,
-          "usage": "0.02"
         },
         {
           "tier": "ou",
@@ -104713,9 +104718,19 @@ window.localDB = {
           "usage": "0.10"
         },
         {
+          "tier": "ubers",
+          "rank": 260,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 82,
           "usage": "1.22"
+        },
+        {
+          "tier": "pu",
+          "rank": 30,
+          "usage": "7.04"
         },
         {
           "tier": "nationaldex",
@@ -104884,9 +104899,9 @@ window.localDB = {
           "usage": "0.16"
         },
         {
-          "tier": "pu",
-          "rank": 89,
-          "usage": "1.08"
+          "tier": "vgc2025",
+          "rank": 276,
+          "usage": "0.01"
         },
         {
           "tier": "zu",
@@ -104894,14 +104909,14 @@ window.localDB = {
           "usage": "0.96"
         },
         {
-          "tier": "vgc2025",
-          "rank": 276,
-          "usage": "0.01"
-        },
-        {
           "tier": "doublesou",
           "rank": 221,
           "usage": "0.07"
+        },
+        {
+          "tier": "pu",
+          "rank": 89,
+          "usage": "1.08"
         },
         {
           "tier": "nationaldex",
@@ -104998,14 +105013,14 @@ window.localDB = {
           "usage": "0.11"
         },
         {
-          "tier": "ru",
-          "rank": 130,
-          "usage": "0.23"
-        },
-        {
           "tier": "vgc2025",
           "rank": 173,
           "usage": "0.06"
+        },
+        {
+          "tier": "ru",
+          "rank": 130,
+          "usage": "0.23"
         },
         {
           "tier": "uu",
@@ -105074,11 +105089,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 108,
-          "usage": "0.55"
-        },
-        {
           "tier": "uu",
           "rank": 213,
           "usage": "0.04"
@@ -105092,6 +105102,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 155,
           "usage": "0.48"
+        },
+        {
+          "tier": "pu",
+          "rank": 108,
+          "usage": "0.55"
         }
       ],
       "types": [
@@ -105199,14 +105214,14 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "pu",
-          "rank": 104,
-          "usage": "0.62"
-        },
-        {
           "tier": "zu",
           "rank": 148,
           "usage": "0.17"
+        },
+        {
+          "tier": "pu",
+          "rank": 104,
+          "usage": "0.62"
         }
       ],
       "types": [
@@ -105261,14 +105276,14 @@ window.localDB = {
           "usage": "0.06"
         },
         {
-          "tier": "pu",
-          "rank": 99,
-          "usage": "0.77"
-        },
-        {
           "tier": "zu",
           "rank": 52,
           "usage": "3.23"
+        },
+        {
+          "tier": "pu",
+          "rank": 99,
+          "usage": "0.77"
         },
         {
           "tier": "nationaldex",
@@ -105351,9 +105366,9 @@ window.localDB = {
           "usage": "0.05"
         },
         {
-          "tier": "pu",
-          "rank": 15,
-          "usage": "13.70"
+          "tier": "monotype",
+          "rank": 207,
+          "usage": "0.17"
         },
         {
           "tier": "ubers",
@@ -105361,14 +105376,14 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "monotype",
-          "rank": 207,
-          "usage": "0.17"
-        },
-        {
           "tier": "doublesou",
           "rank": 308,
           "usage": "0.02"
+        },
+        {
+          "tier": "pu",
+          "rank": 15,
+          "usage": "13.70"
         }
       ],
       "types": [
@@ -105446,9 +105461,9 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "pu",
-          "rank": 59,
-          "usage": "2.73"
+          "tier": "vgc2025",
+          "rank": 246,
+          "usage": "0.02"
         },
         {
           "tier": "zu",
@@ -105456,19 +105471,9 @@ window.localDB = {
           "usage": "0.14"
         },
         {
-          "tier": "vgc2025",
-          "rank": 246,
-          "usage": "0.02"
-        },
-        {
           "tier": "uu",
           "rank": 186,
           "usage": "0.07"
-        },
-        {
-          "tier": "ubers",
-          "rank": 255,
-          "usage": "0.02"
         },
         {
           "tier": "monotype",
@@ -105476,9 +105481,19 @@ window.localDB = {
           "usage": "0.12"
         },
         {
+          "tier": "ubers",
+          "rank": 255,
+          "usage": "0.02"
+        },
+        {
           "tier": "doublesou",
           "rank": 204,
           "usage": "0.11"
+        },
+        {
+          "tier": "pu",
+          "rank": 59,
+          "usage": "2.73"
         }
       ],
       "types": [
@@ -105621,11 +105636,6 @@ window.localDB = {
           "usage": "0.01"
         },
         {
-          "tier": "pu",
-          "rank": 154,
-          "usage": "0.16"
-        },
-        {
           "tier": "zu",
           "rank": 137,
           "usage": "0.26"
@@ -105639,6 +105649,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 177,
           "usage": "0.33"
+        },
+        {
+          "tier": "pu",
+          "rank": 154,
+          "usage": "0.16"
         }
       ],
       "types": [
@@ -105693,2333 +105708,6 @@ window.localDB = {
       },
       "isLegendary": false,
       "isMythical": false
-    },
-    "weezinggalar": {
-      "name": "Weezing-Galar",
-      "cleanName": "weezinggalar",
-      "dex": 110,
-      "id": 10167,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10167.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 5,
-          "usage": "17.32"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 59,
-          "usage": "1.10"
-        },
-        {
-          "tier": "uu",
-          "rank": 48,
-          "usage": "3.03"
-        },
-        {
-          "tier": "ubers",
-          "rank": 60,
-          "usage": "1.50"
-        },
-        {
-          "tier": "ou",
-          "rank": 35,
-          "usage": "4.61"
-        },
-        {
-          "tier": "monotype",
-          "rank": 38,
-          "usage": "5.72"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 88,
-          "usage": "1.06"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 117,
-          "usage": "0.75"
-        }
-      ],
-      "types": [
-        "poison",
-        "fairy"
-      ],
-      "strategies": [
-        {
-          "name": "Defensive",
-          "tier": "ru",
-          "ability": "Levitate",
-          "item": "Rocky Helmet / Leftovers",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Strange Steam",
-            "Will-O-Wisp",
-            "Pain Split",
-            "Defog / Toxic / Sludge Bomb / Toxic Spikes"
-          ]
-        },
-        {
-          "name": "Utility",
-          "tier": "ou",
-          "ability": "Neutralizing Gas",
-          "item": "Heavy-Duty Boots / Leftovers",
-          "nature": "Bold",
-          "teraType": "Grass / Ghost / Flying",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Defog",
-            "Will-O-Wisp",
-            "Pain Split / Protect",
-            "Sludge Bomb / Strange Steam / Toxic Spikes / Toxic"
-          ]
-        },
-        {
-          "name": "Physically Defensive (Poison)",
-          "tier": "monotype",
-          "ability": "Levitate",
-          "item": "Black Sludge",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "244 HP / 252 DEF / 12 SPE",
-          "moves": [
-            "Strange Steam",
-            "Defog",
-            "Pain Split",
-            "Will-O-Wisp"
-          ]
-        },
-        {
-          "name": "Bulky Support",
-          "tier": "vgc2025",
-          "ability": "Neutralizing Gas",
-          "item": "Covert Cloak / Rocky Helmet / Safety Goggles",
-          "nature": "Calm",
-          "teraType": "Water / Dark",
-          "evs": "252 HP / 52 DEF / 4 SPA / 156 SPD / 44 SPE",
-          "moves": [
-            "Protect",
-            "Taunt / Toxic Spikes",
-            "Will-O-Wisp / Poison Gas",
-            "Strange Steam / Dazzling Gleam / Play Rough"
-          ]
-        },
-        {
-          "name": "Physically Defensive",
-          "tier": "stabmons",
-          "ability": "Neutralizing Gas",
-          "item": "Black Sludge / Heavy-Duty Boots",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "248 HP / 196 DEF / 64 SPD",
-          "moves": [
-            "Moonblast",
-            "Will-O-Wisp",
-            "Moonlight",
-            "Defog"
-          ]
-        },
-        {
-          "name": "Physical Wall (HP)",
-          "tier": "godlygift",
-          "ability": "Neutralizing Gas",
-          "item": "Rocky Helmet",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Strange Steam",
-            "Sludge Bomb",
-            "Will-O-Wisp",
-            "Pain Split"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "levitate",
-          "isHidden": false
-        },
-        {
-          "name": "neutralizing-gas",
-          "isHidden": false
-        },
-        {
-          "name": "misty-surge",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 65,
-        "attack": 90,
-        "defense": 120,
-        "special-attack": 85,
-        "special-defense": 70,
-        "speed": 60
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "basculegionf": {
-      "name": "Basculegion-F",
-      "cleanName": "basculegionf",
-      "dex": 902,
-      "id": 902,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/902.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 18,
-          "usage": "10.09"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 254,
-          "usage": "0.02"
-        },
-        {
-          "tier": "uu",
-          "rank": 30,
-          "usage": "7.29"
-        },
-        {
-          "tier": "ou",
-          "rank": 155,
-          "usage": "0.14"
-        },
-        {
-          "tier": "monotype",
-          "rank": 149,
-          "usage": "0.57"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 64,
-          "usage": "2.07"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 316,
-          "usage": "0.05"
-        }
-      ],
-      "types": [
-        "water",
-        "ghost"
-      ],
-      "strategies": [
-        {
-          "name": "Choice Item",
-          "tier": "uu",
-          "ability": "Adaptability",
-          "item": "Choice Specs / Choice Scarf",
-          "nature": "Timid",
-          "teraType": "Ghost / Water",
-          "evs": "4 DEF / 252 SPA / 252 SPE",
-          "moves": [
-            "Shadow Ball",
-            "Surf / Hydro Pump",
-            "Ice Beam",
-            "Flip Turn"
-          ]
-        },
-        {
-          "name": "Choice Scarf",
-          "tier": "ru",
-          "ability": "Adaptability",
-          "item": "Choice Scarf",
-          "nature": "Timid",
-          "teraType": "Ghost / Water",
-          "evs": "4 DEF / 252 SPA / 252 SPE",
-          "moves": [
-            "Shadow Ball",
-            "Surf",
-            "Ice Beam",
-            "Flip Turn"
-          ]
-        },
-        {
-          "name": "Agility",
-          "tier": "ru",
-          "ability": "Adaptability",
-          "item": "Weakness Policy / Life Orb",
-          "nature": "Modest",
-          "teraType": "Ghost / Water",
-          "evs": "52 DEF / 236 SPA / 24 SPD / 196 SPE",
-          "moves": [
-            "Agility",
-            "Shadow Ball",
-            "Surf",
-            "Ice Beam"
-          ]
-        },
-        {
-          "name": "Choice Specs",
-          "tier": "ru",
-          "ability": "Adaptability / Swift Swim",
-          "item": "Choice Specs",
-          "nature": "Modest",
-          "teraType": "Ghost / Water",
-          "evs": "4 DEF / 252 SPA / 252 SPE",
-          "moves": [
-            "Surf / Hydro Pump",
-            "Shadow Ball",
-            "Ice Beam",
-            "Flip Turn"
-          ]
-        },
-        {
-          "name": "Swift Swim Wallbreaker (Water)",
-          "tier": "monotype",
-          "ability": "Adaptability",
-          "item": "Choice Specs",
-          "nature": "Modest",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Shadow Ball",
-            "Surf",
-            "Hydro Pump",
-            "Ice Beam"
-          ]
-        },
-        {
-          "name": "Rain Sweeper (SpA, Spe)",
-          "tier": "godlygift",
-          "ability": "Adaptability",
-          "item": "Choice Specs",
-          "nature": "Modest",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Hydro Pump",
-            "Shadow Ball",
-            "Ice Beam",
-            "Surf"
-          ]
-        },
-        {
-          "name": "Rain Attacker",
-          "tier": "doublesou",
-          "ability": "Adaptability",
-          "item": "Life Orb / Choice Band",
-          "nature": "Adamant",
-          "teraType": "Dark / Water / Ghost",
-          "evs": "252 ATK / 4 SPD / 252 SPE",
-          "moves": [
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect / Flip Turn"
-          ]
-        },
-        {
-          "name": "Substitute Attacker",
-          "tier": "nationaldexru",
-          "ability": "Adaptability",
-          "item": "Leftovers / Waterium Z / Ghostium Z",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Substitute",
-            "Surf",
-            "Shadow Ball",
-            "Ice Beam"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "swift-swim",
-          "isHidden": false
-        },
-        {
-          "name": "adaptability",
-          "isHidden": false
-        },
-        {
-          "name": "mold-breaker",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 120,
-        "attack": 112,
-        "defense": 65,
-        "special-attack": 80,
-        "special-defense": 75,
-        "speed": 78
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "mukalola": {
-      "name": "Muk-Alola",
-      "cleanName": "mukalola",
-      "dex": 89,
-      "id": 10113,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10113.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 24,
-          "usage": "8.59"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 68,
-          "usage": "0.75"
-        },
-        {
-          "tier": "uu",
-          "rank": 87,
-          "usage": "0.93"
-        },
-        {
-          "tier": "ubers",
-          "rank": 203,
-          "usage": "0.06"
-        },
-        {
-          "tier": "ou",
-          "rank": 150,
-          "usage": "0.15"
-        },
-        {
-          "tier": "monotype",
-          "rank": 23,
-          "usage": "7.49"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 156,
-          "usage": "0.26"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 168,
-          "usage": "0.38"
-        }
-      ],
-      "types": [
-        "poison",
-        "dark"
-      ],
-      "strategies": [
-        {
-          "name": "RestTalk",
-          "tier": "ru",
-          "ability": "Poison Touch",
-          "item": "Leftovers",
-          "nature": "Careful",
-          "teraType": "Water / Fairy",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Poison Jab / Drain Punch / Haze",
-            "Rest",
-            "Sleep Talk"
-          ]
-        },
-        {
-          "name": "AV",
-          "tier": "1v1",
-          "ability": "Poison Touch",
-          "item": "Assault Vest",
-          "nature": "Adamant",
-          "teraType": "Normal",
-          "evs": "252 ATK / 236 DEF / 20 SPE",
-          "moves": [
-            "Gunk Shot",
-            "Knock Off",
-            "Drain Punch",
-            "Shadow Sneak"
-          ]
-        },
-        {
-          "name": "Specially Defensive (Poison)",
-          "tier": "monotype",
-          "ability": "Poison Touch",
-          "item": "Black Sludge",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 ATK / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Drain Punch",
-            "Poison Jab / Curse / Rest",
-            "Protect / Sleep Talk"
-          ]
-        },
-        {
-          "name": "Specially Defensive (Dark)",
-          "tier": "monotype",
-          "ability": "Poison Touch",
-          "item": "Black Sludge",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 ATK / 252 SPD",
-          "moves": [
-            "Poison Jab",
-            "Knock Off",
-            "Drain Punch",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Ghostbuster (Stall)",
-          "tier": "battlestadiumsingles",
-          "ability": "Poison Touch",
-          "item": "Black Sludge",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Poison Jab",
-            "Protect",
-            "Shadow Sneak / Toxic"
-          ]
-        },
-        {
-          "name": "Curse (Def)",
-          "tier": "godlygift",
-          "ability": "Gluttony",
-          "item": "Iapapa Berry",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Poison Jab",
-            "Curse",
-            "Recycle"
-          ]
-        },
-        {
-          "name": "RegenVest (Mienshao)",
-          "tier": "inheritance",
-          "ability": "Regenerator",
-          "item": "Assault Vest",
-          "nature": "Sassy",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 ATK / 252 SPD OR 128 HP / 128 ATK / 252 SPD",
-          "moves": [
-            "U-turn",
-            "Knock Off",
-            "Poison Jab",
-            "Triple Axel / Ice Spinner / Low Kick"
-          ]
-        },
-        {
-          "name": "Assault Vest (Poison)",
-          "tier": "nationaldexmonotype",
-          "ability": "Poison Touch",
-          "item": "Assault Vest",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "248 HP / 12 DEF / 248 SPD",
-          "moves": [
-            "Knock Off",
-            "Poison Jab",
-            "Pursuit",
-            "Drain Punch / Shadow Sneak / Rock Slide"
-          ]
-        },
-        {
-          "name": "Specially Defensive",
-          "tier": "anythinggoes",
-          "ability": "Poison Touch",
-          "item": "Heavy-Duty Boots",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 ATK / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Poison Jab / Clear Smog",
-            "Rest",
-            "Pain Split / Sleep Talk"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "poison-touch",
-          "isHidden": false
-        },
-        {
-          "name": "gluttony",
-          "isHidden": false
-        },
-        {
-          "name": "power-of-alchemy",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 105,
-        "attack": 105,
-        "defense": 75,
-        "special-attack": 65,
-        "special-defense": 100,
-        "speed": 50
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "goodrahisui": {
-      "name": "Goodra-Hisui",
-      "cleanName": "goodrahisui",
-      "dex": 706,
-      "id": 10242,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10242.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 28,
-          "usage": "7.96"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 203,
-          "usage": "0.04"
-        },
-        {
-          "tier": "uu",
-          "rank": 63,
-          "usage": "1.77"
-        },
-        {
-          "tier": "ubers",
-          "rank": 168,
-          "usage": "0.13"
-        },
-        {
-          "tier": "ou",
-          "rank": 95,
-          "usage": "0.60"
-        },
-        {
-          "tier": "monotype",
-          "rank": 3,
-          "usage": "13.57"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 53,
-          "usage": "2.28"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 159,
-          "usage": "0.44"
-        }
-      ],
-      "types": [
-        "steel",
-        "dragon"
-      ],
-      "strategies": [
-        {
-          "name": "AcidPress",
-          "tier": "vgc2023",
-          "ability": "Shell Armor",
-          "item": "Leftovers",
-          "nature": "Careful",
-          "teraType": "Flying / Fairy",
-          "evs": "252 HP / 4 ATK / 244 DEF / 4 SPD / 4 SPE",
-          "moves": [
-            "Heavy Slam",
-            "Body Press",
-            "Acid Armor / Shelter",
-            "Life Dew"
-          ]
-        },
-        {
-          "name": "Offensive Tank",
-          "tier": "uu",
-          "ability": "Gooey",
-          "item": "Leftovers",
-          "nature": "Modest",
-          "teraType": "Normal",
-          "evs": "72 HP / 252 SPA / 184 SPE",
-          "moves": [
-            "Draco Meteor",
-            "Flash Cannon",
-            "Thunderbolt",
-            "Surf"
-          ]
-        },
-        {
-          "name": "Bulky Attacker",
-          "tier": "ru",
-          "ability": "Sap Sipper / Gooey",
-          "item": "Leftovers / Assault Vest",
-          "nature": "Quiet",
-          "teraType": "Fairy / Ghost / Water",
-          "evs": "252 HP / 4 DEF / 252 SPA",
-          "moves": [
-            "Draco Meteor",
-            "Heavy Slam / Acid Spray",
-            "Knock Off / Earthquake / Flamethrower",
-            "Protect / Dragon Tail"
-          ]
-        },
-        {
-          "name": "Choice Specs",
-          "tier": "ru",
-          "ability": "Gooey",
-          "item": "Choice Specs",
-          "nature": "Modest",
-          "teraType": "Ghost / Dragon",
-          "evs": "40 HP / 252 SPA / 216 SPE",
-          "moves": [
-            "Flash Cannon",
-            "Draco Meteor",
-            "Thunderbolt",
-            "Flamethrower"
-          ]
-        },
-        {
-          "name": "Assault Vest",
-          "tier": "ou",
-          "ability": "Sap Sipper / Gooey",
-          "item": "Assault Vest",
-          "nature": "Modest",
-          "teraType": "Normal",
-          "evs": "248 HP / 252 SPA / 8 SPD",
-          "moves": [
-            "Flash Cannon",
-            "Dragon Tail / Draco Meteor",
-            "Flamethrower / Knock Off",
-            "Ice Beam / Knock Off"
-          ]
-        },
-        {
-          "name": "Chople Berry",
-          "tier": "1v1",
-          "ability": "Sap Sipper",
-          "item": "Chople Berry",
-          "nature": "Sassy",
-          "teraType": "Normal",
-          "evs": "252 HP / 32 ATK / 48 DEF / 88 SPA / 88 SPD",
-          "moves": [
-            "Draco Meteor",
-            "Heavy Slam",
-            "Acid Spray",
-            "Counter"
-          ]
-        },
-        {
-          "name": "Choice Band",
-          "tier": "1v1",
-          "ability": "Sap Sipper",
-          "item": "Choice Band",
-          "nature": "Adamant",
-          "teraType": "Normal",
-          "evs": "248 HP / 236 ATK / 24 DEF",
-          "moves": [
-            "Outrage",
-            "Heavy Slam",
-            "Skitter Smack",
-            "Earthquake"
-          ]
-        },
-        {
-          "name": "Specially Defensive (Steel)",
-          "tier": "monotype",
-          "ability": "Shell Armor",
-          "item": "Leftovers",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "248 HP / 8 DEF / 252 SPD",
-          "moves": [
-            "Heavy Slam",
-            "Knock Off",
-            "Dragon Tail",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Specially Defensive (Dragon)",
-          "tier": "monotype",
-          "ability": "Gooey",
-          "item": "Leftovers",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "248 HP / 8 DEF / 252 SPD",
-          "moves": [
-            "Heavy Slam",
-            "Knock Off",
-            "Dragon Tail",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Armor Press",
-          "tier": "battlestadiumsingles",
-          "ability": "Shell Armor",
-          "item": "Leftovers",
-          "nature": "Careful / Impish",
-          "teraType": "Flying / Fairy",
-          "evs": "252 HP / 252 SPD / 4 SPE",
-          "moves": [
-            "Acid Armor",
-            "Body Press",
-            "Heavy Slam",
-            "Protect / Draco Meteor / Ice Beam"
-          ]
-        },
-        {
-          "name": "Assault Vest (HP, Atk)",
-          "tier": "godlygift",
-          "ability": "Gooey",
-          "item": "Assault Vest",
-          "nature": "Quiet",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 ATK / 252 SPA",
-          "moves": [
-            "Draco Meteor",
-            "Heavy Slam",
-            "Knock Off",
-            "Dragon Tail"
-          ]
-        },
-        {
-          "name": "RegenVest",
-          "tier": "almostanyability",
-          "ability": "Regenerator",
-          "item": "Assault Vest",
-          "nature": "Sassy",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Heavy Slam",
-            "Dragon Tail",
-            "Knock Off",
-            "Thunderbolt / Ice Beam / Flamethrower"
-          ]
-        },
-        {
-          "name": "RegenVest (Cyclizar)",
-          "tier": "inheritance",
-          "ability": "Regenerator",
-          "item": "Assault Vest",
-          "nature": "Sassy",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 SPA / 252 SPD",
-          "moves": [
-            "U-turn",
-            "Knock Off",
-            "Rapid Spin / Overheat / Dragon Tail / Iron Head",
-            "Draco Meteor / Overheat / Iron Head / Dragon Tail"
-          ]
-        },
-        {
-          "name": "AcidPress (Dragon)",
-          "tier": "nationaldexmonotype",
-          "ability": "Shell Armor / Sap Sipper",
-          "item": "Leftovers / Chesto Berry",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Heavy Slam",
-            "Body Press",
-            "Acid Armor",
-            "Protect / Rest"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "sap-sipper",
-          "isHidden": false
-        },
-        {
-          "name": "shell-armor",
-          "isHidden": false
-        },
-        {
-          "name": "gooey",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 80,
-        "attack": 100,
-        "defense": 100,
-        "special-attack": 110,
-        "special-defense": 150,
-        "speed": 60
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "deoxysdefense": {
-      "name": "Deoxys-Defense",
-      "cleanName": "deoxysdefense",
-      "dex": 386,
-      "id": 386,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/386.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 59,
-          "usage": "3.01"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 270,
-          "usage": "0.01"
-        },
-        {
-          "tier": "uu",
-          "rank": 114,
-          "usage": "0.45"
-        },
-        {
-          "tier": "ubers",
-          "rank": 188,
-          "usage": "0.08"
-        },
-        {
-          "tier": "ou",
-          "rank": 182,
-          "usage": "0.07"
-        },
-        {
-          "tier": "monotype",
-          "rank": 203,
-          "usage": "0.17"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 246,
-          "usage": "0.05"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 299,
-          "usage": "0.06"
-        }
-      ],
-      "types": [
-        "psychic"
-      ],
-      "strategies": [
-        {
-          "name": "Utility",
-          "tier": "ru",
-          "ability": "Pressure",
-          "item": "Heavy-Duty Boots / Colbur Berry",
-          "nature": "Impish / Bold",
-          "teraType": "Ghost / Fairy / Water",
-          "evs": "252 HP / 240 DEF / 16 SPE OR 252 HP / 160 SPD / 96 SPE",
-          "moves": [
-            "Teleport",
-            "Recover",
-            "Knock Off / Thunder Wave / Psychic Noise",
-            "Spikes / Taunt / Thunder Wave"
-          ]
-        },
-        {
-          "name": "Stallbreaker (Psychic)",
-          "tier": "monotype",
-          "ability": "Pressure",
-          "item": "Heavy-Duty Boots",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "248 HP / 84 DEF / 176 SPE",
-          "moves": [
-            "Cosmic Power",
-            "Taunt",
-            "Night Shade",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Physically Defensive",
-          "tier": "monotype",
-          "ability": "Pressure",
-          "item": "Heavy-Duty Boots / Leftovers",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "248 HP / 252 DEF / 8 SPD",
-          "moves": [
-            "Night Shade / Knock Off",
-            "Teleport / Taunt",
-            "Recover",
-            "Spikes / Thunder Wave"
-          ]
-        },
-        {
-          "name": "Physical Wall (HP)",
-          "tier": "godlygift",
-          "ability": "Pressure",
-          "item": "Heavy-Duty Boots",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "248 HP / 252 DEF / 8 SPD",
-          "moves": [
-            "Spikes",
-            "Night Shade",
-            "Recover",
-            "Teleport"
-          ]
-        },
-        {
-          "name": "Defensive",
-          "tier": "almostanyability",
-          "ability": "Unaware / Fluffy / Intimidate",
-          "item": "Leftovers / Heavy-Duty Boots",
-          "nature": "Relaxed",
-          "teraType": "Normal",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Night Shade",
-            "Recover",
-            "Spikes / Stealth Rock / Knock Off",
-            "Teleport / Thunder Wave / Knock Off"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "pressure",
-          "isHidden": false
-        }
-      ],
-      "stats": {
-        "hp": 50,
-        "attack": 150,
-        "defense": 50,
-        "special-attack": 150,
-        "special-defense": 50,
-        "speed": 150
-      },
-      "isLegendary": false,
-      "isMythical": true
-    },
-    "lycanrocdusk": {
-      "name": "Lycanroc-Dusk",
-      "cleanName": "lycanrocdusk",
-      "dex": 745,
-      "id": 745,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 64,
-          "usage": "2.46"
-        },
-        {
-          "tier": "uu",
-          "rank": 140,
-          "usage": "0.20"
-        },
-        {
-          "tier": "ou",
-          "rank": 263,
-          "usage": "0.01"
-        },
-        {
-          "tier": "monotype",
-          "rank": 185,
-          "usage": "0.29"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 219,
-          "usage": "0.16"
-        }
-      ],
-      "types": [
-        "rock"
-      ],
-      "strategies": [
-        {
-          "name": "All-Out Attacker",
-          "tier": "ru",
-          "ability": "Tough Claws",
-          "item": "Choice Band / Life Orb",
-          "nature": "Jolly",
-          "teraType": "Fighting / Dark",
-          "evs": "252 ATK / 4 SPD / 252 SPE",
-          "moves": [
-            "Accelerock",
-            "Stone Edge",
-            "Close Combat",
-            "Crunch"
-          ]
-        },
-        {
-          "name": "Swords Dance",
-          "tier": "ru",
-          "ability": "Tough Claws",
-          "item": "Life Orb",
-          "nature": "Jolly",
-          "teraType": "Fighting / Dark",
-          "evs": "252 ATK / 4 SPD / 252 SPE",
-          "moves": [
-            "Swords Dance",
-            "Close Combat",
-            "Stone Edge",
-            "Accelerock / Sucker Punch"
-          ]
-        },
-        {
-          "name": "Choice Band (Rock)",
-          "tier": "monotype",
-          "ability": "Tough Claws",
-          "item": "Choice Band",
-          "nature": "Jolly",
-          "teraType": "Normal",
-          "evs": "252 ATK / 4 SPD / 252 SPE",
-          "moves": [
-            "Stone Edge",
-            "Accelerock",
-            "Close Combat",
-            "Psychic Fangs / Play Rough"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "keen-eye",
-          "isHidden": false
-        },
-        {
-          "name": "sand-rush",
-          "isHidden": false
-        },
-        {
-          "name": "steadfast",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 75,
-        "attack": 115,
-        "defense": 65,
-        "special-attack": 55,
-        "special-defense": 65,
-        "speed": 112
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "oricoriosensu": {
-      "name": "Oricorio-Sensu",
-      "cleanName": "oricoriosensu",
-      "dex": 741,
-      "id": 741,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/741.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 81,
-          "usage": "1.47"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 201,
-          "usage": "0.04"
-        },
-        {
-          "tier": "uu",
-          "rank": 205,
-          "usage": "0.04"
-        },
-        {
-          "tier": "monotype",
-          "rank": 267,
-          "usage": "0.05"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 277,
-          "usage": "0.03"
-        }
-      ],
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "strategies": [
-        {
-          "name": "Bulky Quiver Dance Sweeper",
-          "tier": "ru",
-          "ability": "Dancer",
-          "item": "Heavy-Duty Boots / Kee Berry",
-          "nature": "Timid",
-          "teraType": "Fairy / Steel",
-          "evs": "248 HP / 188 DEF / 72 SPE",
-          "moves": [
-            "Revelation Dance / Air Slash / Hurricane",
-            "Quiver Dance",
-            "Roost",
-            "Taunt"
-          ]
-        },
-        {
-          "name": "Offensive Quiver Dance",
-          "tier": "ru",
-          "ability": "Dancer",
-          "item": "Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Fighting / Fairy",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Revelation Dance / Air Slash",
-            "Quiver Dance",
-            "Taunt / Air Slash",
-            "Roost"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "dancer",
-          "isHidden": false
-        }
-      ],
-      "stats": {
-        "hp": 75,
-        "attack": 70,
-        "defense": 70,
-        "special-attack": 98,
-        "special-defense": 70,
-        "speed": 93
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "crabominable": {
-      "name": "Crabominable",
-      "cleanName": "crabominable",
-      "dex": 740,
-      "id": 740,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/740.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 177,
-          "usage": "0.06"
-        },
-        {
-          "tier": "pu",
-          "rank": 177,
-          "usage": "0.07"
-        },
-        {
-          "tier": "zu",
-          "rank": 106,
-          "usage": "0.57"
-        },
-        {
-          "tier": "uu",
-          "rank": 251,
-          "usage": "0.02"
-        },
-        {
-          "tier": "monotype",
-          "rank": 246,
-          "usage": "0.07"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 263,
-          "usage": "0.04"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 344,
-          "usage": "0.04"
-        }
-      ],
-      "types": [
-        "fighting",
-        "ice"
-      ],
-      "strategies": [
-        {
-          "name": "Choice Band",
-          "tier": "zu",
-          "ability": "Iron Fist",
-          "item": "Choice Band",
-          "nature": "Adamant",
-          "teraType": "Ice / Fighting",
-          "evs": "252 HP / 252 ATK / 4 SPD",
-          "moves": [
-            "Ice Hammer",
-            "Close Combat",
-            "Earthquake",
-            "Knock Off"
-          ]
-        },
-        {
-          "name": "Bulk Up",
-          "tier": "zu",
-          "ability": "Iron Fist",
-          "item": "Leftovers",
-          "nature": "Adamant",
-          "teraType": "Water / Fairy",
-          "evs": "252 HP / 252 ATK / 4 SPD",
-          "moves": [
-            "Bulk Up",
-            "Ice Hammer",
-            "Drain Punch",
-            "Earthquake"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "hyper-cutter",
-          "isHidden": false
-        },
-        {
-          "name": "iron-fist",
-          "isHidden": false
-        },
-        {
-          "name": "anger-point",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 97,
-        "attack": 132,
-        "defense": 77,
-        "special-attack": 62,
-        "special-defense": 67,
-        "speed": 43
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "indeedeef": {
-      "name": "Indeedee-F",
-      "cleanName": "indeedeef",
-      "dex": 876,
-      "id": 876,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/876.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 186,
-          "usage": "0.04"
-        },
-        {
-          "tier": "pu",
-          "rank": 32,
-          "usage": "6.19"
-        },
-        {
-          "tier": "zu",
-          "rank": 64,
-          "usage": "2.08"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 8,
-          "usage": "19.98"
-        },
-        {
-          "tier": "uu",
-          "rank": 190,
-          "usage": "0.06"
-        },
-        {
-          "tier": "ubers",
-          "rank": 207,
-          "usage": "0.05"
-        },
-        {
-          "tier": "ou",
-          "rank": 240,
-          "usage": "0.02"
-        },
-        {
-          "tier": "monotype",
-          "rank": 276,
-          "usage": "0.04"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 16,
-          "usage": "11.01"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 269,
-          "usage": "0.08"
-        }
-      ],
-      "types": [
-        "psychic",
-        "normal"
-      ],
-      "strategies": [
-        {
-          "name": "Terrain Setter",
-          "tier": "pu",
-          "ability": "Psychic Surge",
-          "item": "Terrain Extender",
-          "nature": "Timid",
-          "teraType": "Fairy / Ghost / Steel",
-          "evs": "252 HP / 4 SPA / 252 SPE",
-          "moves": [
-            "Healing Wish",
-            "Psychic / Psyshock",
-            "Reflect",
-            "Alluring Voice"
-          ]
-        },
-        {
-          "name": "Bulky Support",
-          "tier": "vgc2025",
-          "ability": "Psychic Surge",
-          "item": "Safety Goggles / Psychic Seed / Rocky Helmet / Sitrus Berry",
-          "nature": "Relaxed",
-          "teraType": "Fairy / Grass",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Follow Me",
-            "Trick Room",
-            "Helping Hand / Imprison",
-            "Psychic / Dazzling Gleam"
-          ]
-        },
-        {
-          "name": "Trick Room Support",
-          "tier": "vgc2025",
-          "ability": "Psychic Surge",
-          "item": "Safety Goggles / Rocky Helmet / Psychic Seed",
-          "nature": "Bold / Relaxed",
-          "teraType": "Water / Fairy",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Psychic / Alluring Voice",
-            "Follow Me",
-            "Helping Hand",
-            "Trick Room"
-          ]
-        },
-        {
-          "name": "TR Support",
-          "tier": "vgc2023",
-          "ability": "Psychic Surge",
-          "item": "Psychic Seed / Safety Goggles / Rocky Helmet",
-          "nature": "Calm",
-          "teraType": "Normal",
-          "evs": "252 HP / 220 DEF / 36 SPD",
-          "moves": [
-            "Psychic / Dazzling Gleam",
-            "Follow Me",
-            "Trick Room",
-            "Helping Hand / Protect"
-          ]
-        },
-        {
-          "name": "Follow Me Support",
-          "tier": "partnersincrime",
-          "ability": "Psychic Surge",
-          "item": "Safety Goggles",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "244 HP / 252 DEF / 12 SPD",
-          "moves": [
-            "Psychic",
-            "Follow Me",
-            "Trick Room",
-            "Helping Hand / Imprison"
-          ]
-        },
-        {
-          "name": "Choiced",
-          "tier": "zu",
-          "ability": "Psychic Surge",
-          "item": "Choice Scarf / Choice Specs",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Psychic",
-            "Alluring Voice",
-            "Hyper Voice",
-            "Healing Wish / Trick"
-          ]
-        },
-        {
-          "name": "Redirection Support",
-          "tier": "doublesou",
-          "ability": "Psychic Surge",
-          "item": "Sitrus Berry / Safety Goggles / Psychic Seed",
-          "nature": "Bold",
-          "teraType": "Normal",
-          "evs": "252 HP / 236 DEF / 20 SPD",
-          "moves": [
-            "Trick Room / Protect",
-            "Helping Hand / Protect",
-            "Psychic / Dazzling Gleam",
-            "Follow Me"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "inner-focus",
-          "isHidden": false
-        },
-        {
-          "name": "synchronize",
-          "isHidden": false
-        },
-        {
-          "name": "psychic-surge",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 60,
-        "attack": 65,
-        "defense": 55,
-        "special-attack": 105,
-        "special-defense": 95,
-        "speed": 95
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "lycanrocmidnight": {
-      "name": "Lycanroc-Midnight",
-      "cleanName": "lycanrocmidnight",
-      "dex": 745,
-      "id": 745,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ru",
-          "rank": 219,
-          "usage": "0.02"
-        },
-        {
-          "tier": "pu",
-          "rank": 161,
-          "usage": "0.12"
-        },
-        {
-          "tier": "zu",
-          "rank": 147,
-          "usage": "0.17"
-        }
-      ],
-      "types": [
-        "rock"
-      ],
-      "strategies": [],
-      "abilities": [
-        {
-          "name": "keen-eye",
-          "isHidden": false
-        },
-        {
-          "name": "sand-rush",
-          "isHidden": false
-        },
-        {
-          "name": "steadfast",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 75,
-        "attack": 115,
-        "defense": 65,
-        "special-attack": 55,
-        "special-defense": 65,
-        "speed": 112
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "vivillon": {
-      "name": "Vivillon",
-      "cleanName": "vivillon",
-      "dex": 666,
-      "id": 666,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/666.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "pu",
-          "rank": 203,
-          "usage": "0.03"
-        },
-        {
-          "tier": "zu",
-          "rank": 176,
-          "usage": "0.10"
-        },
-        {
-          "tier": "vgc2025",
-          "rank": 189,
-          "usage": "0.05"
-        },
-        {
-          "tier": "ubers",
-          "rank": 224,
-          "usage": "0.04"
-        },
-        {
-          "tier": "monotype",
-          "rank": 161,
-          "usage": "0.45"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 279,
-          "usage": "0.03"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 320,
-          "usage": "0.05"
-        }
-      ],
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "strategies": [
-        {
-          "name": "Status Utility (Bug)",
-          "tier": "monotype",
-          "ability": "Compound Eyes",
-          "item": "Focus Sash",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Hurricane",
-            "Sleep Powder",
-            "Stun Spore",
-            "Tailwind"
-          ]
-        },
-        {
-          "name": "Support",
-          "tier": "vgc2025",
-          "ability": "Compound Eyes",
-          "item": "Focus Sash",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "4 HP / 252 SPA / 252 SPE",
-          "moves": [
-            "Hurricane",
-            "Rage Powder",
-            "Sleep Powder",
-            "Protect"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "shield-dust",
-          "isHidden": false
-        },
-        {
-          "name": "compound-eyes",
-          "isHidden": false
-        },
-        {
-          "name": "friend-guard",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 80,
-        "attack": 52,
-        "defense": 50,
-        "special-attack": 90,
-        "special-defense": 50,
-        "speed": 89
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "taurospaldeacombat": {
-      "name": "Tauros-Paldea-Combat",
-      "cleanName": "taurospaldeacombat",
-      "dex": 128,
-      "id": 128,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "pu",
-          "rank": 218,
-          "usage": "0.02"
-        },
-        {
-          "tier": "zu",
-          "rank": 54,
-          "usage": "2.88"
-        }
-      ],
-      "types": [],
-      "strategies": []
-    },
-    "sandshrewalola": {
-      "name": "Sandshrew-Alola",
-      "cleanName": "sandshrewalola",
-      "dex": 27,
-      "id": 10101,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10101.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 9,
-          "usage": "21.26"
-        },
-        {
-          "tier": "ou",
-          "rank": 254,
-          "usage": "0.02"
-        }
-      ],
-      "types": [
-        "ice",
-        "steel"
-      ],
-      "strategies": [
-        {
-          "name": "Sweeper",
-          "tier": "lc",
-          "ability": "Slush Rush",
-          "item": "Eviolite",
-          "nature": "Jolly",
-          "teraType": "Normal",
-          "evs": "36 HP / 236 ATK / 36 DEF / 196 SPE",
-          "moves": [
-            "Triple Axel",
-            "Earthquake",
-            "Rapid Spin / Ice Shard",
-            "Swords Dance / Ice Shard"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "snow-cloak",
-          "isHidden": false
-        },
-        {
-          "name": "slush-rush",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 50,
-        "attack": 75,
-        "defense": 90,
-        "special-attack": 10,
-        "special-defense": 35,
-        "speed": 40
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "growlithehisui": {
-      "name": "Growlithe-Hisui",
-      "cleanName": "growlithehisui",
-      "dex": 58,
-      "id": 10229,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 13,
-          "usage": "15.25"
-        }
-      ],
-      "types": [
-        "fire",
-        "rock"
-      ],
-      "strategies": [
-        {
-          "name": "Choice Scarf",
-          "tier": "lc",
-          "ability": "Rock Head",
-          "item": "Choice Scarf",
-          "nature": "Adamant",
-          "teraType": "Normal",
-          "evs": "36 HP / 236 ATK / 236 SPE",
-          "moves": [
-            "Flare Blitz",
-            "Head Smash",
-            "Psychic Fangs",
-            "Rock Blast / Stealth Rock / Sleep Talk"
-          ]
-        },
-        {
-          "name": "Eviolite",
-          "tier": "lc",
-          "ability": "Rock Head",
-          "item": "Eviolite",
-          "nature": "Jolly",
-          "teraType": "Fire / Flying",
-          "evs": "36 HP / 236 ATK / 236 SPE",
-          "moves": [
-            "Head Smash",
-            "Flare Blitz",
-            "Stealth Rock / Flame Charge",
-            "Will-O-Wisp / Substitute"
-          ]
-        },
-        {
-          "name": "Choice Band",
-          "tier": "nfe",
-          "ability": "Rock Head",
-          "item": "Choice Band",
-          "nature": "Adamant",
-          "teraType": "Normal",
-          "evs": "252 ATK / 4 SPD / 252 SPE",
-          "moves": [
-            "Flare Blitz",
-            "Head Smash",
-            "Close Combat",
-            "Wild Charge"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "intimidate",
-          "isHidden": false
-        },
-        {
-          "name": "flash-fire",
-          "isHidden": false
-        },
-        {
-          "name": "rock-head",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 60,
-        "attack": 75,
-        "defense": 45,
-        "special-attack": 65,
-        "special-defense": 50,
-        "speed": 55
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "diglettalola": {
-      "name": "Diglett-Alola",
-      "cleanName": "diglettalola",
-      "dex": 50,
-      "id": 10105,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10105.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 15,
-          "usage": "14.08"
-        }
-      ],
-      "types": [
-        "ground",
-        "steel"
-      ],
-      "strategies": [
-        {
-          "name": "Life Orb",
-          "tier": "lc",
-          "ability": "Tangling Hair",
-          "item": "Life Orb",
-          "nature": "Jolly",
-          "teraType": "Ground / Dark / Stellar",
-          "evs": "36 HP / 236 ATK / 36 DEF / 196 SPE",
-          "moves": [
-            "Earthquake",
-            "Rock Blast",
-            "Sucker Punch",
-            "Substitute / Iron Head"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "sand-veil",
-          "isHidden": false
-        },
-        {
-          "name": "tangling-hair",
-          "isHidden": false
-        },
-        {
-          "name": "sand-force",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 10,
-        "attack": 55,
-        "defense": 30,
-        "special-attack": 35,
-        "special-defense": 45,
-        "speed": 90
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "zoruahisui": {
-      "name": "Zorua-Hisui",
-      "cleanName": "zoruahisui",
-      "dex": 570,
-      "id": 10238,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10238.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 28,
-          "usage": "3.32"
-        }
-      ],
-      "types": [
-        "normal",
-        "ghost"
-      ],
-      "strategies": [
-        {
-          "name": "Wallbreaker",
-          "tier": "lc",
-          "ability": "Illusion",
-          "item": "Eviolite",
-          "nature": "Timid",
-          "teraType": "Ground / Fighting",
-          "evs": "116 DEF / 156 SPA / 36 SPD / 196 SPE",
-          "moves": [
-            "Tera Blast",
-            "Hex",
-            "Will-O-Wisp",
-            "Knock Off / U-turn"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "illusion",
-          "isHidden": false
-        }
-      ],
-      "stats": {
-        "hp": 35,
-        "attack": 60,
-        "defense": 40,
-        "special-attack": 85,
-        "special-defense": 40,
-        "speed": 70
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "grimeralola": {
-      "name": "Grimer-Alola",
-      "cleanName": "grimeralola",
-      "dex": 88,
-      "id": 10112,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10112.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 43,
-          "usage": "1.27"
-        }
-      ],
-      "types": [
-        "poison",
-        "dark"
-      ],
-      "strategies": [
-        {
-          "name": "Wallbreaker",
-          "tier": "lc",
-          "ability": "Poison Touch",
-          "item": "Eviolite",
-          "nature": "Adamant",
-          "teraType": "Normal",
-          "evs": "36 HP / 196 ATK / 196 DEF / 36 SPD",
-          "moves": [
-            "Knock Off",
-            "Gunk Shot",
-            "Drain Punch",
-            "Sleep Talk / Memento"
-          ]
-        },
-        {
-          "name": "Defensive",
-          "tier": "nfe",
-          "ability": "Poison Touch",
-          "item": "Eviolite",
-          "nature": "Careful",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 DEF / 252 SPD",
-          "moves": [
-            "Knock Off",
-            "Toxic / Rest",
-            "Poison Jab",
-            "Protect / Sleep Talk"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "poison-touch",
-          "isHidden": false
-        },
-        {
-          "name": "gluttony",
-          "isHidden": false
-        },
-        {
-          "name": "power-of-alchemy",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 80,
-        "attack": 80,
-        "defense": 50,
-        "special-attack": 40,
-        "special-defense": 50,
-        "speed": 25
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "gimmighoulroaming": {
-      "name": "Gimmighoul-Roaming",
-      "cleanName": "gimmighoulroaming",
-      "dex": 999,
-      "id": 999,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/999.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 45,
-          "usage": "1.23"
-        }
-      ],
-      "types": [
-        "ghost"
-      ],
-      "strategies": [
-        {
-          "name": "Fast Attacker",
-          "tier": "lc",
-          "ability": "Run Away",
-          "item": "Life Orb",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "236 SPA / 76 SPD / 196 SPE",
-          "moves": [
-            "Substitute",
-            "Nasty Plot",
-            "Shadow Ball",
-            "Power Gem"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "rattled",
-          "isHidden": false
-        }
-      ],
-      "stats": {
-        "hp": 45,
-        "attack": 30,
-        "defense": 70,
-        "special-attack": 75,
-        "special-defense": 70,
-        "speed": 10
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "flabebe": {
-      "name": "Flabébé",
-      "cleanName": "flabebe",
-      "dex": 669,
-      "id": 669,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/669.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 58,
-          "usage": "0.79"
-        }
-      ],
-      "types": [
-        "fairy"
-      ],
-      "strategies": [],
-      "abilities": [
-        {
-          "name": "flower-veil",
-          "isHidden": false
-        },
-        {
-          "name": "symbiosis",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 44,
-        "attack": 38,
-        "defense": 39,
-        "special-attack": 61,
-        "special-defense": 79,
-        "speed": 42
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "geodudealola": {
-      "name": "Geodude-Alola",
-      "cleanName": "geodudealola",
-      "dex": 74,
-      "id": 10109,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10109.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 66,
-          "usage": "0.63"
-        }
-      ],
-      "types": [
-        "rock",
-        "electric"
-      ],
-      "strategies": [],
-      "abilities": [
-        {
-          "name": "magnet-pull",
-          "isHidden": false
-        },
-        {
-          "name": "sturdy",
-          "isHidden": false
-        },
-        {
-          "name": "galvanize",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 40,
-        "attack": 80,
-        "defense": 100,
-        "special-attack": 30,
-        "special-defense": 30,
-        "speed": 20
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "meowthalola": {
-      "name": "Meowth-Alola",
-      "cleanName": "meowthalola",
-      "dex": 52,
-      "id": 10107,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10107.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 140,
-          "usage": "0.03"
-        }
-      ],
-      "types": [
-        "dark"
-      ],
-      "strategies": [],
-      "abilities": [
-        {
-          "name": "pickup",
-          "isHidden": false
-        },
-        {
-          "name": "technician",
-          "isHidden": false
-        },
-        {
-          "name": "rattled",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 40,
-        "attack": 35,
-        "defense": 35,
-        "special-attack": 50,
-        "special-defense": 40,
-        "speed": 90
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "wooperpaldea": {
-      "name": "Wooper-Paldea",
-      "cleanName": "wooperpaldea",
-      "dex": 194,
-      "id": 10253,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10253.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 148,
-          "usage": "0.02"
-        }
-      ],
-      "types": [
-        "poison",
-        "ground"
-      ],
-      "strategies": [
-        {
-          "name": "Defensive Spikes",
-          "tier": "nfe",
-          "ability": "Water Absorb",
-          "item": "Eviolite",
-          "nature": "Impish",
-          "teraType": "Normal",
-          "evs": "252 HP / 252 DEF / 4 SPD",
-          "moves": [
-            "Earthquake",
-            "Toxic",
-            "Recover",
-            "Spikes"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "poison-point",
-          "isHidden": false
-        },
-        {
-          "name": "water-absorb",
-          "isHidden": false
-        },
-        {
-          "name": "unaware",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 55,
-        "attack": 45,
-        "defense": 45,
-        "special-attack": 25,
-        "special-defense": 25,
-        "speed": 15
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "slowpokegalar": {
-      "name": "Slowpoke-Galar",
-      "cleanName": "slowpokegalar",
-      "dex": 79,
-      "id": 10164,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10164.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "lc",
-          "rank": 149,
-          "usage": "0.02"
-        }
-      ],
-      "types": [
-        "psychic"
-      ],
-      "strategies": [],
-      "abilities": [
-        {
-          "name": "gluttony",
-          "isHidden": false
-        },
-        {
-          "name": "own-tempo",
-          "isHidden": false
-        },
-        {
-          "name": "regenerator",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 90,
-        "attack": 65,
-        "defense": 65,
-        "special-attack": 40,
-        "special-defense": 40,
-        "speed": 15
-      },
-      "isLegendary": false,
-      "isMythical": false
-    },
-    "oinkolognef": {
-      "name": "Oinkologne-F",
-      "cleanName": "oinkolognef",
-      "dex": null,
-      "id": 0,
-      "sprite": "",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "zu",
-          "rank": 152,
-          "usage": "0.16"
-        }
-      ],
-      "types": [],
-      "strategies": []
     },
     "calyrexice": {
       "name": "Calyrex-Ice",
@@ -108369,14 +106057,14 @@ window.localDB = {
           "usage": "29.18"
         },
         {
-          "tier": "ubers",
-          "rank": 58,
-          "usage": "1.64"
-        },
-        {
           "tier": "monotype",
           "rank": 13,
           "usage": "9.73"
+        },
+        {
+          "tier": "ubers",
+          "rank": 58,
+          "usage": "1.64"
         },
         {
           "tier": "nationaldex",
@@ -108824,6 +106512,201 @@ window.localDB = {
       "isLegendary": true,
       "isMythical": false
     },
+    "indeedeef": {
+      "name": "Indeedee-F",
+      "cleanName": "indeedeef",
+      "dex": 876,
+      "id": 876,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/876.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 8,
+          "usage": "19.98"
+        },
+        {
+          "tier": "ru",
+          "rank": 186,
+          "usage": "0.04"
+        },
+        {
+          "tier": "zu",
+          "rank": 64,
+          "usage": "2.08"
+        },
+        {
+          "tier": "uu",
+          "rank": 190,
+          "usage": "0.06"
+        },
+        {
+          "tier": "ou",
+          "rank": 240,
+          "usage": "0.02"
+        },
+        {
+          "tier": "monotype",
+          "rank": 276,
+          "usage": "0.04"
+        },
+        {
+          "tier": "ubers",
+          "rank": 207,
+          "usage": "0.05"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 16,
+          "usage": "11.01"
+        },
+        {
+          "tier": "pu",
+          "rank": 32,
+          "usage": "6.19"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 269,
+          "usage": "0.08"
+        }
+      ],
+      "types": [
+        "psychic",
+        "normal"
+      ],
+      "strategies": [
+        {
+          "name": "Terrain Setter",
+          "tier": "pu",
+          "ability": "Psychic Surge",
+          "item": "Terrain Extender",
+          "nature": "Timid",
+          "teraType": "Fairy / Ghost / Steel",
+          "evs": "252 HP / 4 SPA / 252 SPE",
+          "moves": [
+            "Healing Wish",
+            "Psychic / Psyshock",
+            "Reflect",
+            "Alluring Voice"
+          ]
+        },
+        {
+          "name": "Bulky Support",
+          "tier": "vgc2025",
+          "ability": "Psychic Surge",
+          "item": "Safety Goggles / Psychic Seed / Rocky Helmet / Sitrus Berry",
+          "nature": "Relaxed",
+          "teraType": "Fairy / Grass",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Follow Me",
+            "Trick Room",
+            "Helping Hand / Imprison",
+            "Psychic / Dazzling Gleam"
+          ]
+        },
+        {
+          "name": "Trick Room Support",
+          "tier": "vgc2025",
+          "ability": "Psychic Surge",
+          "item": "Safety Goggles / Rocky Helmet / Psychic Seed",
+          "nature": "Bold / Relaxed",
+          "teraType": "Water / Fairy",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Psychic / Alluring Voice",
+            "Follow Me",
+            "Helping Hand",
+            "Trick Room"
+          ]
+        },
+        {
+          "name": "TR Support",
+          "tier": "vgc2023",
+          "ability": "Psychic Surge",
+          "item": "Psychic Seed / Safety Goggles / Rocky Helmet",
+          "nature": "Calm",
+          "teraType": "Normal",
+          "evs": "252 HP / 220 DEF / 36 SPD",
+          "moves": [
+            "Psychic / Dazzling Gleam",
+            "Follow Me",
+            "Trick Room",
+            "Helping Hand / Protect"
+          ]
+        },
+        {
+          "name": "Follow Me Support",
+          "tier": "partnersincrime",
+          "ability": "Psychic Surge",
+          "item": "Safety Goggles",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "244 HP / 252 DEF / 12 SPD",
+          "moves": [
+            "Psychic",
+            "Follow Me",
+            "Trick Room",
+            "Helping Hand / Imprison"
+          ]
+        },
+        {
+          "name": "Choiced",
+          "tier": "zu",
+          "ability": "Psychic Surge",
+          "item": "Choice Scarf / Choice Specs",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Psychic",
+            "Alluring Voice",
+            "Hyper Voice",
+            "Healing Wish / Trick"
+          ]
+        },
+        {
+          "name": "Redirection Support",
+          "tier": "doublesou",
+          "ability": "Psychic Surge",
+          "item": "Sitrus Berry / Safety Goggles / Psychic Seed",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "252 HP / 236 DEF / 20 SPD",
+          "moves": [
+            "Trick Room / Protect",
+            "Helping Hand / Protect",
+            "Psychic / Dazzling Gleam",
+            "Follow Me"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "inner-focus",
+          "isHidden": false
+        },
+        {
+          "name": "synchronize",
+          "isHidden": false
+        },
+        {
+          "name": "psychic-surge",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 55,
+        "special-attack": 105,
+        "special-defense": 95,
+        "speed": 95
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
     "ogerponcornerstone": {
       "name": "Ogerpon-Cornerstone",
       "cleanName": "ogerponcornerstone",
@@ -108838,11 +106721,6 @@ window.localDB = {
           "usage": "6.07"
         },
         {
-          "tier": "ubers",
-          "rank": 208,
-          "usage": "0.05"
-        },
-        {
           "tier": "ou",
           "rank": 69,
           "usage": "1.77"
@@ -108851,6 +106729,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 70,
           "usage": "2.83"
+        },
+        {
+          "tier": "ubers",
+          "rank": 208,
+          "usage": "0.05"
         },
         {
           "tier": "doublesou",
@@ -109196,14 +107079,14 @@ window.localDB = {
           "usage": "3.74"
         },
         {
-          "tier": "ubers",
-          "rank": 77,
-          "usage": "0.96"
-        },
-        {
           "tier": "monotype",
           "rank": 28,
           "usage": "6.68"
+        },
+        {
+          "tier": "ubers",
+          "rank": 77,
+          "usage": "0.96"
         },
         {
           "tier": "doublesou",
@@ -109397,11 +107280,6 @@ window.localDB = {
           "usage": "3.50"
         },
         {
-          "tier": "ubers",
-          "rank": 76,
-          "usage": "0.98"
-        },
-        {
           "tier": "ou",
           "rank": 6,
           "usage": "19.67"
@@ -109410,6 +107288,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 64,
           "usage": "3.26"
+        },
+        {
+          "tier": "ubers",
+          "rank": 76,
+          "usage": "0.98"
         },
         {
           "tier": "doublesou",
@@ -110005,11 +107888,6 @@ window.localDB = {
           "usage": "2.16"
         },
         {
-          "tier": "ubers",
-          "rank": 143,
-          "usage": "0.22"
-        },
-        {
           "tier": "ou",
           "rank": 124,
           "usage": "0.26"
@@ -110018,6 +107896,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 163,
           "usage": "0.42"
+        },
+        {
+          "tier": "ubers",
+          "rank": 143,
+          "usage": "0.22"
         },
         {
           "tier": "doublesou",
@@ -110195,11 +108078,6 @@ window.localDB = {
           "usage": "1.13"
         },
         {
-          "tier": "ubers",
-          "rank": 152,
-          "usage": "0.17"
-        },
-        {
           "tier": "ou",
           "rank": 65,
           "usage": "1.82"
@@ -110208,6 +108086,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 55,
           "usage": "3.55"
+        },
+        {
+          "tier": "ubers",
+          "rank": 152,
+          "usage": "0.17"
         },
         {
           "tier": "doublesou",
@@ -110437,6 +108320,391 @@ window.localDB = {
       },
       "isLegendary": false,
       "isMythical": true
+    },
+    "weezinggalar": {
+      "name": "Weezing-Galar",
+      "cleanName": "weezinggalar",
+      "dex": 110,
+      "id": 10167,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10167.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 59,
+          "usage": "1.10"
+        },
+        {
+          "tier": "ru",
+          "rank": 5,
+          "usage": "17.32"
+        },
+        {
+          "tier": "uu",
+          "rank": 48,
+          "usage": "3.03"
+        },
+        {
+          "tier": "ou",
+          "rank": 35,
+          "usage": "4.61"
+        },
+        {
+          "tier": "monotype",
+          "rank": 38,
+          "usage": "5.72"
+        },
+        {
+          "tier": "ubers",
+          "rank": 60,
+          "usage": "1.50"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 88,
+          "usage": "1.06"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 117,
+          "usage": "0.75"
+        }
+      ],
+      "types": [
+        "poison",
+        "fairy"
+      ],
+      "strategies": [
+        {
+          "name": "Defensive",
+          "tier": "ru",
+          "ability": "Neutralizing Gas",
+          "item": "Rocky Helmet / Leftovers",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Strange Steam",
+            "Will-O-Wisp",
+            "Pain Split",
+            "Defog / Toxic / Sludge Bomb / Toxic Spikes"
+          ]
+        },
+        {
+          "name": "Utility",
+          "tier": "ou",
+          "ability": "Neutralizing Gas",
+          "item": "Heavy-Duty Boots / Leftovers",
+          "nature": "Bold",
+          "teraType": "Grass / Ghost / Flying",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Defog",
+            "Will-O-Wisp",
+            "Pain Split / Protect",
+            "Sludge Bomb / Strange Steam / Toxic Spikes / Toxic"
+          ]
+        },
+        {
+          "name": "Physically Defensive (Poison)",
+          "tier": "monotype",
+          "ability": "Neutralizing Gas",
+          "item": "Black Sludge",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "244 HP / 252 DEF / 12 SPE",
+          "moves": [
+            "Strange Steam",
+            "Defog",
+            "Pain Split",
+            "Will-O-Wisp"
+          ]
+        },
+        {
+          "name": "Bulky Support",
+          "tier": "vgc2025",
+          "ability": "Neutralizing Gas",
+          "item": "Covert Cloak / Rocky Helmet / Safety Goggles",
+          "nature": "Calm",
+          "teraType": "Water / Dark",
+          "evs": "252 HP / 52 DEF / 4 SPA / 156 SPD / 44 SPE",
+          "moves": [
+            "Protect",
+            "Taunt / Toxic Spikes",
+            "Will-O-Wisp / Poison Gas",
+            "Strange Steam / Dazzling Gleam / Play Rough"
+          ]
+        },
+        {
+          "name": "Physically Defensive",
+          "tier": "stabmons",
+          "ability": "Neutralizing Gas",
+          "item": "Black Sludge / Heavy-Duty Boots",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "248 HP / 196 DEF / 64 SPD",
+          "moves": [
+            "Moonblast",
+            "Will-O-Wisp",
+            "Moonlight",
+            "Defog"
+          ]
+        },
+        {
+          "name": "Physical Wall (HP)",
+          "tier": "godlygift",
+          "ability": "Neutralizing Gas",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Strange Steam",
+            "Sludge Bomb",
+            "Will-O-Wisp",
+            "Pain Split"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "levitate",
+          "isHidden": false
+        },
+        {
+          "name": "neutralizing-gas",
+          "isHidden": false
+        },
+        {
+          "name": "misty-surge",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 65,
+        "attack": 90,
+        "defense": 120,
+        "special-attack": 85,
+        "special-defense": 70,
+        "speed": 60
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "mukalola": {
+      "name": "Muk-Alola",
+      "cleanName": "mukalola",
+      "dex": 89,
+      "id": 10113,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10113.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 68,
+          "usage": "0.75"
+        },
+        {
+          "tier": "ru",
+          "rank": 24,
+          "usage": "8.59"
+        },
+        {
+          "tier": "uu",
+          "rank": 87,
+          "usage": "0.93"
+        },
+        {
+          "tier": "ou",
+          "rank": 150,
+          "usage": "0.15"
+        },
+        {
+          "tier": "monotype",
+          "rank": 23,
+          "usage": "7.49"
+        },
+        {
+          "tier": "ubers",
+          "rank": 203,
+          "usage": "0.06"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 156,
+          "usage": "0.26"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 168,
+          "usage": "0.38"
+        }
+      ],
+      "types": [
+        "poison",
+        "dark"
+      ],
+      "strategies": [
+        {
+          "name": "RestTalk",
+          "tier": "ru",
+          "ability": "Power of Alchemy",
+          "item": "Leftovers",
+          "nature": "Careful",
+          "teraType": "Water / Fairy",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab / Drain Punch / Haze",
+            "Rest",
+            "Sleep Talk"
+          ]
+        },
+        {
+          "name": "AV",
+          "tier": "1v1",
+          "ability": "Power of Alchemy",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "teraType": "Normal",
+          "evs": "252 ATK / 236 DEF / 20 SPE",
+          "moves": [
+            "Gunk Shot",
+            "Knock Off",
+            "Drain Punch",
+            "Shadow Sneak"
+          ]
+        },
+        {
+          "name": "Specially Defensive (Poison)",
+          "tier": "monotype",
+          "ability": "Power of Alchemy",
+          "item": "Black Sludge",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 ATK / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Drain Punch",
+            "Poison Jab / Curse / Rest",
+            "Protect / Sleep Talk"
+          ]
+        },
+        {
+          "name": "Specially Defensive (Dark)",
+          "tier": "monotype",
+          "ability": "Power of Alchemy",
+          "item": "Black Sludge",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 ATK / 252 SPD",
+          "moves": [
+            "Poison Jab",
+            "Knock Off",
+            "Drain Punch",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Ghostbuster (Stall)",
+          "tier": "battlestadiumsingles",
+          "ability": "Power of Alchemy",
+          "item": "Black Sludge",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab",
+            "Protect",
+            "Shadow Sneak / Toxic"
+          ]
+        },
+        {
+          "name": "Curse (Def)",
+          "tier": "godlygift",
+          "ability": "Gluttony",
+          "item": "Iapapa Berry",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab",
+            "Curse",
+            "Recycle"
+          ]
+        },
+        {
+          "name": "RegenVest (Mienshao)",
+          "tier": "inheritance",
+          "ability": "Regenerator",
+          "item": "Assault Vest",
+          "nature": "Sassy",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 ATK / 252 SPD OR 128 HP / 128 ATK / 252 SPD",
+          "moves": [
+            "U-turn",
+            "Knock Off",
+            "Poison Jab",
+            "Triple Axel / Ice Spinner / Low Kick"
+          ]
+        },
+        {
+          "name": "Assault Vest (Poison)",
+          "tier": "nationaldexmonotype",
+          "ability": "Power of Alchemy",
+          "item": "Assault Vest",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "248 HP / 12 DEF / 248 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab",
+            "Pursuit",
+            "Drain Punch / Shadow Sneak / Rock Slide"
+          ]
+        },
+        {
+          "name": "Specially Defensive",
+          "tier": "anythinggoes",
+          "ability": "Power of Alchemy",
+          "item": "Heavy-Duty Boots",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 ATK / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab / Clear Smog",
+            "Rest",
+            "Pain Split / Sleep Talk"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "poison-touch",
+          "isHidden": false
+        },
+        {
+          "name": "gluttony",
+          "isHidden": false
+        },
+        {
+          "name": "power-of-alchemy",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 105,
+        "attack": 105,
+        "defense": 75,
+        "special-attack": 65,
+        "special-defense": 100,
+        "speed": 50
+      },
+      "isLegendary": false,
+      "isMythical": false
     },
     "necrozmadawnwings": {
       "name": "Necrozma-Dawn-Wings",
@@ -110689,11 +108957,6 @@ window.localDB = {
           "usage": "1.29"
         },
         {
-          "tier": "ubers",
-          "rank": 172,
-          "usage": "0.12"
-        },
-        {
           "tier": "ou",
           "rank": 109,
           "usage": "0.35"
@@ -110702,6 +108965,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 52,
           "usage": "4.06"
+        },
+        {
+          "tier": "ubers",
+          "rank": 172,
+          "usage": "0.12"
         },
         {
           "tier": "doublesou",
@@ -111299,11 +109567,6 @@ window.localDB = {
           "usage": "0.27"
         },
         {
-          "tier": "ubers",
-          "rank": 22,
-          "usage": "7.06"
-        },
-        {
           "tier": "ou",
           "rank": 11,
           "usage": "13.55"
@@ -111312,6 +109575,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 63,
           "usage": "3.27"
+        },
+        {
+          "tier": "ubers",
+          "rank": 22,
+          "usage": "7.06"
         },
         {
           "tier": "doublesou",
@@ -112301,11 +110569,6 @@ window.localDB = {
           "usage": "10.14"
         },
         {
-          "tier": "ubers",
-          "rank": 205,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 106,
           "usage": "0.41"
@@ -112314,6 +110577,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 87,
           "usage": "2.21"
+        },
+        {
+          "tier": "ubers",
+          "rank": 205,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -112823,11 +111091,6 @@ window.localDB = {
           "usage": "9.91"
         },
         {
-          "tier": "ubers",
-          "rank": 191,
-          "usage": "0.08"
-        },
-        {
           "tier": "ou",
           "rank": 152,
           "usage": "0.14"
@@ -112836,6 +111099,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 85,
           "usage": "2.24"
+        },
+        {
+          "tier": "ubers",
+          "rank": 191,
+          "usage": "0.08"
         },
         {
           "tier": "doublesou",
@@ -112994,11 +111262,6 @@ window.localDB = {
           "usage": "0.09"
         },
         {
-          "tier": "ubers",
-          "rank": 199,
-          "usage": "0.06"
-        },
-        {
           "tier": "ou",
           "rank": 92,
           "usage": "0.66"
@@ -113007,6 +111270,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 65,
           "usage": "3.02"
+        },
+        {
+          "tier": "ubers",
+          "rank": 199,
+          "usage": "0.06"
         },
         {
           "tier": "doublesou",
@@ -113691,6 +111959,111 @@ window.localDB = {
       "isLegendary": false,
       "isMythical": true
     },
+    "vivillon": {
+      "name": "Vivillon",
+      "cleanName": "vivillon",
+      "dex": 666,
+      "id": 666,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/666.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 189,
+          "usage": "0.05"
+        },
+        {
+          "tier": "zu",
+          "rank": 176,
+          "usage": "0.10"
+        },
+        {
+          "tier": "monotype",
+          "rank": 161,
+          "usage": "0.45"
+        },
+        {
+          "tier": "ubers",
+          "rank": 224,
+          "usage": "0.04"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 279,
+          "usage": "0.03"
+        },
+        {
+          "tier": "pu",
+          "rank": 203,
+          "usage": "0.03"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 320,
+          "usage": "0.05"
+        }
+      ],
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "strategies": [
+        {
+          "name": "Status Utility (Bug)",
+          "tier": "monotype",
+          "ability": "Compound Eyes",
+          "item": "Focus Sash",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Hurricane",
+            "Sleep Powder",
+            "Stun Spore",
+            "Tailwind"
+          ]
+        },
+        {
+          "name": "Support",
+          "tier": "vgc2025",
+          "ability": "Compound Eyes",
+          "item": "Focus Sash",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "4 HP / 252 SPA / 252 SPE",
+          "moves": [
+            "Hurricane",
+            "Rage Powder",
+            "Sleep Powder",
+            "Protect"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "shield-dust",
+          "isHidden": false
+        },
+        {
+          "name": "compound-eyes",
+          "isHidden": false
+        },
+        {
+          "name": "friend-guard",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 52,
+        "defense": 50,
+        "special-attack": 90,
+        "special-defense": 50,
+        "speed": 89
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
     "arceussteel": {
       "name": "Arceus-Steel",
       "cleanName": "arceussteel",
@@ -113791,11 +112164,6 @@ window.localDB = {
           "usage": "0.04"
         },
         {
-          "tier": "ubers",
-          "rank": 78,
-          "usage": "0.96"
-        },
-        {
           "tier": "ou",
           "rank": 18,
           "usage": "11.57"
@@ -113804,6 +112172,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 14,
           "usage": "9.60"
+        },
+        {
+          "tier": "ubers",
+          "rank": 78,
+          "usage": "0.96"
         },
         {
           "tier": "doublesou",
@@ -114083,6 +112456,383 @@ window.localDB = {
       "isLegendary": false,
       "isMythical": false
     },
+    "oricoriosensu": {
+      "name": "Oricorio-Sensu",
+      "cleanName": "oricoriosensu",
+      "dex": 741,
+      "id": 741,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/741.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 201,
+          "usage": "0.04"
+        },
+        {
+          "tier": "ru",
+          "rank": 81,
+          "usage": "1.47"
+        },
+        {
+          "tier": "uu",
+          "rank": 205,
+          "usage": "0.04"
+        },
+        {
+          "tier": "monotype",
+          "rank": 267,
+          "usage": "0.05"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 277,
+          "usage": "0.03"
+        }
+      ],
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "strategies": [
+        {
+          "name": "Bulky Quiver Dance Sweeper",
+          "tier": "ru",
+          "ability": "Dancer",
+          "item": "Heavy-Duty Boots / Kee Berry",
+          "nature": "Timid",
+          "teraType": "Fairy / Steel",
+          "evs": "248 HP / 188 DEF / 72 SPE",
+          "moves": [
+            "Revelation Dance / Air Slash / Hurricane",
+            "Quiver Dance",
+            "Roost",
+            "Taunt"
+          ]
+        },
+        {
+          "name": "Offensive Quiver Dance",
+          "tier": "ru",
+          "ability": "Dancer",
+          "item": "Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Fighting / Fairy",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Revelation Dance / Air Slash",
+            "Quiver Dance",
+            "Taunt / Air Slash",
+            "Roost"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "dancer",
+          "isHidden": false
+        }
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 70,
+        "defense": 70,
+        "special-attack": 98,
+        "special-defense": 70,
+        "speed": 93
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "goodrahisui": {
+      "name": "Goodra-Hisui",
+      "cleanName": "goodrahisui",
+      "dex": 706,
+      "id": 10242,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10242.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 203,
+          "usage": "0.04"
+        },
+        {
+          "tier": "ru",
+          "rank": 28,
+          "usage": "7.96"
+        },
+        {
+          "tier": "uu",
+          "rank": 63,
+          "usage": "1.77"
+        },
+        {
+          "tier": "ou",
+          "rank": 95,
+          "usage": "0.60"
+        },
+        {
+          "tier": "monotype",
+          "rank": 3,
+          "usage": "13.57"
+        },
+        {
+          "tier": "ubers",
+          "rank": 168,
+          "usage": "0.13"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 53,
+          "usage": "2.28"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 159,
+          "usage": "0.44"
+        }
+      ],
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "strategies": [
+        {
+          "name": "AcidPress",
+          "tier": "vgc2023",
+          "ability": "Shell Armor",
+          "item": "Leftovers",
+          "nature": "Careful",
+          "teraType": "Flying / Fairy",
+          "evs": "252 HP / 4 ATK / 244 DEF / 4 SPD / 4 SPE",
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Acid Armor / Shelter",
+            "Life Dew"
+          ]
+        },
+        {
+          "name": "Offensive Tank",
+          "tier": "uu",
+          "ability": "Gooey",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "teraType": "Normal",
+          "evs": "72 HP / 252 SPA / 184 SPE",
+          "moves": [
+            "Draco Meteor",
+            "Flash Cannon",
+            "Thunderbolt",
+            "Surf"
+          ]
+        },
+        {
+          "name": "Bulky Attacker",
+          "tier": "ru",
+          "ability": "Sap Sipper / Gooey",
+          "item": "Leftovers / Assault Vest",
+          "nature": "Quiet",
+          "teraType": "Fairy / Ghost / Water",
+          "evs": "252 HP / 4 DEF / 252 SPA",
+          "moves": [
+            "Draco Meteor",
+            "Heavy Slam / Acid Spray",
+            "Knock Off / Earthquake / Flamethrower",
+            "Protect / Dragon Tail"
+          ]
+        },
+        {
+          "name": "Choice Specs",
+          "tier": "ru",
+          "ability": "Gooey",
+          "item": "Choice Specs",
+          "nature": "Modest",
+          "teraType": "Ghost / Dragon",
+          "evs": "40 HP / 252 SPA / 216 SPE",
+          "moves": [
+            "Flash Cannon",
+            "Draco Meteor",
+            "Thunderbolt",
+            "Flamethrower"
+          ]
+        },
+        {
+          "name": "Assault Vest",
+          "tier": "ou",
+          "ability": "Sap Sipper / Gooey",
+          "item": "Assault Vest",
+          "nature": "Modest",
+          "teraType": "Normal",
+          "evs": "248 HP / 252 SPA / 8 SPD",
+          "moves": [
+            "Flash Cannon",
+            "Dragon Tail / Draco Meteor",
+            "Flamethrower / Knock Off",
+            "Ice Beam / Knock Off"
+          ]
+        },
+        {
+          "name": "Chople Berry",
+          "tier": "1v1",
+          "ability": "Shell Armor",
+          "item": "Chople Berry",
+          "nature": "Sassy",
+          "teraType": "Normal",
+          "evs": "252 HP / 32 ATK / 48 DEF / 88 SPA / 88 SPD",
+          "moves": [
+            "Draco Meteor",
+            "Heavy Slam",
+            "Acid Spray",
+            "Counter"
+          ]
+        },
+        {
+          "name": "Choice Band",
+          "tier": "1v1",
+          "ability": "Shell Armor",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "teraType": "Normal",
+          "evs": "248 HP / 236 ATK / 24 DEF",
+          "moves": [
+            "Outrage",
+            "Heavy Slam",
+            "Skitter Smack",
+            "Earthquake"
+          ]
+        },
+        {
+          "name": "Specially Defensive (Steel)",
+          "tier": "monotype",
+          "ability": "Shell Armor",
+          "item": "Leftovers",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "248 HP / 8 DEF / 252 SPD",
+          "moves": [
+            "Heavy Slam",
+            "Knock Off",
+            "Dragon Tail",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Specially Defensive (Dragon)",
+          "tier": "monotype",
+          "ability": "Gooey",
+          "item": "Leftovers",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "248 HP / 8 DEF / 252 SPD",
+          "moves": [
+            "Heavy Slam",
+            "Knock Off",
+            "Dragon Tail",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Armor Press",
+          "tier": "battlestadiumsingles",
+          "ability": "Shell Armor",
+          "item": "Leftovers",
+          "nature": "Careful / Impish",
+          "teraType": "Flying / Fairy",
+          "evs": "252 HP / 252 SPD / 4 SPE",
+          "moves": [
+            "Acid Armor",
+            "Body Press",
+            "Heavy Slam",
+            "Protect / Draco Meteor / Ice Beam"
+          ]
+        },
+        {
+          "name": "Assault Vest (HP, Atk)",
+          "tier": "godlygift",
+          "ability": "Gooey",
+          "item": "Assault Vest",
+          "nature": "Quiet",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 ATK / 252 SPA",
+          "moves": [
+            "Draco Meteor",
+            "Heavy Slam",
+            "Knock Off",
+            "Dragon Tail"
+          ]
+        },
+        {
+          "name": "RegenVest",
+          "tier": "almostanyability",
+          "ability": "Regenerator",
+          "item": "Assault Vest",
+          "nature": "Sassy",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Heavy Slam",
+            "Dragon Tail",
+            "Knock Off",
+            "Thunderbolt / Ice Beam / Flamethrower"
+          ]
+        },
+        {
+          "name": "RegenVest (Cyclizar)",
+          "tier": "inheritance",
+          "ability": "Regenerator",
+          "item": "Assault Vest",
+          "nature": "Sassy",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 SPA / 252 SPD",
+          "moves": [
+            "U-turn",
+            "Knock Off",
+            "Rapid Spin / Overheat / Dragon Tail / Iron Head",
+            "Draco Meteor / Overheat / Iron Head / Dragon Tail"
+          ]
+        },
+        {
+          "name": "AcidPress (Dragon)",
+          "tier": "nationaldexmonotype",
+          "ability": "Shell Armor / Sap Sipper",
+          "item": "Leftovers / Chesto Berry",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Acid Armor",
+            "Protect / Rest"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "sap-sipper",
+          "isHidden": false
+        },
+        {
+          "name": "shell-armor",
+          "isHidden": false
+        },
+        {
+          "name": "gooey",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 100,
+        "special-attack": 110,
+        "special-defense": 150,
+        "speed": 60
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
     "kyuremblack": {
       "name": "Kyurem-Black",
       "cleanName": "kyuremblack",
@@ -114315,11 +113065,6 @@ window.localDB = {
           "usage": "0.03"
         },
         {
-          "tier": "ubers",
-          "rank": 147,
-          "usage": "0.20"
-        },
-        {
           "tier": "ou",
           "rank": 12,
           "usage": "12.79"
@@ -114328,6 +113073,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 66,
           "usage": "2.99"
+        },
+        {
+          "tier": "ubers",
+          "rank": 147,
+          "usage": "0.20"
         },
         {
           "tier": "doublesou",
@@ -114744,6 +113494,201 @@ window.localDB = {
       "isLegendary": false,
       "isMythical": true
     },
+    "basculegionf": {
+      "name": "Basculegion-F",
+      "cleanName": "basculegionf",
+      "dex": 902,
+      "id": 902,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/902.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 254,
+          "usage": "0.02"
+        },
+        {
+          "tier": "ru",
+          "rank": 18,
+          "usage": "10.09"
+        },
+        {
+          "tier": "uu",
+          "rank": 30,
+          "usage": "7.29"
+        },
+        {
+          "tier": "ou",
+          "rank": 155,
+          "usage": "0.14"
+        },
+        {
+          "tier": "monotype",
+          "rank": 149,
+          "usage": "0.57"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 64,
+          "usage": "2.07"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 316,
+          "usage": "0.05"
+        }
+      ],
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "strategies": [
+        {
+          "name": "Choice Item",
+          "tier": "uu",
+          "ability": "Adaptability",
+          "item": "Choice Specs / Choice Scarf",
+          "nature": "Timid",
+          "teraType": "Ghost / Water",
+          "evs": "4 DEF / 252 SPA / 252 SPE",
+          "moves": [
+            "Shadow Ball",
+            "Surf / Hydro Pump",
+            "Ice Beam",
+            "Flip Turn"
+          ]
+        },
+        {
+          "name": "Choice Scarf",
+          "tier": "ru",
+          "ability": "Adaptability",
+          "item": "Choice Scarf",
+          "nature": "Timid",
+          "teraType": "Ghost / Water",
+          "evs": "4 DEF / 252 SPA / 252 SPE",
+          "moves": [
+            "Shadow Ball",
+            "Surf",
+            "Ice Beam",
+            "Flip Turn"
+          ]
+        },
+        {
+          "name": "Agility",
+          "tier": "ru",
+          "ability": "Adaptability",
+          "item": "Weakness Policy / Life Orb",
+          "nature": "Modest",
+          "teraType": "Ghost / Water",
+          "evs": "52 DEF / 236 SPA / 24 SPD / 196 SPE",
+          "moves": [
+            "Agility",
+            "Shadow Ball",
+            "Surf",
+            "Ice Beam"
+          ]
+        },
+        {
+          "name": "Choice Specs",
+          "tier": "ru",
+          "ability": "Adaptability / Swift Swim",
+          "item": "Choice Specs",
+          "nature": "Modest",
+          "teraType": "Ghost / Water",
+          "evs": "4 DEF / 252 SPA / 252 SPE",
+          "moves": [
+            "Surf / Hydro Pump",
+            "Shadow Ball",
+            "Ice Beam",
+            "Flip Turn"
+          ]
+        },
+        {
+          "name": "Swift Swim Wallbreaker (Water)",
+          "tier": "monotype",
+          "ability": "Adaptability",
+          "item": "Choice Specs",
+          "nature": "Modest",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Shadow Ball",
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam"
+          ]
+        },
+        {
+          "name": "Rain Sweeper (SpA, Spe)",
+          "tier": "godlygift",
+          "ability": "Adaptability",
+          "item": "Choice Specs",
+          "nature": "Modest",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Hydro Pump",
+            "Shadow Ball",
+            "Ice Beam",
+            "Surf"
+          ]
+        },
+        {
+          "name": "Rain Attacker",
+          "tier": "doublesou",
+          "ability": "Adaptability",
+          "item": "Life Orb / Choice Band",
+          "nature": "Adamant",
+          "teraType": "Dark / Water / Ghost",
+          "evs": "252 ATK / 4 SPD / 252 SPE",
+          "moves": [
+            "Wave Crash",
+            "Last Respects",
+            "Aqua Jet",
+            "Protect / Flip Turn"
+          ]
+        },
+        {
+          "name": "Substitute Attacker",
+          "tier": "nationaldexru",
+          "ability": "Adaptability",
+          "item": "Leftovers / Waterium Z / Ghostium Z",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Substitute",
+            "Surf",
+            "Shadow Ball",
+            "Ice Beam"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "swift-swim",
+          "isHidden": false
+        },
+        {
+          "name": "adaptability",
+          "isHidden": false
+        },
+        {
+          "name": "mold-breaker",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 120,
+        "attack": 112,
+        "defense": 65,
+        "special-attack": 80,
+        "special-defense": 75,
+        "speed": 78
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
     "arceusghost": {
       "name": "Arceus-Ghost",
       "cleanName": "arceusghost",
@@ -114976,6 +113921,458 @@ window.localDB = {
       "isLegendary": false,
       "isMythical": true
     },
+    "deoxysdefense": {
+      "name": "Deoxys-Defense",
+      "cleanName": "deoxysdefense",
+      "dex": 386,
+      "id": 386,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/386.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "vgc2025",
+          "rank": 270,
+          "usage": "0.01"
+        },
+        {
+          "tier": "ru",
+          "rank": 59,
+          "usage": "3.01"
+        },
+        {
+          "tier": "uu",
+          "rank": 114,
+          "usage": "0.45"
+        },
+        {
+          "tier": "ou",
+          "rank": 182,
+          "usage": "0.07"
+        },
+        {
+          "tier": "monotype",
+          "rank": 203,
+          "usage": "0.17"
+        },
+        {
+          "tier": "ubers",
+          "rank": 188,
+          "usage": "0.08"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 246,
+          "usage": "0.05"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 299,
+          "usage": "0.06"
+        }
+      ],
+      "types": [
+        "psychic"
+      ],
+      "strategies": [
+        {
+          "name": "Utility",
+          "tier": "ru",
+          "ability": "Pressure",
+          "item": "Heavy-Duty Boots / Colbur Berry",
+          "nature": "Impish / Bold",
+          "teraType": "Ghost / Fairy / Water",
+          "evs": "252 HP / 240 DEF / 16 SPE OR 252 HP / 160 SPD / 96 SPE",
+          "moves": [
+            "Teleport",
+            "Recover",
+            "Knock Off / Thunder Wave / Psychic Noise",
+            "Spikes / Taunt / Thunder Wave"
+          ]
+        },
+        {
+          "name": "Stallbreaker (Psychic)",
+          "tier": "monotype",
+          "ability": "Pressure",
+          "item": "Heavy-Duty Boots",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "248 HP / 84 DEF / 176 SPE",
+          "moves": [
+            "Cosmic Power",
+            "Taunt",
+            "Night Shade",
+            "Recover"
+          ]
+        },
+        {
+          "name": "Physically Defensive",
+          "tier": "monotype",
+          "ability": "Pressure",
+          "item": "Heavy-Duty Boots / Leftovers",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "248 HP / 252 DEF / 8 SPD",
+          "moves": [
+            "Night Shade / Knock Off",
+            "Teleport / Taunt",
+            "Recover",
+            "Spikes / Thunder Wave"
+          ]
+        },
+        {
+          "name": "Physical Wall (HP)",
+          "tier": "godlygift",
+          "ability": "Pressure",
+          "item": "Heavy-Duty Boots",
+          "nature": "Bold",
+          "teraType": "Normal",
+          "evs": "248 HP / 252 DEF / 8 SPD",
+          "moves": [
+            "Spikes",
+            "Night Shade",
+            "Recover",
+            "Teleport"
+          ]
+        },
+        {
+          "name": "Defensive",
+          "tier": "almostanyability",
+          "ability": "Unaware / Fluffy / Intimidate",
+          "item": "Leftovers / Heavy-Duty Boots",
+          "nature": "Relaxed",
+          "teraType": "Normal",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Night Shade",
+            "Recover",
+            "Spikes / Stealth Rock / Knock Off",
+            "Teleport / Thunder Wave / Knock Off"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "pressure",
+          "isHidden": false
+        }
+      ],
+      "stats": {
+        "hp": 50,
+        "attack": 150,
+        "defense": 50,
+        "special-attack": 150,
+        "special-defense": 50,
+        "speed": 150
+      },
+      "isLegendary": false,
+      "isMythical": true
+    },
+    "lycanrocdusk": {
+      "name": "Lycanroc-Dusk",
+      "cleanName": "lycanrocdusk",
+      "dex": 745,
+      "id": 745,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ru",
+          "rank": 64,
+          "usage": "2.46"
+        },
+        {
+          "tier": "uu",
+          "rank": 140,
+          "usage": "0.20"
+        },
+        {
+          "tier": "ou",
+          "rank": 263,
+          "usage": "0.01"
+        },
+        {
+          "tier": "monotype",
+          "rank": 185,
+          "usage": "0.29"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 219,
+          "usage": "0.16"
+        }
+      ],
+      "types": [
+        "rock"
+      ],
+      "strategies": [
+        {
+          "name": "All-Out Attacker",
+          "tier": "ru",
+          "ability": "Tough Claws",
+          "item": "Choice Band / Life Orb",
+          "nature": "Jolly",
+          "teraType": "Fighting / Dark",
+          "evs": "252 ATK / 4 SPD / 252 SPE",
+          "moves": [
+            "Accelerock",
+            "Stone Edge",
+            "Close Combat",
+            "Crunch"
+          ]
+        },
+        {
+          "name": "Swords Dance",
+          "tier": "ru",
+          "ability": "Tough Claws",
+          "item": "Life Orb",
+          "nature": "Jolly",
+          "teraType": "Fighting / Dark",
+          "evs": "252 ATK / 4 SPD / 252 SPE",
+          "moves": [
+            "Swords Dance",
+            "Close Combat",
+            "Stone Edge",
+            "Accelerock / Sucker Punch"
+          ]
+        },
+        {
+          "name": "Choice Band (Rock)",
+          "tier": "monotype",
+          "ability": "Tough Claws",
+          "item": "Choice Band",
+          "nature": "Jolly",
+          "teraType": "Normal",
+          "evs": "252 ATK / 4 SPD / 252 SPE",
+          "moves": [
+            "Stone Edge",
+            "Accelerock",
+            "Close Combat",
+            "Psychic Fangs / Play Rough"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "keen-eye",
+          "isHidden": false
+        },
+        {
+          "name": "sand-rush",
+          "isHidden": false
+        },
+        {
+          "name": "steadfast",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 115,
+        "defense": 65,
+        "special-attack": 55,
+        "special-defense": 65,
+        "speed": 112
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "crabominable": {
+      "name": "Crabominable",
+      "cleanName": "crabominable",
+      "dex": 740,
+      "id": 740,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/740.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ru",
+          "rank": 177,
+          "usage": "0.06"
+        },
+        {
+          "tier": "zu",
+          "rank": 106,
+          "usage": "0.57"
+        },
+        {
+          "tier": "uu",
+          "rank": 251,
+          "usage": "0.02"
+        },
+        {
+          "tier": "monotype",
+          "rank": 246,
+          "usage": "0.07"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 263,
+          "usage": "0.04"
+        },
+        {
+          "tier": "pu",
+          "rank": 177,
+          "usage": "0.07"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 344,
+          "usage": "0.04"
+        }
+      ],
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "strategies": [
+        {
+          "name": "Choice Band",
+          "tier": "zu",
+          "ability": "Iron Fist",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "teraType": "Ice / Fighting",
+          "evs": "252 HP / 252 ATK / 4 SPD",
+          "moves": [
+            "Ice Hammer",
+            "Close Combat",
+            "Earthquake",
+            "Knock Off"
+          ]
+        },
+        {
+          "name": "Bulk Up",
+          "tier": "zu",
+          "ability": "Iron Fist",
+          "item": "Leftovers",
+          "nature": "Adamant",
+          "teraType": "Water / Fairy",
+          "evs": "252 HP / 252 ATK / 4 SPD",
+          "moves": [
+            "Bulk Up",
+            "Ice Hammer",
+            "Drain Punch",
+            "Earthquake"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "hyper-cutter",
+          "isHidden": false
+        },
+        {
+          "name": "iron-fist",
+          "isHidden": false
+        },
+        {
+          "name": "anger-point",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 97,
+        "attack": 132,
+        "defense": 77,
+        "special-attack": 62,
+        "special-defense": 67,
+        "speed": 43
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "lycanrocmidnight": {
+      "name": "Lycanroc-Midnight",
+      "cleanName": "lycanrocmidnight",
+      "dex": 745,
+      "id": 745,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/745.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ru",
+          "rank": 219,
+          "usage": "0.02"
+        },
+        {
+          "tier": "zu",
+          "rank": 147,
+          "usage": "0.17"
+        },
+        {
+          "tier": "pu",
+          "rank": 161,
+          "usage": "0.12"
+        }
+      ],
+      "types": [
+        "rock"
+      ],
+      "strategies": [],
+      "abilities": [
+        {
+          "name": "keen-eye",
+          "isHidden": false
+        },
+        {
+          "name": "sand-rush",
+          "isHidden": false
+        },
+        {
+          "name": "steadfast",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 115,
+        "defense": 65,
+        "special-attack": 55,
+        "special-defense": 65,
+        "speed": 112
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "taurospaldeacombat": {
+      "name": "Tauros-Paldea-Combat",
+      "cleanName": "taurospaldeacombat",
+      "dex": 128,
+      "id": 128,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "zu",
+          "rank": 54,
+          "usage": "2.88"
+        },
+        {
+          "tier": "pu",
+          "rank": 218,
+          "usage": "0.02"
+        }
+      ],
+      "types": [],
+      "strategies": []
+    },
+    "oinkolognef": {
+      "name": "Oinkologne-F",
+      "cleanName": "oinkolognef",
+      "dex": null,
+      "id": 0,
+      "sprite": "",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "zu",
+          "rank": 152,
+          "usage": "0.16"
+        }
+      ],
+      "types": [],
+      "strategies": []
+    },
     "rotomwash": {
       "name": "Rotom-Wash",
       "cleanName": "rotomwash",
@@ -114990,11 +114387,6 @@ window.localDB = {
           "usage": "10.66"
         },
         {
-          "tier": "ubers",
-          "rank": 195,
-          "usage": "0.07"
-        },
-        {
           "tier": "ou",
           "rank": 96,
           "usage": "0.60"
@@ -115003,6 +114395,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 104,
           "usage": "1.44"
+        },
+        {
+          "tier": "ubers",
+          "rank": 195,
+          "usage": "0.07"
         },
         {
           "tier": "doublesou",
@@ -115265,87 +114662,6 @@ window.localDB = {
       "isLegendary": false,
       "isMythical": false
     },
-    "arceuselectric": {
-      "name": "Arceus-Electric",
-      "cleanName": "arceuselectric",
-      "dex": 493,
-      "id": 493,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/493.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ubers",
-          "rank": 23,
-          "usage": "6.46"
-        }
-      ],
-      "types": [
-        "normal"
-      ],
-      "strategies": [
-        {
-          "name": "Calm Mind",
-          "tier": "ubers",
-          "ability": "Multitype",
-          "item": "Zap Plate",
-          "nature": "Timid",
-          "teraType": "Poison / Ghost / Fairy",
-          "evs": "252 HP / 4 SPA / 252 SPE",
-          "moves": [
-            "Judgment",
-            "Ice Beam",
-            "Calm Mind",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Utility",
-          "tier": "ubers",
-          "ability": "Multitype",
-          "item": "Zap Plate",
-          "nature": "Bold",
-          "teraType": "Poison / Fairy",
-          "evs": "240 HP / 252 DEF / 16 SPE",
-          "moves": [
-            "Judgment",
-            "Will-O-Wisp / Calm Mind",
-            "Ice Beam / Roar",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Defensive",
-          "tier": "balancedhackmons",
-          "ability": "Ice Scales / Fur Coat",
-          "item": "Leftovers",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 HP / 252 DEF / 252 SPA / 252 SPD / 252 SPE",
-          "moves": [
-            "Take Heart",
-            "Thunder Cage",
-            "Ice Beam / Secret Sword",
-            "Strength Sap"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "multitype",
-          "isHidden": false
-        }
-      ],
-      "stats": {
-        "hp": 120,
-        "attack": 120,
-        "defense": 120,
-        "special-attack": 120,
-        "special-defense": 120,
-        "speed": 120
-      },
-      "isLegendary": false,
-      "isMythical": true
-    },
     "deoxysspeed": {
       "name": "Deoxys-Speed",
       "cleanName": "deoxysspeed",
@@ -115355,11 +114671,6 @@ window.localDB = {
       "locations": [],
       "allRanks": [
         {
-          "tier": "ubers",
-          "rank": 27,
-          "usage": "5.11"
-        },
-        {
           "tier": "ou",
           "rank": 32,
           "usage": "5.82"
@@ -115368,6 +114679,11 @@ window.localDB = {
           "tier": "monotype",
           "rank": 129,
           "usage": "0.73"
+        },
+        {
+          "tier": "ubers",
+          "rank": 27,
+          "usage": "5.11"
         },
         {
           "tier": "doublesou",
@@ -115588,6 +114904,870 @@ window.localDB = {
         "special-attack": 150,
         "special-defense": 50,
         "speed": 150
+      },
+      "isLegendary": false,
+      "isMythical": true
+    },
+    "tornadustherian": {
+      "name": "Tornadus-Therian",
+      "cleanName": "tornadustherian",
+      "dex": 641,
+      "id": 641,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/641.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ou",
+          "rank": 45,
+          "usage": "3.81"
+        },
+        {
+          "tier": "monotype",
+          "rank": 73,
+          "usage": "2.69"
+        },
+        {
+          "tier": "ubers",
+          "rank": 259,
+          "usage": "0.02"
+        },
+        {
+          "tier": "doublesou",
+          "rank": 234,
+          "usage": "0.06"
+        },
+        {
+          "tier": "nationaldex",
+          "rank": 25,
+          "usage": "7.49"
+        }
+      ],
+      "types": [
+        "flying"
+      ],
+      "strategies": [
+        {
+          "name": "Assault Vest",
+          "tier": "ou",
+          "ability": "Regenerator",
+          "item": "Assault Vest",
+          "nature": "Timid",
+          "teraType": "Steel / Fairy",
+          "evs": "252 HP / 4 SPD / 252 SPE",
+          "moves": [
+            "Bleakwind Storm",
+            "U-turn",
+            "Knock Off",
+            "Heat Wave"
+          ]
+        },
+        {
+          "name": "Nasty Plot",
+          "tier": "ou",
+          "ability": "Regenerator",
+          "item": "Life Orb / Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Steel / Flying",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Nasty Plot",
+            "Bleakwind Storm",
+            "Heat Wave",
+            "Grass Knot / Focus Blast / Knock Off"
+          ]
+        },
+        {
+          "name": "Boots Pivot",
+          "tier": "ou",
+          "ability": "Regenerator",
+          "item": "Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Steel / Fairy",
+          "evs": "252 HP / 4 SPD / 252 SPE",
+          "moves": [
+            "Bleakwind Storm",
+            "U-turn",
+            "Knock Off",
+            "Heat Wave / Taunt"
+          ]
+        },
+        {
+          "name": "Utility",
+          "tier": "stabmons",
+          "ability": "Regenerator",
+          "item": "Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "204 HP / 8 DEF / 80 SPA / 216 SPE",
+          "moves": [
+            "Hurricane",
+            "Knock Off",
+            "U-turn",
+            "Defog / Taunt"
+          ]
+        },
+        {
+          "name": "Pivot",
+          "tier": "nationaldex",
+          "ability": "Regenerator",
+          "item": "Heavy-Duty Boots / Flyinium Z",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "184 HP / 108 DEF / 216 SPE",
+          "moves": [
+            "Bleakwind Storm / Hurricane",
+            "U-turn",
+            "Knock Off",
+            "Heat Wave / Defog"
+          ]
+        },
+        {
+          "name": "Utility Pivot (HP, Def, SpD)",
+          "tier": "godlygift",
+          "ability": "Regenerator",
+          "item": "Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 SPA / 252 SPE",
+          "moves": [
+            "Bleakwind Storm",
+            "Knock Off",
+            "U-turn",
+            "Taunt"
+          ]
+        },
+        {
+          "name": "Nasty Plot Wallbreaker",
+          "tier": "nationaldexmonotype",
+          "ability": "Regenerator",
+          "item": "Flyinium Z / Heavy-Duty Boots",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 SPA / 4 SPD / 252 SPE",
+          "moves": [
+            "Nasty Plot",
+            "Hurricane / Bleakwind Storm",
+            "Focus Blast / Heat Wave",
+            "Taunt / Knock Off"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "prankster",
+          "isHidden": false
+        },
+        {
+          "name": "defiant",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 79,
+        "attack": 115,
+        "defense": 70,
+        "special-attack": 125,
+        "special-defense": 80,
+        "speed": 111
+      },
+      "isLegendary": true,
+      "isMythical": false
+    },
+    "sandshrewalola": {
+      "name": "Sandshrew-Alola",
+      "cleanName": "sandshrewalola",
+      "dex": 27,
+      "id": 10101,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10101.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ou",
+          "rank": 254,
+          "usage": "0.02"
+        },
+        {
+          "tier": "lc",
+          "rank": 9,
+          "usage": "21.26"
+        }
+      ],
+      "types": [
+        "ice",
+        "steel"
+      ],
+      "strategies": [
+        {
+          "name": "Sweeper",
+          "tier": "lc",
+          "ability": "Slush Rush",
+          "item": "Eviolite",
+          "nature": "Jolly",
+          "teraType": "Normal",
+          "evs": "36 HP / 236 ATK / 36 DEF / 196 SPE",
+          "moves": [
+            "Triple Axel",
+            "Earthquake",
+            "Rapid Spin / Ice Shard",
+            "Swords Dance / Ice Shard"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "snow-cloak",
+          "isHidden": false
+        },
+        {
+          "name": "slush-rush",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 50,
+        "attack": 75,
+        "defense": 90,
+        "special-attack": 10,
+        "special-defense": 35,
+        "speed": 40
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "growlithehisui": {
+      "name": "Growlithe-Hisui",
+      "cleanName": "growlithehisui",
+      "dex": 58,
+      "id": 10229,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 13,
+          "usage": "15.25"
+        }
+      ],
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "strategies": [
+        {
+          "name": "Choice Scarf",
+          "tier": "lc",
+          "ability": "Rock Head",
+          "item": "Choice Scarf",
+          "nature": "Adamant",
+          "teraType": "Normal",
+          "evs": "36 HP / 236 ATK / 236 SPE",
+          "moves": [
+            "Flare Blitz",
+            "Head Smash",
+            "Psychic Fangs",
+            "Rock Blast / Stealth Rock / Sleep Talk"
+          ]
+        },
+        {
+          "name": "Eviolite",
+          "tier": "lc",
+          "ability": "Rock Head",
+          "item": "Eviolite",
+          "nature": "Jolly",
+          "teraType": "Fire / Flying",
+          "evs": "36 HP / 236 ATK / 236 SPE",
+          "moves": [
+            "Head Smash",
+            "Flare Blitz",
+            "Stealth Rock / Flame Charge",
+            "Will-O-Wisp / Substitute"
+          ]
+        },
+        {
+          "name": "Choice Band",
+          "tier": "nfe",
+          "ability": "Rock Head",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "teraType": "Normal",
+          "evs": "252 ATK / 4 SPD / 252 SPE",
+          "moves": [
+            "Flare Blitz",
+            "Head Smash",
+            "Close Combat",
+            "Wild Charge"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "intimidate",
+          "isHidden": false
+        },
+        {
+          "name": "flash-fire",
+          "isHidden": false
+        },
+        {
+          "name": "rock-head",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 60,
+        "attack": 75,
+        "defense": 45,
+        "special-attack": 65,
+        "special-defense": 50,
+        "speed": 55
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "diglettalola": {
+      "name": "Diglett-Alola",
+      "cleanName": "diglettalola",
+      "dex": 50,
+      "id": 10105,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10105.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 15,
+          "usage": "14.08"
+        }
+      ],
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "strategies": [
+        {
+          "name": "Life Orb",
+          "tier": "lc",
+          "ability": "Tangling Hair",
+          "item": "Life Orb",
+          "nature": "Jolly",
+          "teraType": "Ground / Dark / Stellar",
+          "evs": "36 HP / 236 ATK / 36 DEF / 196 SPE",
+          "moves": [
+            "Earthquake",
+            "Rock Blast",
+            "Sucker Punch",
+            "Substitute / Iron Head"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "sand-veil",
+          "isHidden": false
+        },
+        {
+          "name": "tangling-hair",
+          "isHidden": false
+        },
+        {
+          "name": "sand-force",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 10,
+        "attack": 55,
+        "defense": 30,
+        "special-attack": 35,
+        "special-defense": 45,
+        "speed": 90
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "zoruahisui": {
+      "name": "Zorua-Hisui",
+      "cleanName": "zoruahisui",
+      "dex": 570,
+      "id": 10238,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10238.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 28,
+          "usage": "3.32"
+        }
+      ],
+      "types": [
+        "normal",
+        "ghost"
+      ],
+      "strategies": [
+        {
+          "name": "Wallbreaker",
+          "tier": "lc",
+          "ability": "Illusion",
+          "item": "Eviolite",
+          "nature": "Timid",
+          "teraType": "Ground / Fighting",
+          "evs": "116 DEF / 156 SPA / 36 SPD / 196 SPE",
+          "moves": [
+            "Tera Blast",
+            "Hex",
+            "Will-O-Wisp",
+            "Knock Off / U-turn"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "illusion",
+          "isHidden": false
+        }
+      ],
+      "stats": {
+        "hp": 35,
+        "attack": 60,
+        "defense": 40,
+        "special-attack": 85,
+        "special-defense": 40,
+        "speed": 70
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "grimeralola": {
+      "name": "Grimer-Alola",
+      "cleanName": "grimeralola",
+      "dex": 88,
+      "id": 10112,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10112.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 43,
+          "usage": "1.27"
+        }
+      ],
+      "types": [
+        "poison",
+        "dark"
+      ],
+      "strategies": [
+        {
+          "name": "Wallbreaker",
+          "tier": "lc",
+          "ability": "Poison Touch",
+          "item": "Eviolite",
+          "nature": "Adamant",
+          "teraType": "Normal",
+          "evs": "36 HP / 196 ATK / 196 DEF / 36 SPD",
+          "moves": [
+            "Knock Off",
+            "Gunk Shot",
+            "Drain Punch",
+            "Sleep Talk / Memento"
+          ]
+        },
+        {
+          "name": "Defensive",
+          "tier": "nfe",
+          "ability": "Poison Touch",
+          "item": "Eviolite",
+          "nature": "Careful",
+          "teraType": "Normal",
+          "evs": "252 HP / 4 DEF / 252 SPD",
+          "moves": [
+            "Knock Off",
+            "Poison Jab",
+            "Rest / Fire Punch / Drain Punch",
+            "Sleep Talk / Pain Split / Thief"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "poison-touch",
+          "isHidden": false
+        },
+        {
+          "name": "gluttony",
+          "isHidden": false
+        },
+        {
+          "name": "power-of-alchemy",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 80,
+        "defense": 50,
+        "special-attack": 40,
+        "special-defense": 50,
+        "speed": 25
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "gimmighoulroaming": {
+      "name": "Gimmighoul-Roaming",
+      "cleanName": "gimmighoulroaming",
+      "dex": 999,
+      "id": 999,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/999.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 45,
+          "usage": "1.23"
+        }
+      ],
+      "types": [
+        "ghost"
+      ],
+      "strategies": [
+        {
+          "name": "Fast Attacker",
+          "tier": "lc",
+          "ability": "Run Away",
+          "item": "Life Orb",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "236 SPA / 76 SPD / 196 SPE",
+          "moves": [
+            "Substitute",
+            "Nasty Plot",
+            "Shadow Ball",
+            "Power Gem"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "rattled",
+          "isHidden": false
+        }
+      ],
+      "stats": {
+        "hp": 45,
+        "attack": 30,
+        "defense": 70,
+        "special-attack": 75,
+        "special-defense": 70,
+        "speed": 10
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "flabebe": {
+      "name": "Flabébé",
+      "cleanName": "flabebe",
+      "dex": 669,
+      "id": 669,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/669.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 58,
+          "usage": "0.79"
+        }
+      ],
+      "types": [
+        "fairy"
+      ],
+      "strategies": [],
+      "abilities": [
+        {
+          "name": "flower-veil",
+          "isHidden": false
+        },
+        {
+          "name": "symbiosis",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 44,
+        "attack": 38,
+        "defense": 39,
+        "special-attack": 61,
+        "special-defense": 79,
+        "speed": 42
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "geodudealola": {
+      "name": "Geodude-Alola",
+      "cleanName": "geodudealola",
+      "dex": 74,
+      "id": 10109,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10109.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 66,
+          "usage": "0.63"
+        }
+      ],
+      "types": [
+        "rock",
+        "electric"
+      ],
+      "strategies": [],
+      "abilities": [
+        {
+          "name": "magnet-pull",
+          "isHidden": false
+        },
+        {
+          "name": "sturdy",
+          "isHidden": false
+        },
+        {
+          "name": "galvanize",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 40,
+        "attack": 80,
+        "defense": 100,
+        "special-attack": 30,
+        "special-defense": 30,
+        "speed": 20
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "meowthalola": {
+      "name": "Meowth-Alola",
+      "cleanName": "meowthalola",
+      "dex": 52,
+      "id": 10107,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10107.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 140,
+          "usage": "0.03"
+        }
+      ],
+      "types": [
+        "dark"
+      ],
+      "strategies": [],
+      "abilities": [
+        {
+          "name": "pickup",
+          "isHidden": false
+        },
+        {
+          "name": "technician",
+          "isHidden": false
+        },
+        {
+          "name": "rattled",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 40,
+        "attack": 35,
+        "defense": 35,
+        "special-attack": 50,
+        "special-defense": 40,
+        "speed": 90
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "wooperpaldea": {
+      "name": "Wooper-Paldea",
+      "cleanName": "wooperpaldea",
+      "dex": 194,
+      "id": 10253,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10253.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 148,
+          "usage": "0.02"
+        }
+      ],
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "strategies": [
+        {
+          "name": "Defensive Spikes",
+          "tier": "nfe",
+          "ability": "Water Absorb",
+          "item": "Eviolite",
+          "nature": "Impish",
+          "teraType": "Normal",
+          "evs": "252 HP / 252 DEF / 4 SPD",
+          "moves": [
+            "Earthquake",
+            "Toxic",
+            "Recover",
+            "Spikes"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "poison-point",
+          "isHidden": false
+        },
+        {
+          "name": "water-absorb",
+          "isHidden": false
+        },
+        {
+          "name": "unaware",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 55,
+        "attack": 45,
+        "defense": 45,
+        "special-attack": 25,
+        "special-defense": 25,
+        "speed": 15
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "slowpokegalar": {
+      "name": "Slowpoke-Galar",
+      "cleanName": "slowpokegalar",
+      "dex": 79,
+      "id": 10164,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10164.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "lc",
+          "rank": 149,
+          "usage": "0.02"
+        }
+      ],
+      "types": [
+        "psychic"
+      ],
+      "strategies": [],
+      "abilities": [
+        {
+          "name": "gluttony",
+          "isHidden": false
+        },
+        {
+          "name": "own-tempo",
+          "isHidden": false
+        },
+        {
+          "name": "regenerator",
+          "isHidden": true
+        }
+      ],
+      "stats": {
+        "hp": 90,
+        "attack": 65,
+        "defense": 65,
+        "special-attack": 40,
+        "special-defense": 40,
+        "speed": 15
+      },
+      "isLegendary": false,
+      "isMythical": false
+    },
+    "arceuselectric": {
+      "name": "Arceus-Electric",
+      "cleanName": "arceuselectric",
+      "dex": 493,
+      "id": 493,
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/493.png",
+      "locations": [],
+      "allRanks": [
+        {
+          "tier": "ubers",
+          "rank": 23,
+          "usage": "6.46"
+        }
+      ],
+      "types": [
+        "normal"
+      ],
+      "strategies": [
+        {
+          "name": "Calm Mind",
+          "tier": "ubers",
+          "ability": "Multitype",
+          "item": "Zap Plate",
+          "nature": "Timid",
+          "teraType": "Poison / Ghost / Fairy",
+          "evs": "252 HP / 4 SPA / 252 SPE",
+          "moves": [
+            "Judgment",
+            "Ice Beam",
+            "Calm Mind",
+            "Recover"
+          ]
+        },
+        {
+          "name": "Utility",
+          "tier": "ubers",
+          "ability": "Multitype",
+          "item": "Zap Plate",
+          "nature": "Bold",
+          "teraType": "Poison / Fairy",
+          "evs": "240 HP / 252 DEF / 16 SPE",
+          "moves": [
+            "Judgment",
+            "Will-O-Wisp / Calm Mind",
+            "Ice Beam / Roar",
+            "Recover"
+          ]
+        },
+        {
+          "name": "Defensive",
+          "tier": "balancedhackmons",
+          "ability": "Ice Scales / Fur Coat",
+          "item": "Leftovers",
+          "nature": "Timid",
+          "teraType": "Normal",
+          "evs": "252 HP / 252 DEF / 252 SPA / 252 SPD / 252 SPE",
+          "moves": [
+            "Take Heart",
+            "Thunder Cage",
+            "Ice Beam / Secret Sword",
+            "Strength Sap"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "name": "multitype",
+          "isHidden": false
+        }
+      ],
+      "stats": {
+        "hp": 120,
+        "attack": 120,
+        "defense": 120,
+        "special-attack": 120,
+        "special-defense": 120,
+        "speed": 120
       },
       "isLegendary": false,
       "isMythical": true
@@ -116092,171 +116272,6 @@ window.localDB = {
       },
       "isLegendary": false,
       "isMythical": true
-    },
-    "tornadustherian": {
-      "name": "Tornadus-Therian",
-      "cleanName": "tornadustherian",
-      "dex": 641,
-      "id": 641,
-      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/641.png",
-      "locations": [],
-      "allRanks": [
-        {
-          "tier": "ubers",
-          "rank": 259,
-          "usage": "0.02"
-        },
-        {
-          "tier": "ou",
-          "rank": 45,
-          "usage": "3.81"
-        },
-        {
-          "tier": "monotype",
-          "rank": 73,
-          "usage": "2.69"
-        },
-        {
-          "tier": "doublesou",
-          "rank": 234,
-          "usage": "0.06"
-        },
-        {
-          "tier": "nationaldex",
-          "rank": 25,
-          "usage": "7.49"
-        }
-      ],
-      "types": [
-        "flying"
-      ],
-      "strategies": [
-        {
-          "name": "Assault Vest",
-          "tier": "ou",
-          "ability": "Regenerator",
-          "item": "Assault Vest",
-          "nature": "Timid",
-          "teraType": "Steel / Fairy",
-          "evs": "252 HP / 4 SPD / 252 SPE",
-          "moves": [
-            "Bleakwind Storm",
-            "U-turn",
-            "Knock Off",
-            "Heat Wave"
-          ]
-        },
-        {
-          "name": "Nasty Plot",
-          "tier": "ou",
-          "ability": "Regenerator",
-          "item": "Life Orb / Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Steel / Flying",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Nasty Plot",
-            "Bleakwind Storm",
-            "Heat Wave",
-            "Grass Knot / Focus Blast / Knock Off"
-          ]
-        },
-        {
-          "name": "Boots Pivot",
-          "tier": "ou",
-          "ability": "Regenerator",
-          "item": "Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Steel / Fairy",
-          "evs": "252 HP / 4 SPD / 252 SPE",
-          "moves": [
-            "Bleakwind Storm",
-            "U-turn",
-            "Knock Off",
-            "Heat Wave / Taunt"
-          ]
-        },
-        {
-          "name": "Utility",
-          "tier": "stabmons",
-          "ability": "Regenerator",
-          "item": "Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "204 HP / 8 DEF / 80 SPA / 216 SPE",
-          "moves": [
-            "Hurricane",
-            "Knock Off",
-            "U-turn",
-            "Defog / Taunt"
-          ]
-        },
-        {
-          "name": "Pivot",
-          "tier": "nationaldex",
-          "ability": "Regenerator",
-          "item": "Heavy-Duty Boots / Flyinium Z",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "184 HP / 108 DEF / 216 SPE",
-          "moves": [
-            "Bleakwind Storm / Hurricane",
-            "U-turn",
-            "Knock Off",
-            "Heat Wave / Defog"
-          ]
-        },
-        {
-          "name": "Utility Pivot (HP, Def, SpD)",
-          "tier": "godlygift",
-          "ability": "Regenerator",
-          "item": "Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 HP / 4 SPA / 252 SPE",
-          "moves": [
-            "Bleakwind Storm",
-            "Knock Off",
-            "U-turn",
-            "Taunt"
-          ]
-        },
-        {
-          "name": "Nasty Plot Wallbreaker",
-          "tier": "nationaldexmonotype",
-          "ability": "Regenerator",
-          "item": "Flyinium Z / Heavy-Duty Boots",
-          "nature": "Timid",
-          "teraType": "Normal",
-          "evs": "252 SPA / 4 SPD / 252 SPE",
-          "moves": [
-            "Nasty Plot",
-            "Hurricane / Bleakwind Storm",
-            "Focus Blast / Heat Wave",
-            "Taunt / Knock Off"
-          ]
-        }
-      ],
-      "abilities": [
-        {
-          "name": "prankster",
-          "isHidden": false
-        },
-        {
-          "name": "defiant",
-          "isHidden": true
-        }
-      ],
-      "stats": {
-        "hp": 79,
-        "attack": 115,
-        "defense": 70,
-        "special-attack": 125,
-        "special-defense": 80,
-        "speed": 111
-      },
-      "isLegendary": true,
-      "isMythical": false
     },
     "dianciemega": {
       "name": "Diancie-Mega",
